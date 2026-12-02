@@ -123,7 +123,7 @@ def page_article(meta, corps_html, slug):
     <header class="header">
         <div class="header-inner">
             <a href="index.html" class="logo">
-                <img src="assets/images/logo.png" alt="Logo IPP Renovare" onerror="this.onerror=null;this.src='assets/images/logo.svg';">
+                <img src="assets/images/logo-entete.webp" alt="Logo IPP Renovare" width="44" height="44" onerror="this.onerror=null;this.src='assets/images/logo.png';">
                 <div>IPP Renovare<span class="logo-sous">Plâtrier · Nancy</span></div>
             </a>
             <nav class="nav">
@@ -141,6 +141,7 @@ def page_article(meta, corps_html, slug):
             </nav>
         </div>
     </header>
+    <main id="contenu">
     <section class="article-banniere">
         <div class="article-banniere-contenu">
             <nav class="breadcrumb"><a href="index.html">Accueil</a><span class="sep">›</span><a href="blog.html">Blog</a><span class="sep">›</span>{badge}</nav>
@@ -161,6 +162,7 @@ def page_article(meta, corps_html, slug):
             <a href="contact.html" class="btn btn-clair">Demander mon devis →</a>
         </div>
     </article>
+    </main>
     <footer class="footer">
         <div class="container">
             <div class="footer-bas" style="border:none; padding:2rem 0;">

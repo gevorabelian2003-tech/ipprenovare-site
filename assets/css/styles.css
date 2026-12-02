@@ -2909,3 +2909,10 @@ h3 { font-weight: 600; }
     body { padding-top: 0; }
 }
 .hero h1 em { color: #ef7d85; }
+
+/* Finition décembre 2026 : titres d'encadrés en paragraphe, h4 devenus h3 (accessibilité), même rendu */
+.article-encadre .encadre-titre,
+.article-sommaire .encadre-titre { font-family: var(--police-corps); font-size: 1rem; font-weight: 600; line-height: 1.15; letter-spacing: 0; text-transform: none; color: var(--rouge); margin: 0 0 0.75rem; }
+.article-sommaire .encadre-titre { margin-bottom: 1rem; }
+.contact-info-bloc h3 { font-family: var(--police-corps); font-size: 0.95rem; font-weight: 600; line-height: 1.15; letter-spacing: 0; text-transform: none; color: var(--rouge); margin-bottom: 0.5rem; }
+.album-etape h3 { font-family: var(--police-corps); font-size: 1rem; font-weight: 500; line-height: 1.15; margin-bottom: 0.25rem; color: var(--noir); }
