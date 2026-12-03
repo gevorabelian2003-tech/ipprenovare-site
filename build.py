@@ -102,21 +102,21 @@ def page_article(meta, corps_html, slug):
     <meta name="description" content="{desc}">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="{auteur}">
-    <link rel="canonical" href="https://ipprenovare.netlify.app/{fichier}">
+    <link rel="canonical" href="https://ipprenovare.fr/{fichier}">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
     <meta property="og:type" content="article">
     <meta property="og:title" content="{titre}">
     <meta property="og:description" content="{desc}">
-    <meta property="og:url" content="https://ipprenovare.netlify.app/{fichier}">
-    <meta property="og:image" content="https://ipprenovare.netlify.app/assets/images/og-image.jpg">
+    <meta property="og:url" content="https://ipprenovare.fr/{fichier}">
+    <meta property="og:image" content="https://ipprenovare.fr/assets/images/og-image.jpg">
     <meta name="theme-color" content="#a50e17">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
     <script type="application/ld+json">
-    {{"@context":"https://schema.org","@type":"BlogPosting","headline":"{titre}","description":"{desc}","author":{{"@type":"Person","name":"{auteur}"}},"publisher":{{"@type":"Organization","name":"IPP Renovare","logo":{{"@type":"ImageObject","url":"https://ipprenovare.netlify.app/assets/images/logo.png"}}}},"datePublished":"{date}","mainEntityOfPage":"https://ipprenovare.netlify.app/{fichier}"}}
+    {{"@context":"https://schema.org","@type":"BlogPosting","headline":"{titre}","description":"{desc}","author":{{"@type":"Person","name":"{auteur}"}},"publisher":{{"@type":"Organization","name":"IPP Renovare","logo":{{"@type":"ImageObject","url":"https://ipprenovare.fr/assets/images/logo.png"}}}},"datePublished":"{date}","mainEntityOfPage":"https://ipprenovare.fr/{fichier}"}}
     </script>
 </head>
 <body>

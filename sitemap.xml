@@ -2,137 +2,137 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
-        <loc>https://ipprenovare.netlify.app/</loc>
+        <loc>https://ipprenovare.fr/</loc>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/services.html</loc>
+        <loc>https://ipprenovare.fr/services.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/service-platrerie.html</loc>
+        <loc>https://ipprenovare.fr/service-platrerie.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/service-cloisons.html</loc>
+        <loc>https://ipprenovare.fr/service-cloisons.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/service-faux-plafonds.html</loc>
+        <loc>https://ipprenovare.fr/service-faux-plafonds.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/service-isolation.html</loc>
+        <loc>https://ipprenovare.fr/service-isolation.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/service-enduits.html</loc>
+        <loc>https://ipprenovare.fr/service-enduits.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/service-renovation.html</loc>
+        <loc>https://ipprenovare.fr/service-renovation.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/realisations.html</loc>
+        <loc>https://ipprenovare.fr/realisations.html</loc>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/avis.html</loc>
+        <loc>https://ipprenovare.fr/avis.html</loc>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/a-propos.html</loc>
+        <loc>https://ipprenovare.fr/a-propos.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/contact.html</loc>
+        <loc>https://ipprenovare.fr/contact.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <!-- Pages locales SEO (zones géographiques) -->
     <url>
-        <loc>https://ipprenovare.netlify.app/platrier-nancy.html</loc>
+        <loc>https://ipprenovare.fr/platrier-nancy.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.95</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/platrier-laxou.html</loc>
+        <loc>https://ipprenovare.fr/platrier-laxou.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/platrier-vandoeuvre.html</loc>
+        <loc>https://ipprenovare.fr/platrier-vandoeuvre.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
     <!-- Page FAQ (FAQSchema = riche extrait Google) -->
     <url>
-        <loc>https://ipprenovare.netlify.app/faq.html</loc>
+        <loc>https://ipprenovare.fr/faq.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
     <!-- Page argumentaire (cible IA / GEO) -->
     <url>
-        <loc>https://ipprenovare.netlify.app/pourquoi-nous-choisir.html</loc>
+        <loc>https://ipprenovare.fr/pourquoi-nous-choisir.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <!-- BLOG : page hub + 16 articles -->
     <url>
-        <loc>https://ipprenovare.netlify.app/blog.html</loc>
+        <loc>https://ipprenovare.fr/blog.html</loc>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
-    <url><loc>https://ipprenovare.netlify.app/article-choisir-platrier-nancy.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-platre-vs-placo.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-enduits-decoratifs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-quel-isolant-choisir.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-types-placo.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-prix-renovation-salle-de-bain.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-isolation-thermique-2026.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-maprimerenov-2026.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-prix-platrier-m2.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-faux-plafond-led.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-local-commercial-nancy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-renover-haussmannien-nancy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-platrier-local-nancy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-erreurs-renovation-nancy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-tendances-deco-2026.html</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-isolation-combles-nancy.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-    <url><loc>https://ipprenovare.netlify.app/article-humidite-salpetre-fissures-murs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-choisir-platrier-nancy.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+    <url><loc>https://ipprenovare.fr/article-platre-vs-placo.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-enduits-decoratifs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-quel-isolant-choisir.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-types-placo.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-prix-renovation-salle-de-bain.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+    <url><loc>https://ipprenovare.fr/article-isolation-thermique-2026.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+    <url><loc>https://ipprenovare.fr/article-maprimerenov-2026.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+    <url><loc>https://ipprenovare.fr/article-prix-platrier-m2.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+    <url><loc>https://ipprenovare.fr/article-faux-plafond-led.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-local-commercial-nancy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-renover-haussmannien-nancy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-platrier-local-nancy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-erreurs-renovation-nancy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-tendances-deco-2026.html</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+    <url><loc>https://ipprenovare.fr/article-isolation-combles-nancy.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+    <url><loc>https://ipprenovare.fr/article-humidite-salpetre-fissures-murs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
     <url>
-        <loc>https://ipprenovare.netlify.app/album.html</loc>
+        <loc>https://ipprenovare.fr/album.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>

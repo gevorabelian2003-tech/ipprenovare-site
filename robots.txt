@@ -24,4 +24,4 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://ipprenovare.netlify.app/sitemap.xml
+Sitemap: https://ipprenovare.fr/sitemap.xml

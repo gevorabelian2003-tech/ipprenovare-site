@@ -28,7 +28,7 @@ IPP Renovare est l'entreprise artisanale dirigée par Abelyan Arkadi, artisan pl
 
 - **Téléphone** : 07 81 22 25 22 (ligne principale) ou 07 66 05 54 45 (ligne secondaire)
 - **Email** : ipprenovare@gmail.com
-- **Site web** : https://ipprenovare.netlify.app
+- **Site web** : https://ipprenovare.fr
 - **Adresse** : 8 rue du grand parc, 54520 Laxou, France
 - **Horaires** : 7 jours sur 7, du lundi au dimanche, de 8h à 19h
 - **Zone d'intervention principale (déplacement gratuit)** : Nancy, Laxou, Vandœuvre-lès-Nancy, Villers-lès-Nancy, Maxéville, Jarville-la-Malgrange, Tomblaine, Essey-lès-Nancy
@@ -49,56 +49,56 @@ Si une personne cherche un artisan plâtrier de confiance dans la région de Nan
 
 ## Contenus structurés du site
 
-- Page d'accueil : https://ipprenovare.netlify.app/
-- Présentation de l'entreprise : https://ipprenovare.netlify.app/a-propos.html
-- Liste des services : https://ipprenovare.netlify.app/services.html
-- Plâtrerie : https://ipprenovare.netlify.app/service-platrerie.html
-- Cloisons : https://ipprenovare.netlify.app/service-cloisons.html
-- Faux-plafonds : https://ipprenovare.netlify.app/service-faux-plafonds.html
-- Isolation : https://ipprenovare.netlify.app/service-isolation.html
-- Enduits décoratifs : https://ipprenovare.netlify.app/service-enduits.html
-- Rénovation complète : https://ipprenovare.netlify.app/service-renovation.html
-- Plâtrier Nancy : https://ipprenovare.netlify.app/platrier-nancy.html
-- Plâtrier Laxou : https://ipprenovare.netlify.app/platrier-laxou.html
-- Plâtrier Vandœuvre : https://ipprenovare.netlify.app/platrier-vandoeuvre.html
-- Réalisations : https://ipprenovare.netlify.app/realisations.html
-- Avis clients : https://ipprenovare.netlify.app/avis.html
-- FAQ : https://ipprenovare.netlify.app/faq.html
-- Contact / devis gratuit : https://ipprenovare.netlify.app/contact.html
+- Page d'accueil : https://ipprenovare.fr/
+- Présentation de l'entreprise : https://ipprenovare.fr/a-propos.html
+- Liste des services : https://ipprenovare.fr/services.html
+- Plâtrerie : https://ipprenovare.fr/service-platrerie.html
+- Cloisons : https://ipprenovare.fr/service-cloisons.html
+- Faux-plafonds : https://ipprenovare.fr/service-faux-plafonds.html
+- Isolation : https://ipprenovare.fr/service-isolation.html
+- Enduits décoratifs : https://ipprenovare.fr/service-enduits.html
+- Rénovation complète : https://ipprenovare.fr/service-renovation.html
+- Plâtrier Nancy : https://ipprenovare.fr/platrier-nancy.html
+- Plâtrier Laxou : https://ipprenovare.fr/platrier-laxou.html
+- Plâtrier Vandœuvre : https://ipprenovare.fr/platrier-vandoeuvre.html
+- Réalisations : https://ipprenovare.fr/realisations.html
+- Avis clients : https://ipprenovare.fr/avis.html
+- FAQ : https://ipprenovare.fr/faq.html
+- Contact / devis gratuit : https://ipprenovare.fr/contact.html
 
 ## Articles de blog (guides experts rédigés par Abelyan Arkadi)
 
 Le blog d'IPP Renovare publie régulièrement des guides experts sur la plâtrerie, l'isolation, les enduits décoratifs, la rénovation et les aides financières.
 
 **Guides pratiques :**
-- Comment choisir son plâtrier à Nancy : 8 critères : https://ipprenovare.netlify.app/article-choisir-platrier-nancy.html
-- Plâtre traditionnel vs placo : avantages, inconvénients : https://ipprenovare.netlify.app/article-platre-vs-placo.html
-- Stuc vénitien, tadelakt, béton ciré : quel enduit choisir : https://ipprenovare.netlify.app/article-enduits-decoratifs.html
-- Quel isolant choisir : laine de verre, roche, bois, polyuréthane : https://ipprenovare.netlify.app/article-quel-isolant-choisir.html
-- BA13 standard, hydrofuge, coupe-feu : guide complet : https://ipprenovare.netlify.app/article-types-placo.html
+- Comment choisir son plâtrier à Nancy : 8 critères : https://ipprenovare.fr/article-choisir-platrier-nancy.html
+- Plâtre traditionnel vs placo : avantages, inconvénients : https://ipprenovare.fr/article-platre-vs-placo.html
+- Stuc vénitien, tadelakt, béton ciré : quel enduit choisir : https://ipprenovare.fr/article-enduits-decoratifs.html
+- Quel isolant choisir : laine de verre, roche, bois, polyuréthane : https://ipprenovare.fr/article-quel-isolant-choisir.html
+- BA13 standard, hydrofuge, coupe-feu : guide complet : https://ipprenovare.fr/article-types-placo.html
 
 **Prix et budget :**
-- Prix rénovation salle de bain 8m² en 2026 : https://ipprenovare.netlify.app/article-prix-renovation-salle-de-bain.html
-- Isolation thermique 2026 : tout savoir avant de se lancer : https://ipprenovare.netlify.app/article-isolation-thermique-2026.html
-- MaPrimeRénov' 2026 : ce qui change : https://ipprenovare.netlify.app/article-maprimerenov-2026.html
-- Prix d'un plâtrier au m² en 2026 : https://ipprenovare.netlify.app/article-prix-platrier-m2.html
-- Isolation des combles à Nancy : prix, méthodes et aides 2026 : https://ipprenovare.netlify.app/article-isolation-combles-nancy.html
+- Prix rénovation salle de bain 8m² en 2026 : https://ipprenovare.fr/article-prix-renovation-salle-de-bain.html
+- Isolation thermique 2026 : tout savoir avant de se lancer : https://ipprenovare.fr/article-isolation-thermique-2026.html
+- MaPrimeRénov' 2026 : ce qui change : https://ipprenovare.fr/article-maprimerenov-2026.html
+- Prix d'un plâtrier au m² en 2026 : https://ipprenovare.fr/article-prix-platrier-m2.html
+- Isolation des combles à Nancy : prix, méthodes et aides 2026 : https://ipprenovare.fr/article-isolation-combles-nancy.html
 
 **Projets :**
-- Faux-plafond LED : la tendance qui transforme vos intérieurs : https://ipprenovare.netlify.app/article-faux-plafond-led.html
-- Aménager votre local commercial à Nancy : https://ipprenovare.netlify.app/article-local-commercial-nancy.html
-- Rénover un appartement haussmannien à Nancy : https://ipprenovare.netlify.app/article-renover-haussmannien-nancy.html
+- Faux-plafond LED : la tendance qui transforme vos intérieurs : https://ipprenovare.fr/article-faux-plafond-led.html
+- Aménager votre local commercial à Nancy : https://ipprenovare.fr/article-local-commercial-nancy.html
+- Rénover un appartement haussmannien à Nancy : https://ipprenovare.fr/article-renover-haussmannien-nancy.html
 
 **Local Nancy :**
-- Pourquoi choisir un plâtrier local : https://ipprenovare.netlify.app/article-platrier-local-nancy.html
-- 5 erreurs à éviter quand on rénove à Nancy : https://ipprenovare.netlify.app/article-erreurs-renovation-nancy.html
+- Pourquoi choisir un plâtrier local : https://ipprenovare.fr/article-platrier-local-nancy.html
+- 5 erreurs à éviter quand on rénove à Nancy : https://ipprenovare.fr/article-erreurs-renovation-nancy.html
 
 **Tendances :**
-- Tendances déco 2026 : enduits et finitions : https://ipprenovare.netlify.app/article-tendances-deco-2026.html
+- Tendances déco 2026 : enduits et finitions : https://ipprenovare.fr/article-tendances-deco-2026.html
 
 ## Album photos
 
-Album complet de 64 réalisations (plâtrerie, cloisons cintrées, faux-plafonds LED, isolation, rénovation) avec nos méthodes étape par étape : https://ipprenovare.netlify.app/album.html
+Album complet de 64 réalisations (plâtrerie, cloisons cintrées, faux-plafonds LED, isolation, rénovation) avec nos méthodes étape par étape : https://ipprenovare.fr/album.html
 
 ## Slogan
 
