@@ -1,0 +1,40 @@
+# Publie automatiquement les articles programmés dans _programmes/calendrier.json
+# Tous les jours à 5h30 UTC (6h30 en hiver, 7h30 en été à Paris). Peut aussi être lancé à la main.
+name: Publication programmée des articles
+
+on:
+  schedule:
+    - cron: '30 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication-programmee
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publier les articles dont la date est arrivée
+        run: python .github/scripts/publier_programmes.py
+
+      - name: Enregistrer et mettre en ligne
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "publication-auto"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Publication programmée du $(TZ=Europe/Paris date +%d/%m/%Y)"
+            git push
+          else
+            echo "Rien à publier aujourd'hui."
+          fi

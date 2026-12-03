@@ -2916,3 +2916,11 @@ h3 { font-weight: 600; }
 .article-sommaire .encadre-titre { margin-bottom: 1rem; }
 .contact-info-bloc h3 { font-family: var(--police-corps); font-size: 0.95rem; font-weight: 600; line-height: 1.15; letter-spacing: 0; text-transform: none; color: var(--rouge); margin-bottom: 0.5rem; }
 .album-etape h3 { font-family: var(--police-corps); font-size: 1rem; font-weight: 500; line-height: 1.15; margin-bottom: 0.25rem; color: var(--noir); }
+
+/* Photos de chantier dans les articles (décembre 2026) */
+.article-contenu .article-figure { margin: 2rem 0; }
+.article-contenu .article-figure img { display: block; width: 100%; height: auto; border-radius: var(--rayon-petit); background: var(--sable); }
+.article-contenu .article-figure figcaption { margin-top: 0.6rem; font-size: 0.9rem; line-height: 1.5; color: var(--gris); }
+.article-contenu .article-galerie { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0; }
+.article-contenu .article-galerie .article-figure { margin: 0; }
+@media (max-width: 600px) { .article-contenu .article-galerie { grid-template-columns: 1fr; } }
