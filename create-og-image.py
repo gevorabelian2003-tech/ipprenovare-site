@@ -94,8 +94,8 @@ draw.text((pos_x, pos_y + 145), "Nancy · Laxou · Grand Est", font=font_sous, f
 # Slogan en italique
 draw.text((pos_x, pos_y + 195), "« Ensemble, bâtissons un avenir solide »", font=font_slogan, fill=ROUGE)
 
-# URL site en bas
-draw.text((pos_x, pos_y + 280), "ipprenovare.com", font=font_url, fill=BLANC)
+# Telephone en bas (le domaine ipprenovare.com a ete repris par IONOS le 03/12/2026)
+draw.text((pos_x, pos_y + 280), "07 81 22 25 22", font=font_url, fill=BLANC)
 
 # Petit accent rouge en bas droite
 draw.rectangle([(LARGEUR - 80, HAUTEUR - 80), (LARGEUR - 30, HAUTEUR - 30)], fill=ROUGE)
