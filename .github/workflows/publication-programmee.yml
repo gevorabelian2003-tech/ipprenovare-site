@@ -19,12 +19,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Publier les articles dont la date est arrivée
+        id: publication
+        continue-on-error: true
         run: python .github/scripts/publier_programmes.py
 
       - name: Enregistrer et mettre en ligne
@@ -34,7 +38,18 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A
             git commit -m "Publication programmée du $(TZ=Europe/Paris date +%d/%m/%Y)"
-            git push
+            for essai in 1 2 3; do
+              git pull --rebase origin main && git push origin HEAD:main && exit 0
+              sleep 20
+            done
+            echo "::error::Envoi vers GitHub impossible après 3 essais"
+            exit 1
           else
             echo "Rien à publier aujourd'hui."
           fi
+
+      - name: Signaler une anomalie du calendrier
+        if: steps.publication.outcome == 'failure'
+        run: |
+          echo "::error::Au moins un article programmé n'a pas pu être publié : voir le détail de l'étape « Publier les articles »."
+          exit 1

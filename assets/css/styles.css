@@ -2924,3 +2924,29 @@ h3 { font-weight: 600; }
 .article-contenu .article-galerie { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0; }
 .article-contenu .article-galerie .article-figure { margin: 0; }
 @media (max-width: 600px) { .article-contenu .article-galerie { grid-template-columns: 1fr; } }
+
+/* Carte des chantiers (realisations.html, décembre 2026) */
+.carte-chantiers { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+.carte-cadre { background: var(--blanc); border: 1px solid var(--gris-clair); border-radius: var(--rayon); padding: 1rem; }
+.carte-svg { display: block; width: 100%; height: auto; }
+.carte-cercle { fill: none; stroke: var(--gris-clair); stroke-width: 1.5; stroke-dasharray: 4 6; }
+.carte-km { fill: var(--gris); font-size: 13px; font-family: var(--police-corps); }
+.carte-nord { fill: var(--gris); font-size: 14px; font-weight: 700; font-family: var(--police-corps); }
+.carte-fleche { fill: var(--gris); }
+.carte-point { fill: var(--rouge); stroke: var(--blanc); stroke-width: 3; transition: r 0.2s ease; }
+.carte-point-nancy { fill: var(--noir); }
+.carte-nom { fill: var(--noir); font-size: 14px; font-weight: 600; font-family: var(--police-corps); paint-order: stroke; stroke: var(--blanc); stroke-width: 4px; stroke-linejoin: round; }
+.carte-lien:hover .carte-point, .carte-lien:focus .carte-point { r: 11; }
+.carte-lien:focus { outline: none; }
+.carte-lien:focus-visible .carte-nom { text-decoration: underline; }
+.carte-note { margin: 0.75rem 0 0; font-size: 0.85rem; color: var(--gris); }
+.carte-villes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.carte-ville { background: var(--blanc); border: 1px solid var(--gris-clair); border-radius: var(--rayon-petit); padding: 0.9rem 1rem; scroll-margin-top: 110px; }
+.carte-ville:target { border-color: var(--rouge); box-shadow: 0 0 0 3px var(--rouge-voile); }
+.carte-ville h3 { font-family: var(--police-corps); font-size: 1rem; font-weight: 600; margin: 0 0 0.4rem; color: var(--noir); }
+.carte-chantiers-liste { list-style: none; margin: 0; padding: 0; font-size: 0.92rem; }
+.carte-chantiers-liste li { margin: 0.25rem 0; line-height: 1.4; }
+.carte-chantiers-liste a { color: var(--rouge); font-weight: 600; }
+.carte-chantiers-liste .carte-vide { color: var(--gris); }
+@media (max-width: 900px) { .carte-chantiers { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .carte-villes { grid-template-columns: 1fr; } }

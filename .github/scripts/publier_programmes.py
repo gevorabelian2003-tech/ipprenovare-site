@@ -7,10 +7,16 @@ Pour chaque article de _programmes/calendrier.json dont la date est arrivée (he
   1. remplace les repères de date dans _programmes/<slug>.html et le place à la racine du site ;
   2. ajoute sa carte en tête de la grille de blog.html (juste après <!-- CMS:END -->) ;
   3. ajoute son adresse dans sitemap.xml ;
-  4. note la publication dans le calendrier.
-Python standard uniquement. Option --date AAAA-MM-JJ pour simuler un autre jour, --essai pour ne rien écrire.
+  4. si l'article a un champ "ville_carte", ajoute son lien dans la liste de cette commune
+     sur la carte des chantiers de realisations.html (répartition indicative, voir la note de la carte) ;
+  5. ajoute la page dans la liste d'articles de llms.txt ;
+  6. note la publication dans le calendrier (enregistré après chaque article).
+Toute anomalie (date illisible, fichier absent, commune inconnue…) est signalée et fait échouer le job
+à la fin, sans empêcher la publication des autres articles du jour.
+Python standard uniquement. Options : --essai (ne rien écrire) ; --date AAAA-MM-JJ simule un autre jour
+SANS rien écrire, sauf si l'on ajoute --ecrire.
 """
-import json, os, re, sys, datetime
+import json, os, re, sys, datetime, unicodedata
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.abspath(os.path.join(ICI, '..', '..'))
@@ -33,7 +39,12 @@ def aujourd_hui():
 
 
 def lire(p):
-    with open(p, encoding='utf-8') as f:
+    with open(p, encoding='utf-8', newline='') as f:
+        return f.read()
+
+
+def lire_cal():
+    with open(CAL, encoding='utf-8-sig') as f:
         return f.read()
 
 
@@ -61,55 +72,119 @@ def carte(a, mois_annee):
     )
 
 
+def ajout_carte(real, a):
+    """Ajoute le lien du chantier dans la liste de sa commune (carte de realisations.html).
+    Renvoie le HTML modifié, ou None si la commune n'existe pas sur la carte."""
+    m = re.search(r'(<ul class="carte-chantiers-liste" data-ville="' + re.escape(a['ville_carte']) + r'">)(.*?)(\s*</ul>)', real, re.S)
+    if not m:
+        return None
+    if f'href="{a["slug"]}.html"' in m.group(2):
+        return real
+    e = lambda t: t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+    contenu = re.sub(r'\s*<li class="carte-vide">.*?</li>', '', m.group(2), flags=re.S)
+    li = f'\n                            <li><a href="{a["slug"]}.html">{e(a.get("titre_carte") or a["titre"])}</a></li>'
+    return real[:m.start()] + m.group(1) + li + contenu + m.group(3) + real[m.end():]
+
+
+def normaliser_ville(v):
+    v = unicodedata.normalize('NFKD', str(v).strip().lower()).encode('ascii', 'ignore').decode('ascii')
+    return re.sub(r'[^a-z0-9]+', '-', v).strip('-')
+
+
+def ajout_llms(llms, a):
+    """Ajoute la page dans la liste des articles de llms.txt (sous Projets ou Guides pratiques)."""
+    loc = f'{BASE}/{a["slug"]}.html'
+    if loc in llms:
+        return llms
+    nl = '\r\n' if '\r\n' in llms else '\n'
+    titre = 'Projets' if a.get('categorie') == 'projet' else 'Guides pratiques'
+    m = re.search(r'\*\*' + titre + r' :\*\*' + r'(?:' + re.escape(nl) + r'- [^\r\n]*)*', llms)
+    if not m:
+        return llms
+    return llms[:m.end()] + f'{nl}- {a["titre"]} : {loc}' + llms[m.end():]
+
+
+def date_fr_de(d):
+    return f'{"1er" if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}'
+
+
 def main():
-    essai = '--essai' in sys.argv
+    # --date AAAA-MM-JJ simule un autre jour SANS rien écrire, sauf si l'on ajoute --ecrire
+    essai = '--essai' in sys.argv or ('--date' in sys.argv and '--ecrire' not in sys.argv)
     jour = aujourd_hui()
-    cal = json.loads(lire(CAL))
-    publies = []
+    cal = json.loads(lire_cal())
+    erreurs, publies = [], []
+    obligatoires = ('slug', 'date', 'categorie', 'categorie_libelle', 'meta', 'titre', 'extrait')
     for a in cal['articles']:
         if a.get('statut') == 'publie':
             continue
-        if datetime.date.fromisoformat(a['date']) > jour:
+        try:
+            date_a = datetime.date.fromisoformat(str(a.get('date', '')).strip())
+        except ValueError:
+            erreurs.append(f'date illisible pour {a.get("slug", "?")} : « {a.get("date")} » (format attendu AAAA-MM-JJ)')
+            continue
+        if date_a > jour:
+            continue
+        manque = [k for k in obligatoires if not str(a.get(k, '')).strip()]
+        if manque:
+            erreurs.append(f'{a.get("slug", "?")} : champ(s) manquant(s) {manque}')
             continue
         src = os.path.join(PROG, a['slug'] + '.html')
         dst = os.path.join(SITE, a['slug'] + '.html')
         if not os.path.exists(src):
-            print('ABSENT, ignoré :', src)
+            erreurs.append(f'{a["slug"]} : fichier _programmes/{a["slug"]}.html absent')
             continue
         if os.path.exists(dst):
-            print('Déjà à la racine, ignoré :', dst)
+            erreurs.append(f'{a["slug"]} : une page du même nom existe déjà à la racine')
             continue
         d = jour  # date réelle de mise en ligne
-        jour_txt = '1er' if d.day == 1 else str(d.day)
-        date_fr = f'{jour_txt} {MOIS[d.month - 1]} {d.year}'
         mois_annee = f'{MOIS[d.month - 1].capitalize()} {d.year}'
         html = lire(src)
-        html = html.replace('{{DATE_ISO}}', d.isoformat()).replace('{{DATE_FR}}', date_fr).replace('{{MOIS_ANNEE}}', mois_annee)
+        html = html.replace('{{DATE_ISO}}', d.isoformat()).replace('{{DATE_FR}}', date_fr_de(d)).replace('{{MOIS_ANNEE}}', mois_annee)
         if '{{' in html:
-            print('Repère non remplacé dans', a['slug'], ': publication annulée')
+            erreurs.append(f'{a["slug"]} : repère {{{{…}}}} non remplacé')
             continue
         blog = lire(os.path.join(SITE, 'blog.html'))
         if f'href="{a["slug"]}.html"' not in blog:
             if '<!-- CMS:END -->' not in blog:
-                print('Repère CMS:END introuvable dans blog.html : arrêt')
-                sys.exit(1)
+                erreurs.append('repère <!-- CMS:END --> introuvable dans blog.html')
+                break
             blog = blog.replace('<!-- CMS:END -->', '<!-- CMS:END -->' + carte(a, mois_annee), 1)
+        real = None
+        if a.get('ville_carte'):
+            a['ville_carte'] = normaliser_ville(a['ville_carte'])
+            real = ajout_carte(lire(os.path.join(SITE, 'realisations.html')), a)
+            if real is None:
+                erreurs.append(f'{a["slug"]} : commune « {a["ville_carte"]} » absente de la carte de realisations.html')
+                continue
         sm = lire(os.path.join(SITE, 'sitemap.xml'))
         loc = f'{BASE}/{a["slug"]}.html'
         if loc not in sm:
+            if '</urlset>' not in sm:
+                erreurs.append('balise </urlset> introuvable dans sitemap.xml')
+                break
             sm = sm.replace('</urlset>', f'    <url><loc>{loc}</loc><lastmod>{d.isoformat()}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>\n</urlset>', 1)
+        llms_p = os.path.join(SITE, 'llms.txt')
+        llms = ajout_llms(lire(llms_p), a) if os.path.exists(llms_p) else None
         if not essai:
             ecrire(dst, html)
             os.remove(src)
             ecrire(os.path.join(SITE, 'blog.html'), blog)
             ecrire(os.path.join(SITE, 'sitemap.xml'), sm)
+            if real is not None:
+                ecrire(os.path.join(SITE, 'realisations.html'), real)
+            if llms is not None:
+                ecrire(llms_p, llms)
             a['statut'] = 'publie'
             a['publie_le'] = d.isoformat()
+            ecrire(CAL, json.dumps(cal, ensure_ascii=False, indent=2) + '\n')  # enregistré tout de suite
         publies.append(a['slug'])
-    if publies and not essai:
-        ecrire(CAL, json.dumps(cal, ensure_ascii=False, indent=2) + '\n')
-    restants = [a for a in cal['articles'] if a.get('statut') != 'publie']
-    print(f'{jour} : {len(publies)} publié(s) {publies} ; {len(restants)} encore programmé(s)')
+    restants = [a for a in cal['articles'] if a.get('statut') != 'publie' and a.get('slug') not in publies]
+    print(f'{jour} : {len(publies)} publié(s) {publies} ; {len(restants)} encore programmé(s)' + (' [ESSAI : rien écrit]' if essai else ''))
+    if erreurs:
+        for e in erreurs:
+            print('::error::' + e)
+        sys.exit(1)
 
 
 if __name__ == '__main__':
