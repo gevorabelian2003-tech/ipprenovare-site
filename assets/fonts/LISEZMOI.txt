@@ -1,0 +1,5 @@
+Polices hébergées sur le site (téléchargées le 08/12/2026 depuis Google Fonts, jeu de caractères latin) :
+- inter.woff2 : Inter (variable, graisses 100 à 900), Rasmus Andersson, SIL Open Font License 1.1
+- cormorant-garamond-normal.woff2 et cormorant-garamond-italique.woff2 : Cormorant Garamond (variable,
+  graisses 300 à 700), Christian Thalmann, SIL Open Font License 1.1
+Licence : https://openfontlicense.org (utilisation, intégration et diffusion libres).

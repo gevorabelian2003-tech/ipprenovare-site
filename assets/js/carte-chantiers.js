@@ -121,7 +121,6 @@
         bouton.type = 'button';
         bouton.className = 'carte-pin cote-' + (p.cote || 'droite');
         bouton.setAttribute('data-secteur', p.id);
-        bouton.setAttribute('aria-label', p.nom + ' : ' + p.n + ' chantier' + (p.n > 1 ? 's' : ''));
         bouton.style.left = x.toFixed(1) + 'px';
         bouton.style.top = y.toFixed(1) + 'px';
         if (p.n >= 3) bouton.style.setProperty('--d', p.id === 'grand-nancy' ? '46px' : '40px');
@@ -138,6 +137,10 @@
         court.textContent = p.court || p.nom;
         nom.appendChild(long);
         nom.appendChild(court);
+        var precision = document.createElement('span');
+        precision.className = 'sr-only';
+        precision.textContent = ' (' + p.n + ' chantier' + (p.n > 1 ? 's' : '') + ')';
+        nom.appendChild(precision);
         bouton.appendChild(nombre);
         bouton.appendChild(nom);
         bouton.addEventListener('click', function () {
@@ -257,13 +260,17 @@
         if (document.readyState === 'complete') f();
         else window.addEventListener('load', f);
     }
+    // Le fond de carte ne se charge que lorsque la carte arrive vraiment à l'écran, après la page
     if ('IntersectionObserver' in window) {
         var observateur = new IntersectionObserver(function (entrees) {
             if (entrees.some(function (en) { return en.isIntersecting; })) {
                 observateur.disconnect();
-                apresChargement(demarrer);
+                apresChargement(function () {
+                    if ('requestIdleCallback' in window) window.requestIdleCallback(demarrer, { timeout: 800 });
+                    else setTimeout(demarrer, 200);
+                });
             }
-        }, { rootMargin: '200px' });
+        }, { rootMargin: '0px', threshold: 0.15 });
         observateur.observe(fond);
     } else {
         apresChargement(demarrer);

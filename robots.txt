@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /404.html
 
 # Autoriser explicitement les bots IA (ChatGPT, Claude, Perplexity, Gemini)
 User-agent: GPTBot

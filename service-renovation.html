@@ -27,7 +27,7 @@
     <!-- ============= OPEN GRAPH ============= -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="IPP Renovare">
-    <meta property="og:title" content="Rénovation complète d'intérieur à Nancy — IPP Renovare">
+    <meta property="og:title" content="Rénovation complète d'intérieur à Nancy | IPP Renovare">
     <meta property="og:description" content="Rénovation clé en main à Nancy : démolition, plâtrerie, isolation, peinture, finitions. Un seul interlocuteur.">
     <meta property="og:url" content="https://ipprenovare.fr/service-renovation.html">
     <meta property="og:image" content="https://ipprenovare.fr/assets/images/og-image.jpg">
@@ -35,19 +35,17 @@
 
     <!-- ============= TWITTER CARDS ============= -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Rénovation complète d'intérieur à Nancy — IPP Renovare">
+    <meta name="twitter:title" content="Rénovation complète d'intérieur à Nancy | IPP Renovare">
     <meta name="twitter:description" content="Rénovation clé en main à Nancy. Un seul interlocuteur, délais maîtrisés.">
 
     <!-- ============= MOBILE & PWA ============= -->
     <meta name="theme-color" content="#a50e17">
     <meta name="format-detection" content="telephone=yes">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap">
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Polices hébergées sur le site -->
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261208b">
 
     <!-- Schema.org Service -->
     <script type="application/ld+json">
@@ -59,12 +57,13 @@
       "category": "Rénovation intérieure",
       "provider": {
         "@type": "LocalBusiness",
+        "@id": "https://ipprenovare.fr/#business",
         "name": "IPP Renovare",
         "url": "https://ipprenovare.fr",
         "telephone": "+33781222522",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "8 rue du grand parc",
+          "streetAddress": "8 rue du Grand Parc",
           "addressLocality": "Laxou",
           "postalCode": "54520",
           "addressCountry": "FR"
@@ -84,13 +83,17 @@
       }
     }
     </script>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://ipprenovare.fr/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://ipprenovare.fr/services.html"}, {"@type": "ListItem", "position": 3, "name": "Rénovation complète", "item": "https://ipprenovare.fr/service-renovation.html"}]}
+    </script>
 </head>
 <body>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
 
     <!-- HEADER -->
     <header class="header">
         <div class="header-inner">
-            <a href="index.html" class="logo">
+            <a href="/" class="logo">
                 <img src="assets/images/logo-entete.webp" alt="Logo IPP Renovare" width="44" height="44" onerror="this.onerror=null;this.src='assets/images/logo.png';">
                 <div>
                     IPP Renovare
@@ -99,7 +102,7 @@
             </a>
             <nav class="nav">
                 <ul class="nav-liens">
-                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="/">Accueil</a></li>
                     <li><a href="services.html">Services</a></li>
                     <li><a href="realisations.html">Réalisations</a></li>
                     <li><a href="album.html">Album</a></li>
@@ -119,7 +122,7 @@
     <section class="banniere">
         <div class="container">
             <nav class="breadcrumb">
-                <a href="index.html">Accueil</a>
+                <a href="/">Accueil</a>
                 <span class="sep">›</span>
                 <a href="services.html">Services</a>
                 <span class="sep">›</span>
@@ -150,7 +153,7 @@
                     </p>
                 </div>
                 <div class="apropos-image fade-in" aria-label="Chantier de rénovation complète">
-                    <img src="assets/chantiers/renovation/cuisine-renovee-laque-orange.jpg" alt="Cuisine rénovée par IPP Renovare" loading="lazy">
+                    <img src="assets/images/services/renovation-cuisine-laque-640.webp" srcset="assets/images/services/renovation-cuisine-laque-640.webp 640w, assets/images/services/renovation-cuisine-laque-1000.webp 1000w" sizes="(max-width: 968px) calc(100vw - 48px), 564px" width="640" height="800" alt="Cuisine rénovée par IPP Renovare" decoding="async">
                 </div>
             </div>
         </div>
@@ -359,13 +362,13 @@
                 <div>
                     <div class="footer-logo">IPP Renovare</div>
                     <p class="footer-slogan">« Ensemble, bâtissons un avenir solide »</p>
-                    <p>Artisan plâtrier basé à Laxou. Plus de 10 ans d'expérience, entreprise fondée en 2019. Au service des particuliers et professionnels du Grand Nancy et du Grand Est.</p>
+                    <p>Artisan plâtrier plaquiste installé à Laxou. Plaquiste depuis 2012, entreprise créée en 2019. Au service des particuliers et des professionnels du Grand Nancy et jusqu'à 50 km autour de Nancy.</p>
                     <p style="margin-top: 0.75rem;">Zones : <a href="platrier-nancy.html">Nancy</a> · <a href="platrier-laxou.html">Laxou</a> · <a href="platrier-vandoeuvre.html">Vandœuvre</a></p>
                 </div>
                 <div>
                     <h3>Navigation</h3>
                     <ul class="footer-liens">
-                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="/">Accueil</a></li>
                         <li><a href="services.html">Services</a></li>
                         <li><a href="realisations.html">Réalisations</a></li>
                         <li><a href="album.html">Album</a></li>
@@ -400,18 +403,18 @@
                         </li>
                         <li>
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            <span>8 rue du grand parc<br>54520 Laxou</span>
+                            <span>8 rue du Grand Parc<br>54520 Laxou</span>
                         </li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bas">
-                <div>© 2026 IPP Renovare · SIREN 888 502 945 · TVA non applicable, art. 293 B du CGI</div>
+                <div>© 2026 IPP Renovare · Abelyan Arkadi EI · SIREN 888 502 945 · TVA non applicable, art. 293 B du CGI</div>
                 <div><a href="mentions-legales.html">Mentions légales</a> · <a href="politique-confidentialite.html">Confidentialité</a></div>
             </div>
         </div>
     </footer>
 
-    <script src="assets/js/script.js"></script>
+    <script src="assets/js/script.js?v=20261208b"></script>
 </body>
 </html>

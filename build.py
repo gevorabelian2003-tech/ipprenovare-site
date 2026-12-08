@@ -93,58 +93,42 @@ def page_article(meta, corps_html, slug):
     except Exception:
         date_fr = date
     fichier = f"article-cms-{slug}.html"
+    entete, pied = gabarit_commun()
     return fichier, f"""<!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{titre} — IPP Renovare</title>
+    <title>{titre} | IPP Renovare</title>
     <meta name="description" content="{desc}">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="{auteur}">
     <link rel="canonical" href="https://ipprenovare.fr/{fichier}">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/favicon-192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
     <meta property="og:type" content="article">
     <meta property="og:title" content="{titre}">
     <meta property="og:description" content="{desc}">
     <meta property="og:url" content="https://ipprenovare.fr/{fichier}">
     <meta property="og:image" content="https://ipprenovare.fr/assets/images/og-image.jpg">
     <meta name="theme-color" content="#a50e17">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261208b">
     <script type="application/ld+json">
     {{"@context":"https://schema.org","@type":"BlogPosting","headline":"{titre}","description":"{desc}","author":{{"@type":"Person","name":"{auteur}"}},"publisher":{{"@type":"Organization","name":"IPP Renovare","logo":{{"@type":"ImageObject","url":"https://ipprenovare.fr/assets/images/logo.png"}}}},"datePublished":"{date}","mainEntityOfPage":"https://ipprenovare.fr/{fichier}"}}
     </script>
 </head>
 <body>
-    <header class="header">
-        <div class="header-inner">
-            <a href="index.html" class="logo">
-                <img src="assets/images/logo-entete.webp" alt="Logo IPP Renovare" width="44" height="44" onerror="this.onerror=null;this.src='assets/images/logo.png';">
-                <div>IPP Renovare<span class="logo-sous">Plâtrier · Nancy</span></div>
-            </a>
-            <nav class="nav">
-                <ul class="nav-liens">
-                    <li><a href="index.html">Accueil</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="realisations.html">Réalisations</a></li>
-                    <li><a href="album.html">Album</a></li>
-                    <li><a href="blog.html">Blog</a></li>
-                    <li><a href="a-propos.html">À propos</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-                <a href="contact.html" class="btn btn-primaire">Devis gratuit</a>
-                <div class="menu-burger"><span></span><span></span><span></span></div>
-            </nav>
-        </div>
-    </header>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+{entete}
     <main id="contenu">
     <section class="article-banniere">
         <div class="article-banniere-contenu">
-            <nav class="breadcrumb"><a href="index.html">Accueil</a><span class="sep">›</span><a href="blog.html">Blog</a><span class="sep">›</span>{badge}</nav>
+            <nav class="breadcrumb"><a href="/">Accueil</a><span class="sep">›</span><a href="blog.html">Blog</a><span class="sep">›</span>{badge}</nav>
             <span class="surtitre" style="color: var(--rouge);">{badge}</span>
             <h1>{titre}</h1>
             <div class="article-banniere-meta">
@@ -157,24 +141,25 @@ def page_article(meta, corps_html, slug):
     <article class="article-contenu">
 {corps_html}
         <div class="article-cta">
-            <h3>Un projet de plâtrerie ou de rénovation à Nancy ?</h3>
-            <p>Devis gratuit sous 48h, déplacement offert dans tout le Grand Nancy.</p>
-            <a href="contact.html" class="btn btn-clair">Demander mon devis →</a>
+            <h3>Un projet de plâtrerie ou de rénovation près de Nancy ?</h3>
+            <p>Devis gratuit et détaillé, envoyé sous 48 h après la visite.</p>
+            <a href="contact.html" class="btn btn-clair">Demander mon devis</a>
         </div>
     </article>
     </main>
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-bas" style="border:none; padding:2rem 0;">
-                <div>© 2026 IPP Renovare · SIREN 888 502 945</div>
-                <div><a href="mentions-legales.html">Mentions légales</a> · <a href="blog.html">Blog</a></div>
-            </div>
-        </div>
-    </footer>
-    <script src="assets/js/script.js"></script>
+{pied}
+    <script src="assets/js/script.js?v=20261208b"></script>
 </body>
 </html>
 """
+
+def gabarit_commun():
+    """En-tête et pied de page repris de index.html : les articles du CMS restent identiques au reste du site."""
+    accueil = open(os.path.join(ICI, "index.html"), encoding="utf-8").read().replace(chr(13) + chr(10), chr(10))
+    entete = re.search(r'    <header.*?</header>', accueil, re.S)
+    pied = re.search(r'    <footer.*?</footer>', accueil, re.S)
+    entete = re.sub(r' class="actif"', '', entete.group(0)) if entete else ''
+    return entete, pied.group(0) if pied else ''
 
 def carte_blog(meta, slug):
     titre = html.escape(meta.get("title","Article"))
@@ -191,7 +176,7 @@ def carte_blog(meta, slug):
         date_fr = date
     rt = meta.get("readtime","6")
     return f'''                <article class="article-carte fade-in" data-categorie="{cat}">
-                    <a href="article-cms-{slug}.html" style="display: contents;">
+                    <a class="article-carte-lien" href="article-cms-{slug}.html">
                         <div class="article-image"></div>
                         <div class="article-corps">
                             <span class="article-categorie">{badge}</span>
@@ -233,9 +218,9 @@ def infos_categorie(meta):
 def figure_photo(meta, slug, nom):
     src = meta.get("image", "").strip()
     legende = html.escape(meta.get("legende", ""))
-    alt = f"{html.escape(nom)} à Nancy — {legende}" if legende else f"{html.escape(nom)} à Nancy"
+    alt = f"{html.escape(nom)} : {legende}" if legende else html.escape(nom)
     return f'''                    <figure class="album-photo" data-cat="{slug}">
-                        <img src="{html.escape(src)}" alt="{alt}" loading="lazy" data-legende="{legende}">
+                        <button type="button" class="album-agrandir" aria-label="Agrandir la photo : {alt}"><img src="{html.escape(src)}" alt="{alt}" loading="lazy" decoding="async" data-grande="{html.escape(src)}" data-legende="{legende}"></button>
                         <figcaption>{legende}</figcaption>
                     </figure>'''
 

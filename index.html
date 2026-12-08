@@ -34,7 +34,7 @@
     <meta property="og:image" content="https://ipprenovare.fr/assets/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="IPP Renovare — Artisan plâtrier à Nancy">
+    <meta property="og:image:alt" content="IPP Renovare : Artisan plâtrier à Nancy">
     <meta property="og:locale" content="fr_FR">
 
     <!-- ============= TWITTER CARDS ============= -->
@@ -48,16 +48,13 @@
     <meta name="format-detection" content="telephone=yes">
 
     <!-- Préchargement de l'image héros (LCP) — accélère l'affichage principal -->
-    <link rel="preload" as="image" href="assets/images/hero-accueil.jpg" imagesrcset="assets/images/hero-accueil-mobile.jpg 960w, assets/images/hero-accueil.jpg 1920w" imagesizes="100vw" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/hero-accueil-1920.webp" imagesrcset="assets/images/hero-accueil-960.webp 960w, assets/images/hero-accueil-1280.webp 1280w, assets/images/hero-accueil-1920.webp 1920w" imagesizes="100vw" type="image/webp" fetchpriority="high">
 
-    <!-- Polices Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap">
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Polices hébergées sur le site -->
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261208b">
 
     <!-- ============= SCHEMA.ORG : aide Google à comprendre votre entreprise ============= -->
     <script type="application/ld+json">
@@ -77,7 +74,7 @@
       "paymentAccepted": "Espèces, Chèque, Virement bancaire",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "8 rue du grand parc",
+        "streetAddress": "8 rue du Grand Parc",
         "addressLocality": "Laxou",
         "addressRegion": "Grand Est",
         "postalCode": "54520",
@@ -106,7 +103,13 @@
         { "@type": "City", "name": "Tomblaine" },
         { "@type": "City", "name": "Essey-lès-Nancy" },
         { "@type": "AdministrativeArea", "name": "Meurthe-et-Moselle" },
-        { "@type": "AdministrativeArea", "name": "Grand Est" }
+        { "@type": "City", "name": "Saint-Max" },
+        { "@type": "City", "name": "Saint-Nicolas-de-Port" },
+        { "@type": "City", "name": "Pont-à-Mousson" },
+        { "@type": "City", "name": "Lunéville" },
+        { "@type": "City", "name": "Toul" },
+        { "@type": "City", "name": "Metz" },
+        { "@type": "GeoCircle", "geoMidpoint": { "@type": "GeoCoordinates", "latitude": 48.6921, "longitude": 6.1844 }, "geoRadius": 50000 }
       ],
       "description": "Artisan plâtrier à Nancy depuis plus de 10 ans. Plâtrerie traditionnelle, cloisons, faux-plafonds, isolation thermique, enduits décoratifs (stuc vénitien, tadelakt, béton ciré), rénovation complète. Plus de 500 chantiers réalisés. Devis gratuit, garantie décennale MAAF.",
       "founder": {
@@ -114,9 +117,8 @@
         "name": "Abelyan Arkadi"
       },
       "foundingDate": "2019",
-      "vatID": "FR (TVA non applicable, art. 293 B du CGI)",
       "taxID": "888502945",
-      "iso6523Code": "0009:888502945",
+      "iso6523Code": "0002:888502945",
       "knowsAbout": ["Plâtrerie", "Cloisons sèches", "Faux-plafonds", "Isolation thermique", "Isolation acoustique", "Enduits décoratifs", "Stuc vénitien", "Tadelakt", "Béton ciré", "Rénovation intérieure"],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -195,11 +197,12 @@
     </script>
 </head>
 <body>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
 
     <!-- ===================== HEADER ===================== -->
     <header class="header">
         <div class="header-inner">
-            <a href="index.html" class="logo">
+            <a href="/" class="logo">
                 <img src="assets/images/logo-entete.webp" alt="Logo IPP Renovare" width="44" height="44" onerror="this.onerror=null;this.src='assets/images/logo.png';">
                 <div>
                     IPP Renovare
@@ -208,7 +211,7 @@
             </a>
             <nav class="nav">
                 <ul class="nav-liens">
-                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="/">Accueil</a></li>
                     <li><a href="services.html">Services</a></li>
                     <li><a href="realisations.html">Réalisations</a></li>
                     <li><a href="album.html">Album</a></li>
@@ -226,7 +229,7 @@
 
     <!-- ===================== HERO ===================== -->
     <section class="hero">
-        <div class="hero-fond"><img src="assets/images/hero-accueil.jpg" srcset="assets/images/hero-accueil-mobile.jpg 960w, assets/images/hero-accueil.jpg 1920w" sizes="100vw" width="1920" height="1440" alt="Pièce rénovée par IPP Renovare" fetchpriority="high"></div>
+        <div class="hero-fond"><img src="assets/images/hero-accueil-1920.webp" srcset="assets/images/hero-accueil-960.webp 960w, assets/images/hero-accueil-1280.webp 1280w, assets/images/hero-accueil-1920.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Pièce rénovée par IPP Renovare" fetchpriority="high"></div>
         <div class="hero-contenu">
             <span class="hero-surtitre surtitre">Artisan plâtrier · Nancy & Grand Est</span>
             <h1>Plâtrier plaquiste<br>dans le <em>Grand Nancy</em>.</h1>
@@ -254,7 +257,7 @@
                     <div class="confiance-label">Plaquiste depuis</div>
                 </div>
                 <div class="confiance-item">
-                    <div class="confiance-chiffre"><span data-compteur="500" data-suffixe="+">0</span></div>
+                    <div class="confiance-chiffre"><span data-compteur="500" data-suffixe="+">500+</span></div>
                     <div class="confiance-label">Chantiers réalisés</div>
                 </div>
                 <div class="confiance-item">
@@ -480,13 +483,13 @@
                 <div>
                     <div class="footer-logo">IPP Renovare</div>
                     <p class="footer-slogan">« Ensemble, bâtissons un avenir solide »</p>
-                    <p>Artisan plâtrier basé à Laxou. Plus de 10 ans d'expérience, entreprise fondée en 2019. Au service des particuliers et professionnels du Grand Nancy et du Grand Est.</p>
+                    <p>Artisan plâtrier plaquiste installé à Laxou. Plaquiste depuis 2012, entreprise créée en 2019. Au service des particuliers et des professionnels du Grand Nancy et jusqu'à 50 km autour de Nancy.</p>
                     <p style="margin-top: 0.75rem;">Zones : <a href="platrier-nancy.html">Nancy</a> · <a href="platrier-laxou.html">Laxou</a> · <a href="platrier-vandoeuvre.html">Vandœuvre</a></p>
                 </div>
                 <div>
                     <h3>Navigation</h3>
                     <ul class="footer-liens">
-                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="/">Accueil</a></li>
                         <li><a href="services.html">Services</a></li>
                         <li><a href="realisations.html">Réalisations</a></li>
                         <li><a href="album.html">Album</a></li>
@@ -521,18 +524,18 @@
                         </li>
                         <li>
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            <span>8 rue du grand parc<br>54520 Laxou</span>
+                            <span>8 rue du Grand Parc<br>54520 Laxou</span>
                         </li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bas">
-                <div>© 2026 IPP Renovare · SIREN 888 502 945 · TVA non applicable, art. 293 B du CGI</div>
+                <div>© 2026 IPP Renovare · Abelyan Arkadi EI · SIREN 888 502 945 · TVA non applicable, art. 293 B du CGI</div>
                 <div><a href="mentions-legales.html">Mentions légales</a> · <a href="politique-confidentialite.html">Confidentialité</a></div>
             </div>
         </div>
     </footer>
 
-    <script src="assets/js/script.js"></script>
+    <script src="assets/js/script.js?v=20261208b"></script>
 </body>
 </html>

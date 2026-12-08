@@ -9,8 +9,7 @@ Dans les fichiers HTML programmés, utiliser les repères {{DATE_ISO}}, {{DATE_F
 ils sont remplacés par la vraie date de mise en ligne.
 
 Carte des chantiers (realisations.html) : chaque fiche de chantier porte data-page="<slug>" ; à la
-publication de cette page, le robot remplace « Récit détaillé bientôt en ligne » par le lien
-« Lire le chantier en détail ». La répartition par commune est indicative (vie privée des clients),
+publication de cette page, le robot place le lien « Lire le chantier en détail » dans la fiche. La répartition par commune est indicative (vie privée des clients),
 comme l'indique la note sous la carte. Pour ajouter des chantiers à la carte : relancer le script
 de génération de la carte (voir le commentaire en tête de la section dans realisations.html).
 

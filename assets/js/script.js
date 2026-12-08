@@ -39,16 +39,33 @@ document.addEventListener('DOMContentLoaded', function () {
     const burger = document.querySelector('.menu-burger');
     const navLiens = document.querySelector('.nav-liens');
     if (burger && navLiens) {
+        navLiens.id = navLiens.id || 'menu-principal';
+        burger.setAttribute('aria-controls', navLiens.id);
+        burger.setAttribute('aria-expanded', 'false');
+        const basculer = (ouvrir) => {
+            navLiens.classList.toggle('ouvert', ouvrir);
+            burger.classList.toggle('ouvert', ouvrir);
+            burger.setAttribute('aria-expanded', String(ouvrir));
+            burger.setAttribute('aria-label', ouvrir ? 'Fermer le menu' : 'Ouvrir le menu');
+        };
         burger.addEventListener('click', () => {
-            burger.classList.toggle('ouvert');
-            navLiens.classList.toggle('ouvert');
+            const ouvrir = !navLiens.classList.contains('ouvert');
+            basculer(ouvrir);
+            if (ouvrir) {
+                const premier = navLiens.querySelector('a');
+                if (premier) premier.focus();
+            }
+        });
+        // Échap referme le menu et rend le focus au bouton
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navLiens.classList.contains('ouvert')) {
+                basculer(false);
+                burger.focus();
+            }
         });
         // Refermer le menu quand on clique sur un lien
         navLiens.querySelectorAll('a').forEach(lien => {
-            lien.addEventListener('click', () => {
-                burger.classList.remove('ouvert');
-                navLiens.classList.remove('ouvert');
-            });
+            lien.addEventListener('click', () => basculer(false));
         });
     }
 
@@ -122,7 +139,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
     /* --- 4. Compteurs animés (chiffres clés du bandeau confiance) --- */
     const compteurs = document.querySelectorAll('[data-compteur]');
-    if (compteurs.length > 0 && 'IntersectionObserver' in window) {
+    // Le chiffre final est écrit dans la page ; l'animation ne joue que si elle est possible et souhaitée
+    const valeurFinale = (el) => parseInt(el.dataset.compteur, 10) + (el.dataset.suffixe || '');
+    if (compteurs.length > 0 && (mouvementReduit || !('IntersectionObserver' in window))) {
+        compteurs.forEach(el => { el.textContent = valeurFinale(el); });
+    } else if (compteurs.length > 0) {
         const animerCompteur = (el) => {
             const cible = parseInt(el.dataset.compteur, 10);
             const suffixe = el.dataset.suffixe || '';
@@ -155,22 +176,26 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     /* --- 5. Filtres de la galerie de réalisations --- */
+    // (blog et galerie de réalisations ; les minuteries sont annulées à chaque clic)
     const filtreBoutons = document.querySelectorAll('.filtre-btn');
-    const galerieItems = document.querySelectorAll('[data-categorie]');
+    const galerieItems = document.querySelectorAll('.galerie-grille [data-categorie], .blog-grille [data-categorie]');
     if (filtreBoutons.length > 0) {
         filtreBoutons.forEach(btn => {
+            btn.setAttribute('aria-pressed', btn.classList.contains('actif') ? 'true' : 'false');
             btn.addEventListener('click', () => {
                 const filtre = btn.dataset.filtre;
-                filtreBoutons.forEach(b => b.classList.remove('actif'));
-                btn.classList.add('actif');
-
+                filtreBoutons.forEach(b => {
+                    b.classList.toggle('actif', b === btn);
+                    b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+                });
                 galerieItems.forEach(item => {
+                    clearTimeout(item._minuteur);
                     if (filtre === 'tous' || item.dataset.categorie === filtre) {
                         item.style.display = '';
-                        setTimeout(() => item.style.opacity = '1', 10);
+                        item._minuteur = setTimeout(() => { item.style.opacity = '1'; }, 10);
                     } else {
                         item.style.opacity = '0';
-                        setTimeout(() => item.style.display = 'none', 300);
+                        item._minuteur = setTimeout(() => { item.style.display = 'none'; }, 300);
                     }
                 });
             });
@@ -212,9 +237,11 @@ document.addEventListener('DOMContentLoaded', function () {
             champsObligatoires.forEach(champ => {
                 if (!champ.value.trim()) {
                     champ.style.borderColor = 'var(--rouge)';
+                    champ.setAttribute('aria-invalid', 'true');
                     tousValides = false;
                 } else {
                     champ.style.borderColor = '';
+                    champ.removeAttribute('aria-invalid');
                 }
             });
 
@@ -230,11 +257,14 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     /* --- 8. Marquer le lien actif dans la navigation --- */
-    const cheminActuel = window.location.pathname.split('/').pop() || 'index.html';
+    // (fonctionne avec /services, /services.html et / ; les pages service, article et ville allument leur rubrique)
+    const nomPage = (window.location.pathname.split('/').pop() || 'index').replace(/\.html$/, '');
+    const rubrique = /^service-/.test(nomPage) ? 'services' : /^article-/.test(nomPage) ? 'blog' : nomPage;
     document.querySelectorAll('.nav-liens a').forEach(lien => {
-        const href = lien.getAttribute('href');
-        if (href === cheminActuel || (cheminActuel === '' && href === 'index.html')) {
+        const cible = ((lien.getAttribute('href') || '').split('#')[0].split('/').pop() || 'index').replace(/\.html$/, '');
+        if (cible === rubrique) {
             lien.classList.add('actif');
+            lien.setAttribute('aria-current', 'page');
         }
     });
 

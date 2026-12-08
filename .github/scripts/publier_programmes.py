@@ -59,7 +59,7 @@ def carte(a, mois_annee):
     return (
         f'\n                <!-- Article SEO : {a["slug"]} -->\n'
         f'                <article class="article-carte fade-in" data-categorie="{a["categorie"]}">\n'
-        f'                    <a href="{a["slug"]}.html" style="display: contents;">\n'
+        f'                    <a class="article-carte-lien" href="{a["slug"]}.html">\n'
         f'                        <div class="article-image"><img src="assets/images/articles/{a["slug"]}-640.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></div>\n'
         f'                        <div class="article-corps">\n'
         f'                            <span class="article-categorie">{e(a["categorie_libelle"])}</span>\n'
@@ -80,7 +80,7 @@ def activer_carte(real, slug):
     lien = f'<a class="chantier-detail" href="{slug}.html">Lire le chantier en détail</a>'
     def activer(m):
         nonlocal n
-        bloc, k = re.subn(r'<span class="chantier-bientot">[^<]*</span>', lien, m.group(0))
+        bloc, k = re.subn(r'<span class="chantier-bientot"[^>]*>[^<]*</span>', lien, m.group(0))
         n += k
         return bloc
     real = re.sub(r'<article class="chantier-carte"[^>]*data-page="' + re.escape(slug) + r'"[^>]*>.*?</article>', activer, real, flags=re.S)
