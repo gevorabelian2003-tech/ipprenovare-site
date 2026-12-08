@@ -1,7 +1,7 @@
 /* Polices hébergées sur le site (Inter, Cormorant Garamond : SIL Open Font License 1.1, voir assets/fonts/LISEZMOI.txt) */
 @font-face { font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: swap; src: url('/assets/fonts/inter.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 300 700; font-display: swap; src: url('/assets/fonts/cormorant-garamond-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 300 700; font-display: swap; src: url('/assets/fonts/cormorant-garamond-italique.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 300 700; font-display: optional; src: url('/assets/fonts/cormorant-garamond-italique.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 /* Police de secours aux mêmes proportions qu'Inter, pour éviter que la page bouge au chargement */
 @font-face { font-family: 'Inter secours'; src: local('Arial'); size-adjust: 107.1%; ascent-override: 90.4%; descent-override: 22.5%; line-gap-override: 0%; }
 
@@ -3018,3 +3018,11 @@ h3 { font-weight: 600; }
 .album-agrandir { display: block; width: 100%; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in; }
 .album-agrandir:focus-visible { outline: 3px solid var(--rouge); outline-offset: 2px; }
 .album-photo img { height: auto; }
+
+/* Photos de chantiers sur les pages service et ville (décembre 2026) */
+.photos-chantier { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; margin-top: 2rem; }
+.photos-chantier figure { margin: 0; background: var(--blanc); border: 1px solid var(--gris-clair); border-radius: var(--rayon-petit); overflow: hidden; }
+.photos-chantier img { display: block; width: 100%; height: 220px; object-fit: cover; background: var(--sable); }
+.photos-chantier figcaption { padding: 0.6rem 0.8rem; font-size: 0.88rem; line-height: 1.4; color: var(--gris); }
+.liens-utiles { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1rem; }
+.liens-utiles a { color: var(--rouge); font-weight: 600; }
