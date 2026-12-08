@@ -99,6 +99,8 @@ def page_article(meta, corps_html, slug):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="only light">
+    <meta name="darkreader-lock">
     <title>{titre} | IPP Renovare</title>
     <meta name="description" content="{desc}">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -117,7 +119,7 @@ def page_article(meta, corps_html, slug):
     <meta name="theme-color" content="#a50e17">
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261208b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261208c">
     <script type="application/ld+json">
     {{"@context":"https://schema.org","@type":"BlogPosting","headline":"{titre}","description":"{desc}","author":{{"@type":"Person","name":"{auteur}"}},"publisher":{{"@type":"Organization","name":"IPP Renovare","logo":{{"@type":"ImageObject","url":"https://ipprenovare.fr/assets/images/logo.png"}}}},"datePublished":"{date}","mainEntityOfPage":"https://ipprenovare.fr/{fichier}"}}
     </script>
@@ -148,7 +150,7 @@ def page_article(meta, corps_html, slug):
     </article>
     </main>
 {pied}
-    <script src="assets/js/script.js?v=20261208b"></script>
+    <script src="assets/js/script.js?v=20261208c"></script>
 </body>
 </html>
 """

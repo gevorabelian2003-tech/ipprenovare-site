@@ -3026,3 +3026,5 @@ h3 { font-weight: 600; }
 .photos-chantier figcaption { padding: 0.6rem 0.8rem; font-size: 0.88rem; line-height: 1.4; color: var(--gris); }
 .liens-utiles { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1rem; }
 .liens-utiles a { color: var(--rouge); font-weight: 600; }
+/* Site prévu en clair : pas de mode sombre forcé par le navigateur */
+:root { color-scheme: only light; }
