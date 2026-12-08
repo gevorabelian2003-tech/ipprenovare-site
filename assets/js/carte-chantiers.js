@@ -154,6 +154,8 @@
     }
 
     function dessiner() {
+        // Sécurité : sans la feuille de style de la carte (ancienne version en cache), on n'affiche rien.
+        if (window.getComputedStyle(fond).position !== 'relative') return;
         var W = fond.clientWidth, H = fond.clientHeight;
         if (!W || !H) return;
         largeurDessinee = W;
