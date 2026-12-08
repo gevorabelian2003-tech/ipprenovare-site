@@ -8,10 +8,14 @@ est déplacé à la racine, ajouté en tête de blog.html et dans sitemap.xml.
 Dans les fichiers HTML programmés, utiliser les repères {{DATE_ISO}}, {{DATE_FR}} et {{MOIS_ANNEE}} :
 ils sont remplacés par la vraie date de mise en ligne.
 
-Champs facultatifs d'un article du calendrier :
-- "ville_carte" (ex. "nancy") et "titre_carte" : le lien de la page est ajouté dans la liste de cette
-  commune sur la carte des chantiers de realisations.html. La répartition est indicative (vie privée des
-  clients), comme l'indique la note sous la carte.
+Carte des chantiers (realisations.html) : chaque fiche de chantier porte data-page="<slug>" ; à la
+publication de cette page, le robot remplace « Récit détaillé bientôt en ligne » par le lien
+« Lire le chantier en détail ». La répartition par commune est indicative (vie privée des clients),
+comme l'indique la note sous la carte. Pour ajouter des chantiers à la carte : relancer le script
+de génération de la carte (voir le commentaire en tête de la section dans realisations.html).
+
+Filet de sécurité : si une page programmée contient un lien vers une page pas encore en ligne,
+le robot retire ce lien (le texte reste) au moment de la publication.
 
 Pour décaler une publication : changer sa "date" (AAAA-MM-JJ) dans calendrier.json et pousser.
 

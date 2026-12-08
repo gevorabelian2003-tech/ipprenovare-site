@@ -7,16 +7,17 @@ Pour chaque article de _programmes/calendrier.json dont la date est arrivée (he
   1. remplace les repères de date dans _programmes/<slug>.html et le place à la racine du site ;
   2. ajoute sa carte en tête de la grille de blog.html (juste après <!-- CMS:END -->) ;
   3. ajoute son adresse dans sitemap.xml ;
-  4. si l'article a un champ "ville_carte", ajoute son lien dans la liste de cette commune
-     sur la carte des chantiers de realisations.html (répartition indicative, voir la note de la carte) ;
+  4. sur la carte des chantiers de realisations.html, ajoute le lien « Lire le chantier en détail »
+     aux fiches liées à cette page (attribut data-page) ;
   5. ajoute la page dans la liste d'articles de llms.txt ;
   6. note la publication dans le calendrier (enregistré après chaque article).
-Toute anomalie (date illisible, fichier absent, commune inconnue…) est signalée et fait échouer le job
+Filet de sécurité : un lien vers une page du site pas encore en ligne est retiré (son texte reste).
+Toute anomalie (date illisible, fichier absent…) est signalée et fait échouer le job
 à la fin, sans empêcher la publication des autres articles du jour.
 Python standard uniquement. Options : --essai (ne rien écrire) ; --date AAAA-MM-JJ simule un autre jour
 SANS rien écrire, sauf si l'on ajoute --ecrire.
 """
-import json, os, re, sys, datetime, unicodedata
+import json, os, re, sys, datetime
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.abspath(os.path.join(ICI, '..', '..'))
@@ -72,23 +73,32 @@ def carte(a, mois_annee):
     )
 
 
-def ajout_carte(real, a):
-    """Ajoute le lien du chantier dans la liste de sa commune (carte de realisations.html).
-    Renvoie le HTML modifié, ou None si la commune n'existe pas sur la carte."""
-    m = re.search(r'(<ul class="carte-chantiers-liste" data-ville="' + re.escape(a['ville_carte']) + r'">)(.*?)(\s*</ul>)', real, re.S)
-    if not m:
-        return None
-    if f'href="{a["slug"]}.html"' in m.group(2):
-        return real
-    e = lambda t: t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
-    contenu = re.sub(r'\s*<li class="carte-vide">.*?</li>', '', m.group(2), flags=re.S)
-    li = f'\n                            <li><a href="{a["slug"]}.html">{e(a.get("titre_carte") or a["titre"])}</a></li>'
-    return real[:m.start()] + m.group(1) + li + contenu + m.group(3) + real[m.end():]
+def activer_carte(real, slug):
+    """Carte des chantiers de realisations.html : chaque fiche liée à cette page (data-page="<slug>")
+    reçoit son lien « Lire le chantier en détail ». Renvoie (html, nombre de fiches activées)."""
+    n = 0
+    lien = f'<a class="chantier-detail" href="{slug}.html">Lire le chantier en détail</a>'
+    def activer(m):
+        nonlocal n
+        bloc, k = re.subn(r'<span class="chantier-bientot">[^<]*</span>', lien, m.group(0))
+        n += k
+        return bloc
+    real = re.sub(r'<article class="chantier-carte"[^>]*data-page="' + re.escape(slug) + r'"[^>]*>.*?</article>', activer, real, flags=re.S)
+    return real, n
 
 
-def normaliser_ville(v):
-    v = unicodedata.normalize('NFKD', str(v).strip().lower()).encode('ascii', 'ignore').decode('ascii')
-    return re.sub(r'[^a-z0-9]+', '-', v).strip('-')
+def retirer_liens_morts(html, slug):
+    """Filet de sécurité : un lien vers une page du site qui n'est pas (encore) en ligne est retiré,
+    son texte reste. Renvoie (html, liste des pages concernées)."""
+    morts = []
+    def verifier(m):
+        cible = m.group(2).split('#')[0]
+        if cible == slug + '.html' or os.path.exists(os.path.join(SITE, cible)):
+            return m.group(0)
+        morts.append(cible)
+        return m.group(3)
+    html = re.sub(r'<a\s([^>]*?)href="(?!https?:|mailto:|tel:|#|/)([^"/]+\.html(?:#[^"]*)?)"[^>]*>(.*?)</a>', verifier, html, flags=re.S)
+    return html, morts
 
 
 def ajout_llms(llms, a):
@@ -150,13 +160,11 @@ def main():
                 erreurs.append('repère <!-- CMS:END --> introuvable dans blog.html')
                 break
             blog = blog.replace('<!-- CMS:END -->', '<!-- CMS:END -->' + carte(a, mois_annee), 1)
-        real = None
-        if a.get('ville_carte'):
-            a['ville_carte'] = normaliser_ville(a['ville_carte'])
-            real = ajout_carte(lire(os.path.join(SITE, 'realisations.html')), a)
-            if real is None:
-                erreurs.append(f'{a["slug"]} : commune « {a["ville_carte"]} » absente de la carte de realisations.html')
-                continue
+        html, morts = retirer_liens_morts(html, a['slug'])
+        for m in morts:
+            print(f'Attention : lien vers {m} retiré de {a["slug"]} (page pas encore en ligne)')
+        real_p = os.path.join(SITE, 'realisations.html')
+        real, n_cartes = activer_carte(lire(real_p), a['slug']) if os.path.exists(real_p) else (None, 0)
         sm = lire(os.path.join(SITE, 'sitemap.xml'))
         loc = f'{BASE}/{a["slug"]}.html'
         if loc not in sm:
@@ -171,8 +179,8 @@ def main():
             os.remove(src)
             ecrire(os.path.join(SITE, 'blog.html'), blog)
             ecrire(os.path.join(SITE, 'sitemap.xml'), sm)
-            if real is not None:
-                ecrire(os.path.join(SITE, 'realisations.html'), real)
+            if n_cartes:
+                ecrire(real_p, real)
             if llms is not None:
                 ecrire(llms_p, llms)
             a['statut'] = 'publie'
