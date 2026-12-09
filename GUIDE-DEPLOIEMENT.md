@@ -1,6 +1,12 @@
 # 🚀 Guide de mise en ligne du site IPP Renovare
 
-Ce guide explique **comment mettre votre nouveau site sur internet**, étape par étape, sans aucune connaissance technique requise.
+> **⚠️ Guide périmé (mise en place de mai 2026), à ne plus suivre.** Le site ne se dépose plus à la main
+> sur Netlify (ni glisser-déposer, ni ZIP, ni `netlify deploy`) : un dépôt manuel effacerait les articles
+> publiés entre-temps par le robot et mettrait en ligne des fichiers internes. Aujourd'hui, le site se met
+> à jour tout seul à chaque envoi (push) sur GitHub, adresse https://ipprenovare.fr.
+> Voir `_programmes/LISEZMOI.md` pour les articles programmés.
+
+Ce guide expliquait **comment mettre votre nouveau site sur internet**, étape par étape, sans aucune connaissance technique requise.
 
 Durée totale estimée : **30 minutes**.
 

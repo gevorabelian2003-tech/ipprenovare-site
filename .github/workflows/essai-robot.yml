@@ -1,0 +1,45 @@
+# ESSAI UNIQUE, À SUPPRIMER APRÈS USAGE.
+# Vérifie, avant la première vraie publication, que le robot sait enregistrer puis envoyer un commit
+# sur main avec les mêmes réglages que publication-programmee.yml (checkout@v7, setup-python@v7, droits
+# contents: write, pull --rebase puis push). Il envoie un commit vide (aucun fichier ne change).
+# Se lance seul quand ce fichier est envoyé sur GitHub.
+name: Essai du robot (envoi vers GitHub)
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/essai-robot.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication-programmee
+  cancel-in-progress: false
+
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Le script du robot tourne (simulation, rien n'est écrit)
+        run: python .github/scripts/publier_programmes.py --essai
+
+      - name: Envoi d'un commit vide (même méthode que la publication)
+        run: |
+          git config user.name "publication-auto"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "Essai du robot de publication (commit vide, rien ne change sur le site)"
+          for essai in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && echo "Essai réussi : le robot peut enregistrer et envoyer ses publications." && exit 0
+            sleep 20
+          done
+          echo "::error::Envoi vers GitHub impossible après 3 essais"
+          exit 1

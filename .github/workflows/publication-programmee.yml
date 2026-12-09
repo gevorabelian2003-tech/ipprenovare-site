@@ -1,10 +1,11 @@
 # Publie automatiquement les articles programmés dans _programmes/calendrier.json
-# Tous les jours à 5h30 UTC (6h30 en hiver, 7h30 en été à Paris). Peut aussi être lancé à la main.
+# Tous les jours vers 4h17 UTC (5h17 en hiver, 6h17 en été à Paris). GitHub retarde souvent ce départ
+# de plusieurs heures : la page reçoit quand même la date du jour. Peut aussi être lancé à la main.
 name: Publication programmée des articles
 
 on:
   schedule:
-    - cron: '30 5 * * *'
+    - cron: '17 4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -18,11 +19,11 @@ jobs:
   publier:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 

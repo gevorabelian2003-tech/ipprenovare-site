@@ -2,7 +2,8 @@
 """
 Publication programmée des articles d'IPP Renovare.
 
-Lancé chaque matin par GitHub Actions (.github/workflows/publication-programmee.yml).
+Lancé chaque jour par GitHub Actions (.github/workflows/publication-programmee.yml) ; GitHub peut
+retarder l'exécution de plusieurs heures, la date de mise en ligne reste celle du jour (heure de Paris).
 Pour chaque article de _programmes/calendrier.json dont la date est arrivée (heure de Paris) :
   1. remplace les repères de date dans _programmes/<slug>.html et le place à la racine du site ;
   2. ajoute sa carte en tête de la grille de blog.html (juste après <!-- CMS:END -->) ;
@@ -11,7 +12,8 @@ Pour chaque article de _programmes/calendrier.json dont la date est arrivée (he
      aux fiches liées à cette page (attribut data-page) ;
   5. ajoute la page dans la liste d'articles de llms.txt ;
   6. note la publication dans le calendrier (enregistré après chaque article).
-Filet de sécurité : un lien vers une page du site pas encore en ligne est retiré (son texte reste).
+Filet de sécurité : un lien vers une page du site pas encore en ligne est mis en attente (son texte
+reste) puis rétabli automatiquement le jour où la page visée est publiée.
 Toute anomalie (date illisible, fichier absent…) est signalée et fait échouer le job
 à la fin, sans empêcher la publication des autres articles du jour.
 Python standard uniquement. Options : --essai (ne rien écrire) ; --date AAAA-MM-JJ simule un autre jour
@@ -87,18 +89,55 @@ def activer_carte(real, slug):
     return real, n
 
 
-def retirer_liens_morts(html, slug):
-    """Filet de sécurité : un lien vers une page du site qui n'est pas (encore) en ligne est retiré,
-    son texte reste. Renvoie (html, liste des pages concernées)."""
+def retirer_liens_morts(html, slug, a_venir=()):
+    """Filet de sécurité : un lien vers une page du site qui n'est pas (encore) en ligne est mis en
+    attente : son texte reste, la balise du lien est gardée dans data-lien, et remettre_liens() la
+    rétablit le jour où la page visée est publiée. Les pages publiées pendant ce même passage
+    (a_venir) comptent comme en ligne. Renvoie (html, liste des pages concernées)."""
     morts = []
     def verifier(m):
-        cible = m.group(2).split('#')[0]
-        if cible == slug + '.html' or os.path.exists(os.path.join(SITE, cible)):
+        if m.group(1):  # commentaire HTML : laissé tel quel (un lien commenté n'est pas affiché)
+            return m.group(0)
+        balise, cible, texte = m.group(2), m.group(3).split('#')[0], m.group(4)
+        if cible == slug + '.html' or cible in a_venir or os.path.exists(os.path.join(SITE, cible)):
             return m.group(0)
         morts.append(cible)
-        return m.group(3)
-    html = re.sub(r'<a\s([^>]*?)href="(?!https?:|mailto:|tel:|#|/)([^"/]+\.html(?:#[^"]*)?)"[^>]*>(.*?)</a>', verifier, html, flags=re.S)
+        return (f'<span data-lien-attente="{cible}" data-lien="{html_attr(balise)}">'
+                f'{texte}</span><!--/lien-attente-->')
+    html = re.sub(r'(<!--.*?-->)|(<a\s[^>]*?href="(?!https?:|mailto:|tel:|#|/)([^"/]+\.html(?:#[^"]*)?)"[^>]*>)(.*?)</a>',
+                  verifier, html, flags=re.S)
     return html, morts
+
+
+def html_attr(t):
+    return t.replace('&', '&amp;').replace('"', '&quot;').replace('<', '&lt;').replace('>', '&gt;')
+
+
+def html_texte(t):
+    return t.replace('&lt;', '<').replace('&gt;', '>').replace('&quot;', '"').replace('&amp;', '&')
+
+
+def remettre_liens(slug):
+    """Rétablit, dans les pages de la racine, les liens mis en attente vers <slug>.html.
+    Renvoie {chemin: (nouveau html, nombre de liens rétablis)}."""
+    motif = re.compile(r'<span data-lien-attente="' + re.escape(slug + '.html')
+                       + r'" data-lien="([^"]*)">(.*?)</span><!--/lien-attente-->', re.S)
+    modifs = {}
+    for nom in sorted(os.listdir(SITE)):
+        if not nom.endswith('.html'):
+            continue
+        p = os.path.join(SITE, nom)
+        try:
+            s = lire(p)
+        except (UnicodeDecodeError, OSError) as e:
+            print(f'::warning::{nom} illisible ({e.__class__.__name__}) : ignoré pour le rétablissement des liens')
+            continue
+        if f'data-lien-attente="{slug}.html"' not in s:
+            continue
+        s2, k = motif.subn(lambda m: html_texte(m.group(1)) + m.group(2) + '</a>', s)
+        if k:
+            modifs[p] = (s2, k)
+    return modifs
 
 
 def ajout_llms(llms, a):
@@ -118,51 +157,74 @@ def date_fr_de(d):
     return f'{"1er" if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}'
 
 
+OBLIGATOIRES = ('slug', 'date', 'categorie', 'categorie_libelle', 'meta', 'titre', 'extrait')
+
+
+def preparer(a, jour):
+    """Contrôles d'un article non publié. Renvoie (statut, détail) :
+    ('attendre', None) si sa date n'est pas arrivée, ('erreur', message), ou ('ok', html daté)."""
+    try:
+        date_a = datetime.date.fromisoformat(str(a.get('date', '')).strip())
+    except ValueError:
+        return 'erreur', f'date illisible pour {a.get("slug", "?")} : « {a.get("date")} » (format attendu AAAA-MM-JJ)'
+    if date_a > jour:
+        return 'attendre', None
+    manque = [k for k in OBLIGATOIRES if not str(a.get(k, '')).strip()]
+    if manque:
+        return 'erreur', f'{a.get("slug", "?")} : champ(s) manquant(s) {manque}'
+    src = os.path.join(PROG, a['slug'] + '.html')
+    if not os.path.exists(src):
+        return 'erreur', f'{a["slug"]} : fichier _programmes/{a["slug"]}.html absent'
+    if os.path.exists(os.path.join(SITE, a['slug'] + '.html')):
+        return 'erreur', f'{a["slug"]} : une page du même nom existe déjà à la racine'
+    d = jour  # date réelle de mise en ligne
+    mois_annee = f'{MOIS[d.month - 1].capitalize()} {d.year}'
+    html = lire(src)
+    html = html.replace('{{DATE_ISO}}', d.isoformat()).replace('{{DATE_FR}}', date_fr_de(d)).replace('{{MOIS_ANNEE}}', mois_annee)
+    if '{{' in html:
+        return 'erreur', f'{a["slug"]} : repère {{{{…}}}} non remplacé'
+    return 'ok', html
+
+
 def main():
     # --date AAAA-MM-JJ simule un autre jour SANS rien écrire, sauf si l'on ajoute --ecrire
     essai = '--essai' in sys.argv or ('--date' in sys.argv and '--ecrire' not in sys.argv)
     jour = aujourd_hui()
     cal = json.loads(lire_cal())
     erreurs, publies = [], []
-    obligatoires = ('slug', 'date', 'categorie', 'categorie_libelle', 'meta', 'titre', 'extrait')
+    # pages publiées pendant ce passage : comptent comme en ligne pour les liens entre elles
+    a_venir = {a['slug'] + '.html' for a in cal['articles']
+               if a.get('statut') != 'publie' and preparer(a, jour)[0] == 'ok'}
+    # toutes les pages encore programmées (un lien vers l'une d'elles sera rétabli à sa publication)
+    programmes = {str(a.get('slug', '')) + '.html' for a in cal['articles'] if a.get('statut') != 'publie'}
     for a in cal['articles']:
         if a.get('statut') == 'publie':
             continue
-        try:
-            date_a = datetime.date.fromisoformat(str(a.get('date', '')).strip())
-        except ValueError:
-            erreurs.append(f'date illisible pour {a.get("slug", "?")} : « {a.get("date")} » (format attendu AAAA-MM-JJ)')
+        etat, detail = preparer(a, jour)
+        if etat == 'attendre':
             continue
-        if date_a > jour:
+        if etat == 'erreur':
+            erreurs.append(detail)
             continue
-        manque = [k for k in obligatoires if not str(a.get(k, '')).strip()]
-        if manque:
-            erreurs.append(f'{a.get("slug", "?")} : champ(s) manquant(s) {manque}')
-            continue
+        html = detail
         src = os.path.join(PROG, a['slug'] + '.html')
         dst = os.path.join(SITE, a['slug'] + '.html')
-        if not os.path.exists(src):
-            erreurs.append(f'{a["slug"]} : fichier _programmes/{a["slug"]}.html absent')
-            continue
-        if os.path.exists(dst):
-            erreurs.append(f'{a["slug"]} : une page du même nom existe déjà à la racine')
-            continue
         d = jour  # date réelle de mise en ligne
         mois_annee = f'{MOIS[d.month - 1].capitalize()} {d.year}'
-        html = lire(src)
-        html = html.replace('{{DATE_ISO}}', d.isoformat()).replace('{{DATE_FR}}', date_fr_de(d)).replace('{{MOIS_ANNEE}}', mois_annee)
-        if '{{' in html:
-            erreurs.append(f'{a["slug"]} : repère {{{{…}}}} non remplacé')
-            continue
         blog = lire(os.path.join(SITE, 'blog.html'))
         if f'href="{a["slug"]}.html"' not in blog:
             if '<!-- CMS:END -->' not in blog:
                 erreurs.append('repère <!-- CMS:END --> introuvable dans blog.html')
                 break
             blog = blog.replace('<!-- CMS:END -->', '<!-- CMS:END -->' + carte(a, mois_annee), 1)
-        html, morts = retirer_liens_morts(html, a['slug'])
+        html, morts = retirer_liens_morts(html, a['slug'], a_venir)
         for m in morts:
-            print(f'Attention : lien vers {m} retiré de {a["slug"]} (page pas encore en ligne)')
+            if m in programmes:
+                print(f'::warning::Lien vers {m} mis en attente dans {a["slug"]} (page pas encore en ligne) : '
+                      f'il sera rétabli automatiquement le jour où le robot publiera {m}.')
+            else:
+                erreurs.append(f'{a["slug"]} : lien vers {m}, page absente du site et du calendrier '
+                               f'(faute de frappe ?) : le texte est gardé sans lien, à corriger')
         real_p = os.path.join(SITE, 'realisations.html')
         real, n_cartes = activer_carte(lire(real_p), a['slug']) if os.path.exists(real_p) else (None, 0)
         sm = lire(os.path.join(SITE, 'sitemap.xml'))
@@ -183,6 +245,10 @@ def main():
                 ecrire(real_p, real)
             if llms is not None:
                 ecrire(llms_p, llms)
+            # liens mis en attente vers cette page dans des pages déjà en ligne : rétablis
+            for p_lien, (s_lien, k) in remettre_liens(a['slug']).items():
+                ecrire(p_lien, s_lien)
+                print(f'{k} lien(s) vers {a["slug"]}.html rétabli(s) dans {os.path.basename(p_lien)}')
             a['statut'] = 'publie'
             a['publie_le'] = d.isoformat()
             ecrire(CAL, json.dumps(cal, ensure_ascii=False, indent=2) + '\n')  # enregistré tout de suite

@@ -2,8 +2,14 @@
 
 [build]
     publish = "."
-    # Génère les articles créés via /admin (Markdown -> HTML) à chaque déploiement
-    command = "python3 build.py"
+    # 1) Génère les articles créés via /admin (Markdown -> HTML) à chaque déploiement.
+    # 2) Retire ensuite du site publié les fichiers internes (le dépôt GitHub, lui, ne change pas) :
+    #    Netlify sert les fichiers sans tenir compte des majuscules (/_PROGRAMMES/...), alors que les
+    #    règles 404 ci-dessous en tiennent compte. Les règles restent en second filet.
+    #    netlify/functions reste : Netlify en a besoin après cette commande pour les fonctions de /admin.
+    #    Le ménage ne se fait que sur les serveurs de Netlify (NETLIFY=true), jamais sur un ordinateur
+    #    (la commande « netlify » en local définit NETLIFY_LOCAL), pour ne rien effacer du dossier de travail.
+    command = 'python3 build.py && if [ "$NETLIFY" = "true" ] && [ -z "$NETLIFY_LOCAL" ]; then rm -rf _programmes _articles _galerie README.md GUIDE-*.md create-og-image.py build.py; fi'
     functions = "netlify/functions"
 
 # Activer Netlify Identity pour l'authentification de l'admin
@@ -81,6 +87,12 @@
 
 [[redirects]]
     from = "/.github/*"
+    to = "/404.html"
+    status = 404
+    force = true
+
+[[redirects]]
+    from = "/_seo-reserve/*"
     to = "/404.html"
     status = 404
     force = true

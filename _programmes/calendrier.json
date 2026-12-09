@@ -109,6 +109,78 @@
       "meta": "8 min · Guide",
       "titre": "Isolation phonique d'un appartement : insonoriser un mur mitoyen et un plafond",
       "extrait": "Bruits aériens ou d'impact, contre-cloison désolidarisée pour un mur mitoyen, faux plafond acoustique, erreurs à éviter et limites : comment bien insonoriser un appartement."
+    },
+    {
+      "slug": "article-pose-faux-plafond-placo",
+      "date": "2027-02-26",
+      "categorie": "guide",
+      "categorie_libelle": "Guide",
+      "meta": "9 min · Guide",
+      "titre": "Poser un faux plafond en placo : ossature, suspentes, plaques et bandes",
+      "extrait": "Niveau, rails de rive, suspentes dans un support sain, fourrures, isolant, gaines, plaques à joints décalés puis bandes : la pose d'un faux plafond en placo, illustrée par nos chantiers."
+    },
+    {
+      "slug": "article-chantier-combles-poutre-apparente-placo",
+      "date": "2027-03-05",
+      "categorie": "projet",
+      "categorie_libelle": "Chantier",
+      "meta": "6 min · Chantier",
+      "titre": "Combles à poutre apparente : rampants, murs et cloison en plaques de plâtre",
+      "extrait": "Une poutre ancienne laissée apparente, des rampants, des murs, une cloison avec porte et des fenêtres de toit habillés en plaques de plâtre : un chantier de combles suivi en photos jusqu'aux bandes."
+    },
+    {
+      "slug": "article-niche-murale-placo",
+      "date": "2027-03-12",
+      "categorie": "guide",
+      "categorie_libelle": "Guide",
+      "meta": "8 min · Guide",
+      "titre": "Créer une niche murale en placo : de l'ossature à la finition",
+      "extrait": "Emplacement, cadre réservé dans l'ossature, renforts, retours, angles, éclairage et salle de bain : la niche en placo pas à pas, avec les photos d'une niche suivie sur l'un de nos chantiers."
+    },
+    {
+      "slug": "article-chantier-embrasures-fenetres-placo",
+      "date": "2027-03-19",
+      "categorie": "projet",
+      "categorie_libelle": "Chantier",
+      "meta": "6 min · Chantier",
+      "titre": "Embrasures de fenêtres habillées dans un appartement ancien",
+      "extrait": "Des murs épais, une fenêtre neuve au fond d'une embrasure profonde : voici en photos les reprises d'enduit, l'embrasure terminée et une fenêtre de toit habillée en plaques de plâtre."
+    },
+    {
+      "slug": "article-isolation-plafond-garage",
+      "date": "2027-03-26",
+      "categorie": "guide",
+      "categorie_libelle": "Guide",
+      "meta": "8 min · Guide",
+      "titre": "Isoler le plafond d'un garage ou d'un sous-sol : panneaux, ossature ou flocage",
+      "extrait": "Panneaux chevillés, laine sur ossature ou flocage : comment isoler le plafond d'un garage ou d'un sous-sol, ce qu'il faut vérifier (hauteur, réseaux, incendie) et ce que vaut un isolant mince."
+    },
+    {
+      "slug": "article-chantier-grenier-pierre-rampant-placo",
+      "date": "2027-04-02",
+      "categorie": "projet",
+      "categorie_libelle": "Chantier",
+      "meta": "6 min · Chantier",
+      "titre": "Grenier aux murs de pierre : placo sous toiture et faîtage coffré",
+      "extrait": "Placo sous toiture dans un grenier ancien aux murs de pierre brute : rampant en plaques de plâtre, bandes sur les joints, vis enduites et faîtage coffré, en cinq photos de fin 2025."
+    },
+    {
+      "slug": "article-duree-travaux-placo",
+      "date": "2027-04-09",
+      "categorie": "guide",
+      "categorie_libelle": "Guide",
+      "meta": "9 min · Guide",
+      "titre": "Combien de temps pour isoler et plaquer une pièce ? Exemples réels",
+      "extrait": "Isoler et plaquer une pièce : l'ordre des étapes, ce qui fait varier la durée, un repère indicatif et quatre de nos chantiers en photos datées, avec ce que ces dates ne disent pas."
+    },
+    {
+      "slug": "article-chantiers-peinture-mur-accent-escalier",
+      "date": "2027-04-16",
+      "categorie": "projet",
+      "categorie_libelle": "Chantier",
+      "meta": "6 min · Chantier",
+      "titre": "Peinture intérieure : un mur d'accent bordeaux et une cage d'escalier repeinte",
+      "extrait": "Un mur bordeaux sur fond clair, deux bandes de couleur autour d'un panneau en bois, puis une cage d'escalier repeinte en grège, de l'entrée à l'étage : deux chantiers de peinture en photos."
     }
   ]
 }

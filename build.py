@@ -4,13 +4,30 @@ Moteur de génération des articles créés via l'interface /admin (Decap CMS).
 Lit les fichiers Markdown de _articles/ et :
  1. génère une page article-cms-<slug>.html pour chacun (même style que les articles existants)
  2. injecte les cartes correspondantes dans blog.html entre les marqueurs CMS
+ 3. ajoute ces pages à sitemap.xml et à llms.txt (copie publiée seulement, le dépôt ne change pas)
 Pur Python (stdlib) — aucune dépendance, ne casse jamais le site existant.
 """
-import os, re, html, datetime, unicodedata
+import os, re, html, json, datetime, unicodedata
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 DOSSIER_ARTICLES = os.path.join(ICI, "_articles")
 DOSSIER_GALERIE = os.path.join(ICI, "_galerie")
+SITE_URL = "https://ipprenovare.fr"
+
+
+def url_image(meta):
+    """Adresse complète de l'image de couverture choisie dans /admin, sinon l'image de partage du site."""
+    img = meta.get("image", "").strip()
+    if img.startswith("http://") or img.startswith("https://"):
+        return img
+    if img:
+        return SITE_URL + "/" + img.lstrip("/")
+    return SITE_URL + "/assets/images/og-image.jpg"
+
+
+def json_ld(obj):
+    """JSON-LD sûr dans une balise <script> (aucun « </ » ne peut la fermer)."""
+    return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
 
 # ---------- Mini-convertisseur Markdown -> HTML (sous-ensemble suffisant) ----------
 def md_inline(t):
@@ -63,36 +80,92 @@ def md_to_html(md):
     return "\n".join(out)
 
 # ---------- Parse frontmatter YAML simple (clé: valeur) ----------
+def _guillemets(v):
+    """Retire les guillemets YAML d'une valeur sur une ligne (après recollage des lignes de suite)."""
+    if len(v) >= 2 and v[0] == v[-1] == '"':
+        try:
+            return json.loads(v)          # \" \\ \n \t \uXXXX : mêmes échappements que JSON
+        except ValueError:
+            return v[1:-1].replace('\\"', '"').replace('\\\\', '\\')
+    if len(v) >= 2 and v[0] == v[-1] == "'":
+        return v[1:-1].replace("''", "'")
+    return v
+
+
 def parse_article(chemin):
+    """En-tête YAML tel que l'écrit Decap CMS : valeurs coupées sur plusieurs lignes (vers 80 colonnes),
+    blocs |- et >-, guillemets doubles avec barres obliques, guillemets simples avec ''."""
     txt = open(chemin, encoding="utf-8").read()
     meta, corps = {}, txt
     m = re.match(r'^---\s*\n(.*?)\n---\s*\n?(.*)$', txt, re.DOTALL)
     if m:
-        for ligne in m.group(1).split("\n"):
-            if ":" in ligne:
-                k, v = ligne.split(":", 1)
-                meta[k.strip()] = v.strip().strip('"').strip("'")
+        lignes = m.group(1).split("\n")
+        i = 0
+        while i < len(lignes):
+            ligne = lignes[i]
+            i += 1
+            if not ligne.strip() or ligne[0] in " \t#" or ":" not in ligne:
+                continue
+            k, v = ligne.split(":", 1)
+            v = v.strip()
+            suite = []                    # lignes en retrait (ou vides) qui continuent la valeur
+            while i < len(lignes) and (not lignes[i].strip() or lignes[i][0] in " \t"):
+                suite.append(lignes[i])
+                i += 1
+            if re.fullmatch(r'[|>][1-9]?[+-]?|[|>][+-][1-9]', v):   # bloc |- ou >- (texte sur plusieurs lignes)
+                pleines = [s.strip() for s in suite]
+                v = ("\n" if v[0] == "|" else " ").join(pleines).strip()
+            else:
+                for s in (s.strip() for s in suite if s.strip()):
+                    # entre guillemets doubles, un « \ » en fin de ligne recolle sans espace
+                    if v.startswith('"') and re.search(r'(?<!\\)(?:\\\\)*\\$', v):
+                        v = v[:-1] + s
+                    else:
+                        v = v + " " + s
+                v = _guillemets(v)
+            meta[k.strip()] = v.strip()
         corps = m.group(2)
     return meta, corps
 
-CATS = {"guide":"Guide","prix":"Prix & budget","projet":"Projet","local":"Local","tendance":"Tendance"}
+CATS = {"guide":"Guide","prix":"Prix et budget","projet":"Projet","local":"Local","tendance":"Tendance"}
 
 def slug_de(nom):
     return re.sub(r'\.md$', '', os.path.basename(nom))
 
 def page_article(meta, corps_html, slug):
-    titre = html.escape(meta.get("title","Article"))
-    desc = html.escape(meta.get("description",""))
+    titre_brut = meta.get("title","Article")
+    desc_brut = meta.get("description","")
+    auteur_brut = meta.get("author","Abelyan Arkadi")
+    titre = html.escape(titre_brut)
+    desc = html.escape(desc_brut)
     cat = meta.get("category","guide")
     badge = CATS.get(cat, "Article")
     date = meta.get("date","")[:10]
-    auteur = html.escape(meta.get("author","Abelyan Arkadi"))
+    auteur = html.escape(auteur_brut)
     readtime = meta.get("readtime","6")
     try:
         d = datetime.date.fromisoformat(date); date_fr = d.strftime("%d/%m/%Y")
     except Exception:
         date_fr = date
     fichier = f"article-cms-{slug}.html"
+    url = f"{SITE_URL}/{fichier}"
+    image = url_image(meta)
+    article_ld = {
+        "@context": "https://schema.org", "@type": "BlogPosting",
+        "headline": titre_brut, "description": desc_brut, "image": image,
+        "author": {"@type": "Person", "name": auteur_brut, "url": f"{SITE_URL}/a-propos.html"},
+        "publisher": {"@type": "Organization", "name": "IPP Renovare",
+                      "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/assets/images/logo.png"}},
+        "datePublished": date, "dateModified": date, "mainEntityOfPage": url, "articleSection": badge,
+    }
+    fil_ld = {
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Accueil", "item": f"{SITE_URL}/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE_URL}/blog.html"},
+            {"@type": "ListItem", "position": 3, "name": titre_brut, "item": url},
+        ],
+    }
     entete, pied = gabarit_commun()
     return fichier, f"""<!DOCTYPE html>
 <html lang="fr">
@@ -100,7 +173,7 @@ def page_article(meta, corps_html, slug):
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="only light">
-    <meta name="darkreader-lock">
+    <meta name="darkreader-lock" content="">
     <title>{titre} | IPP Renovare</title>
     <meta name="description" content="{desc}">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -115,13 +188,16 @@ def page_article(meta, corps_html, slug):
     <meta property="og:title" content="{titre}">
     <meta property="og:description" content="{desc}">
     <meta property="og:url" content="https://ipprenovare.fr/{fichier}">
-    <meta property="og:image" content="https://ipprenovare.fr/assets/images/og-image.jpg">
+    <meta property="og:image" content="{html.escape(image)}">
     <meta name="theme-color" content="#a50e17">
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/css/styles.css?v=20261208c">
     <script type="application/ld+json">
-    {{"@context":"https://schema.org","@type":"BlogPosting","headline":"{titre}","description":"{desc}","author":{{"@type":"Person","name":"{auteur}"}},"publisher":{{"@type":"Organization","name":"IPP Renovare","logo":{{"@type":"ImageObject","url":"https://ipprenovare.fr/assets/images/logo.png"}}}},"datePublished":"{date}","mainEntityOfPage":"https://ipprenovare.fr/{fichier}"}}
+    {json_ld(article_ld)}
+    </script>
+    <script type="application/ld+json">
+    {json_ld(fil_ld)}
     </script>
 </head>
 <body>
@@ -130,7 +206,7 @@ def page_article(meta, corps_html, slug):
     <main id="contenu">
     <section class="article-banniere">
         <div class="article-banniere-contenu">
-            <nav class="breadcrumb"><a href="/">Accueil</a><span class="sep">›</span><a href="blog.html">Blog</a><span class="sep">›</span>{badge}</nav>
+            <nav class="breadcrumb"><a href="/">Accueil</a><span class="sep">›</span><a href="blog.html">Blog</a><span class="sep">›</span>{titre}</nav>
             <span class="surtitre" style="color: var(--rouge);">{badge}</span>
             <h1>{titre}</h1>
             <div class="article-banniere-meta">
@@ -177,9 +253,12 @@ def carte_blog(meta, slug):
     except Exception:
         date_fr = date
     rt = meta.get("readtime","6")
+    img = meta.get("image", "").strip()
+    vignette = (f'<img src="{html.escape(img)}" alt="" width="640" height="360" loading="lazy" decoding="async">'
+                if img else '')
     return f'''                <article class="article-carte fade-in" data-categorie="{cat}">
                     <a class="article-carte-lien" href="article-cms-{slug}.html">
-                        <div class="article-image"></div>
+                        <div class="article-image">{vignette}</div>
                         <div class="article-corps">
                             <span class="article-categorie">{badge}</span>
                             <div class="article-meta">{date_fr} · {rt} min · {sub}</div>
@@ -285,7 +364,7 @@ def galerie():
     auto += "<!-- GALERIE-AUTO:END -->"
     album = re.sub(r'<!-- GALERIE-AUTO:START -->.*?<!-- GALERIE-AUTO:END -->', lambda m: auto, album, flags=re.DOTALL)
 
-    open(album_path, "w", encoding="utf-8").write(album)
+    open(album_path, "w", encoding="utf-8", newline="").write(album)
     return n
 
 def main():
@@ -297,7 +376,7 @@ def main():
                 slug = slug_de(f)
                 corps_html = md_to_html(corps)
                 fichier, page = page_article(meta, corps_html, slug)
-                open(os.path.join(ICI, fichier), "w", encoding="utf-8").write(page)
+                open(os.path.join(ICI, fichier), "w", encoding="utf-8", newline="").write(page)
                 articles.append((meta, slug, meta.get("date","")))
     # trier par date décroissante
     articles.sort(key=lambda x: x[2], reverse=True)
@@ -309,9 +388,37 @@ def main():
     bloc = f"<!-- CMS:START -->\n{cartes}\n                <!-- CMS:END -->"
     if "<!-- CMS:START -->" in blog and "<!-- CMS:END -->" in blog:
         blog = re.sub(r'<!-- CMS:START -->.*?<!-- CMS:END -->', lambda m: bloc, blog, flags=re.DOTALL)
-        open(blog_path, "w", encoding="utf-8").write(blog)
+        open(blog_path, "w", encoding="utf-8", newline="").write(blog)
+    try:
+        referencer(articles)
+    except Exception as e:  # le référencement ne doit jamais bloquer la mise en ligne
+        print(f"build.py : sitemap/llms non complétés ({e})")
     nb_photos = galerie()
     print(f"build.py : {len(articles)} article(s) CMS généré(s), {nb_photos} photo(s) de galerie rangée(s)")
+
+
+def referencer(articles):
+    """Ajoute les pages du CMS à sitemap.xml et à llms.txt, une seule fois chacune."""
+    if not articles:
+        return
+    sm_p, llms_p = os.path.join(ICI, "sitemap.xml"), os.path.join(ICI, "llms.txt")
+    sm = open(sm_p, encoding="utf-8", newline="").read()
+    llms = open(llms_p, encoding="utf-8", newline="").read() if os.path.exists(llms_p) else None
+    nl = "\r\n" if "\r\n" in (llms or "") else "\n"
+    for meta, slug, date in articles:
+        loc = f"{SITE_URL}/article-cms-{slug}.html"
+        if loc not in sm and "</urlset>" in sm:
+            lastmod = f"<lastmod>{date[:10]}</lastmod>" if re.match(r"\d{4}-\d{2}-\d{2}$", date[:10]) else ""
+            sm = sm.replace("</urlset>", f"    <url><loc>{loc}</loc>{lastmod}<changefreq>monthly</changefreq><priority>0.8</priority></url>\n</urlset>", 1)
+        if llms is not None and loc not in llms:
+            rubrique = "Projets" if meta.get("category") == "projet" else "Guides pratiques"
+            m = re.search(r"\*\*" + rubrique + r" :\*\*(?:" + re.escape(nl) + r"- [^\r\n]*)*", llms)
+            if m:
+                titre = " ".join(meta.get("title", "Article").split())
+                llms = llms[:m.end()] + f"{nl}- {titre} : {loc}" + llms[m.end():]
+    open(sm_p, "w", encoding="utf-8", newline="").write(sm)
+    if llms is not None:
+        open(llms_p, "w", encoding="utf-8", newline="").write(llms)
 
 if __name__ == "__main__":
     main()
