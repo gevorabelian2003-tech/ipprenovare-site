@@ -18,7 +18,9 @@
       "categorie_libelle": "Chantier",
       "meta": "5 min · Placo et isolation",
       "titre": "Isolation, pose placo et bandes : une pièce de vie de l'ossature à la finition",
-      "extrait": "Isolation en fibre de bois et laine de verre, ossature métallique, pose placo, bandes puis finition lisse : une grande pièce de vie suivie en photos, du 17 au 30 juin 2026."
+      "extrait": "Isolation en fibre de bois et laine de verre, ossature métallique, pose placo, bandes puis finition lisse : une grande pièce de vie suivie en photos, du 17 au 30 juin 2026.",
+      "statut": "publie",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "article-chantier-appartement-ancien-doublage-faux-plafond",
