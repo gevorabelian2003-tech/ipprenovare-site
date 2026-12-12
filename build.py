@@ -179,9 +179,10 @@ def page_article(meta, corps_html, slug):
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="{auteur}">
     <link rel="canonical" href="https://ipprenovare.fr/{fichier}">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/favicon-192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
     <link rel="shortcut icon" href="/favicon.ico">
     <meta property="og:type" content="article">
