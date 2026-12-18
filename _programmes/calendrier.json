@@ -29,7 +29,9 @@
       "categorie_libelle": "Chantier",
       "meta": "6 min · Chantier",
       "titre": "Appartement ancien : doublage isolant et faux plafond en placo",
-      "extrait": "Un appartement ancien suivi en photos : laine minérale sur ossature métallique, faux plafond sur suspentes sous l'ancien plafond fissuré, bandes, puis deux avant/après pris au même endroit."
+      "extrait": "Un appartement ancien suivi en photos : laine minérale sur ossature métallique, faux plafond sur suspentes sous l'ancien plafond fissuré, bandes, puis deux avant/après pris au même endroit.",
+      "statut": "publie",
+      "publie_le": "2026-12-18"
     },
     {
       "slug": "article-bandes-joints-placo-etapes",
