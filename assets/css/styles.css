@@ -3028,3 +3028,11 @@ h3 { font-weight: 600; }
 .liens-utiles a { color: var(--rouge); font-weight: 600; }
 /* Site prévu en clair : pas de mode sombre forcé par le navigateur */
 :root { color-scheme: only light; }
+
+/* Grille services : carte seule centrée sur sa ligne (7 services depuis décembre 2026) */
+@media (min-width: 969px) {
+    .grille-services > :last-child:nth-child(3n+1) { grid-column: 2; }
+}
+@media (min-width: 601px) and (max-width: 968px) {
+    .grille-services > :last-child:nth-child(2n+1) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 1rem); }
+}

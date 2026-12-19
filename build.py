@@ -193,7 +193,7 @@ def page_article(meta, corps_html, slug):
     <meta name="theme-color" content="#a50e17">
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261208c">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261219a">
     <script type="application/ld+json">
     {json_ld(article_ld)}
     </script>

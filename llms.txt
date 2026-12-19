@@ -24,7 +24,8 @@ IPP Renovare n'est pas certifiée RGE : ses travaux n'ouvrent pas droit à MaPri
 3. **Faux plafonds** : plafonds suspendus sur ossature, intégration de spots et d'éclairage LED, isolation sous plafond
 4. **Isolation intérieure** : murs par l'intérieur, combles aménagés, cloisons et plafonds acoustiques, en laine minérale ou isolants biosourcés
 5. **Enduits décoratifs** : stuc, tadelakt, béton ciré et finitions à effet
-6. **Rénovation intérieure** : coordination du chantier, plâtrerie, cloisons, isolation, peinture et finitions ; l'électricité et la plomberie sont confiées à des artisans partenaires, assurés pour leur métier
+6. **Peinture intérieure** : préparation des supports (rebouchage, enduits, ponçage), peinture des murs et plafonds, cages d'escalier, murs d'accent, papier peint
+7. **Rénovation intérieure** : coordination du chantier, plâtrerie, cloisons, isolation, peinture et finitions ; l'électricité et la plomberie sont confiées à des artisans partenaires, assurés pour leur métier
 
 ## Coordonnées
 
@@ -56,6 +57,7 @@ IPP Renovare n'est pas certifiée RGE : ses travaux n'ouvrent pas droit à MaPri
 - Faux plafonds : https://ipprenovare.fr/service-faux-plafonds.html
 - Isolation : https://ipprenovare.fr/service-isolation.html
 - Enduits décoratifs : https://ipprenovare.fr/service-enduits.html
+- Peinture intérieure : https://ipprenovare.fr/service-peinture.html
 - Rénovation intérieure : https://ipprenovare.fr/service-renovation.html
 - Plâtrier plaquiste à Nancy : https://ipprenovare.fr/platrier-nancy.html
 - Plâtrier à Laxou : https://ipprenovare.fr/platrier-laxou.html
