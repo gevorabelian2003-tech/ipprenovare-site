@@ -62,21 +62,6 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    const mouvementReduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    /* --- 3c. Barre de progression de lecture (uniquement sur les articles) --- */
-    const contenuArticle = document.querySelector('.article-contenu');
-    if (contenuArticle && !mouvementReduit) {
-        const progres = document.createElement('div');
-        progres.className = 'progression-lecture';
-        document.body.appendChild(progres);
-        window.addEventListener('scroll', () => {
-            const hauteurTotale = document.documentElement.scrollHeight - window.innerHeight;
-            const progression = hauteurTotale > 0 ? (window.scrollY / hauteurTotale) * 100 : 0;
-            progres.style.width = progression + '%';
-        }, { passive: true });
-    }
-
     /* --- 4. Chiffres du bandeau confiance : valeur affichée tout de suite --- */
     document.querySelectorAll('[data-compteur]').forEach(el => { el.textContent = parseInt(el.dataset.compteur, 10) + (el.dataset.suffixe || ''); });
 
