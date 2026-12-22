@@ -51,14 +51,12 @@
     <meta name="format-detection" content="telephone=yes">
 
     <!-- Préchargement de l'image héros (LCP) — accélère l'affichage principal -->
-    <link rel="preload" as="image" href="assets/images/hero-accueil-1920.webp" imagesrcset="assets/images/hero-accueil-960.webp 960w, assets/images/hero-accueil-1280.webp 1280w, assets/images/hero-accueil-1920.webp 1920w" imagesizes="100vw" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/hero-piece-de-vie-900.webp" imagesrcset="assets/images/hero-piece-de-vie-640.webp 640w, assets/images/hero-piece-de-vie-900.webp 900w, assets/images/hero-piece-de-vie-1200.webp 1200w" imagesizes="(max-width: 968px) 100vw, 50vw" type="image/webp" fetchpriority="high">
 
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/assets/fonts/cormorant-garamond-italique.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261219a">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222a">
 
     <!-- ============= SCHEMA.ORG : aide Google à comprendre votre entreprise ============= -->
     <script type="application/ld+json">
@@ -389,6 +387,7 @@
                     <li><a href="a-propos.html">À propos</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
+                <a href="tel:+33781222522" class="nav-tel">07&nbsp;81&nbsp;22&nbsp;25&nbsp;22</a>
                 <a href="contact.html" class="btn btn-primaire">Devis gratuit</a>
                 <button class="menu-burger" type="button" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
             </nav>
@@ -399,9 +398,8 @@
 
     <!-- ===================== HERO ===================== -->
     <section class="hero">
-        <div class="hero-fond"><img src="assets/images/hero-accueil-1920.webp" srcset="assets/images/hero-accueil-960.webp 960w, assets/images/hero-accueil-1280.webp 1280w, assets/images/hero-accueil-1920.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Pièce rénovée par IPP Renovare" fetchpriority="high"></div>
         <div class="hero-contenu">
-            <span class="hero-surtitre surtitre">Artisan installé à Laxou depuis 2019</span>
+            <span class="surtitre">Artisan installé à Laxou depuis 2019</span>
             <h1>Plâtrier plaquiste<br>dans le <em>Grand Nancy</em></h1>
             <p class="hero-sous">
                 Cloisons et doublages en placo, faux plafonds, isolation intérieure et plâtrerie : nous intervenons
@@ -410,13 +408,11 @@
             </p>
             <div class="hero-boutons">
                 <a href="contact.html" class="btn btn-primaire btn-fleche">Demander un devis gratuit</a>
-                <a href="tel:+33781222522" class="btn btn-clair btn-appel-mobile">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
-                    07 81 22 25 22
-                </a>
-                <a href="realisations.html" class="btn btn-clair btn-realisations-desktop">Voir nos réalisations</a>
+                <a href="tel:+33781222522" class="btn btn-appel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> 07 81 22 25 22</a>
             </div>
+            <p class="hero-liens"><a href="realisations.html" class="lien">Voir nos réalisations</a> <a href="https://g.page/r/CSbdiw8WbeHHEAE" class="lien" target="_blank" rel="noopener">Voir nos avis Google</a></p>
         </div>
+        <div class="hero-fond"><img src="assets/images/hero-piece-de-vie-900.webp" srcset="assets/images/hero-piece-de-vie-640.webp 640w, assets/images/hero-piece-de-vie-900.webp 900w, assets/images/hero-piece-de-vie-1200.webp 1200w" sizes="(max-width: 968px) 100vw, 50vw" width="1200" height="900" alt="Pièce rénovée par IPP Renovare" fetchpriority="high"></div>
     </section>
 
     <!-- ===================== BANDEAU DE CONFIANCE ===================== -->
@@ -428,7 +424,7 @@
                     <div class="confiance-label">Plaquiste depuis</div>
                 </div>
                 <div class="confiance-item">
-                    <div class="confiance-chiffre"><span data-compteur="500" data-suffixe="+">500+</span></div>
+                    <div class="confiance-chiffre"><span>500+</span></div>
                     <div class="confiance-label">Chantiers réalisés</div>
                 </div>
                 <div class="confiance-item">
@@ -459,7 +455,7 @@
                     <div class="service-photo"><img src="assets/images/services/service-platrerie.webp" alt="Grande pièce aux murs et au plafond lisses" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Plâtrerie traditionnelle</h3>
                     <p>Enduits au plâtre, ragréages, lissage et finitions à l'ancienne : des murs droits, prêts à peindre.</p>
-                    <a href="service-platrerie.html">Notre plâtrerie traditionnelle →</a>
+                    <a href="service-platrerie.html">Notre plâtrerie traditionnelle&nbsp;→</a>
                 </article>
 
                 <!-- Service 2 : Cloisons sèches -->
@@ -467,7 +463,7 @@
                     <div class="service-photo"><img src="assets/images/services/service-cloisons.webp" alt="Cloison cintrée en placo autour de fenêtres en arc" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Cloisons et doublages</h3>
                     <p>Pose de placo BA13, cloisons coupe-feu, doublage thermique sur ossature métallique.</p>
-                    <a href="service-cloisons.html">Nos cloisons et doublages →</a>
+                    <a href="service-cloisons.html">Nos cloisons et doublages&nbsp;→</a>
                 </article>
 
                 <!-- Service 3 : Faux plafonds -->
@@ -475,7 +471,7 @@
                     <div class="service-photo"><img src="assets/images/services/service-faux-plafonds.webp" alt="Faux plafond avec éclairage LED et spots" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Faux plafonds</h3>
                     <p>Plafonds suspendus, intégration de spots LED, isolation phonique et thermique.</p>
-                    <a href="service-faux-plafonds.html">Nos faux plafonds →</a>
+                    <a href="service-faux-plafonds.html">Nos faux plafonds&nbsp;→</a>
                 </article>
 
                 <!-- Service 4 : Isolation -->
@@ -483,7 +479,7 @@
                     <div class="service-photo"><img src="assets/images/services/service-isolation.webp" alt="Pièce isolée par l'intérieur, panneaux posés" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Isolation thermique</h3>
                     <p>Isolation des murs, combles et cloisons avec laine minérale ou biosourcée. Confort été comme hiver.</p>
-                    <a href="service-isolation.html">Notre isolation thermique →</a>
+                    <a href="service-isolation.html">Notre isolation thermique&nbsp;→</a>
                 </article>
 
                 <!-- Service 5 : Enduits décoratifs -->
@@ -491,7 +487,7 @@
                     <div class="service-photo"><img src="assets/images/services/service-enduits.webp" alt="Pièce aux murs lisses et finis" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Enduits décoratifs</h3>
                     <p>Stuc vénitien, tadelakt, béton ciré et enduits à la chaux, posés à la main.</p>
-                    <a href="service-enduits.html">Nos enduits décoratifs →</a>
+                    <a href="service-enduits.html">Nos enduits décoratifs&nbsp;→</a>
                 </article>
 
                 <!-- Service 6 : Rénovation complète -->
@@ -499,7 +495,7 @@
                     <div class="service-photo"><img src="assets/images/services/service-renovation.webp" alt="Chambre rénovée, prête à vivre" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Rénovation complète</h3>
                     <p>Pilotage de votre projet de A à Z : démolition, plâtrerie, peinture, finitions clé en main.</p>
-                    <a href="service-renovation.html">Notre rénovation complète →</a>
+                    <a href="service-renovation.html">Notre rénovation complète&nbsp;→</a>
                 </article>
 
                 <!-- Service 7 : Peinture intérieure -->
@@ -507,80 +503,14 @@
                     <div class="service-photo"><img src="assets/images/services/service-peinture.webp" alt="Pièce de vie aux murs repeints, avec un panneau à tasseaux de bois" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Peinture intérieure</h3>
                     <p>Murs et plafonds préparés puis peints, cages d'escalier, murs d'accent et papier peint.</p>
-                    <a href="service-peinture.html">Notre peinture intérieure →</a>
+                    <a href="service-peinture.html">Notre peinture intérieure&nbsp;→</a>
                 </article>
 
             </div>
 
-            <p style="text-align: center; max-width: 700px; margin: 3rem auto 0;">Vous ne savez pas quel service choisir ? Notre page services vous guide selon votre besoin : créer une pièce, cacher un plafond abîmé, isoler un mur froid ou rénover plusieurs pièces.</p>
-            <div style="text-align: center; margin-top: 1.5rem;">
+            <p class="suite">Vous ne savez pas quel service choisir ? Notre page services vous guide selon votre besoin : créer une pièce, cacher un plafond abîmé, isoler un mur froid ou rénover plusieurs pièces.</p>
+            <div class="suite">
                 <a href="services.html" class="btn btn-secondaire btn-fleche">Voir nos 7 services</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===================== REPÈRES DE PRIX ===================== -->
-    <section class="section">
-        <div class="container">
-            <div class="entete-section fade-in">
-                <span class="surtitre">Repères de prix</span>
-                <h2>Combien coûtent vos travaux ?</h2>
-                <p class="lead">Des ordres de grandeur pour un chantier courant, fourniture et pose comprises. Ce sont des prix indicatifs : votre prix exact est fixé après la visite.</p>
-            </div>
-
-            <div class="tarifs" style="grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); max-width: 860px; margin: 0 auto;">
-                <div class="tarif-carte fade-in">
-                    <p class="tarif-titre">Cloison en placo</p>
-                    <p class="tarif-prix">45 à 65 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
-                </div>
-                <div class="tarif-carte fade-in">
-                    <p class="tarif-titre">Faux plafond en placo</p>
-                    <p class="tarif-prix">50 à 90 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
-                </div>
-                <div class="tarif-carte fade-in">
-                    <p class="tarif-titre">Doublage isolant des murs</p>
-                    <p class="tarif-prix">55 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
-                </div>
-                <div class="tarif-carte fade-in">
-                    <p class="tarif-titre">Enduits décoratifs</p>
-                    <p class="tarif-prix">75 à 130 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
-                </div>
-            </div>
-
-            <p style="text-align: center; max-width: 700px; margin: 2rem auto 0;">Le prix varie selon l'état des supports, l'accès au chantier et les finitions choisies. Le détail, prestation par prestation, est dans notre <a href="article-prix-platrier-m2.html" style="color: var(--rouge); font-weight: 600;">guide des prix d'un plâtrier au m²</a>. Votre devis est gratuit et détaillé, envoyé sous 48&nbsp;h après la visite.</p>
-        </div>
-    </section>
-
-    <!-- ===================== À PROPOS EN BREF ===================== -->
-    <section class="section section-claire">
-        <div class="container">
-            <div class="apropos-bref">
-                <div class="apropos-image apropos-image-marque fade-in">
-                    <img src="assets/images/logo-apropos.webp" alt="Logo IPP Renovare" class="apropos-logo" width="400" height="400" loading="lazy" decoding="async">
-                    <div class="apropos-slogan">« Ensemble,<br>bâtissons un avenir solide »</div>
-                    <div class="apropos-meta-marque">IPP Renovare · Laxou</div>
-                </div>
-                <div class="fade-in">
-                    <span class="surtitre">À propos</span>
-                    <h2>Une entreprise artisanale installée à Laxou</h2>
-                    <p class="lead">
-                        IPP Renovare est l'entreprise individuelle d'Abelyan Arkadi, plaquiste depuis 2012, qui l'a créée en 2019.
-                        Nous intervenons comme <a href="platrier-nancy.html" style="color: var(--rouge); font-weight: 600;">plâtrier plaquiste à Nancy</a> et dans les communes voisines,
-                        pour les particuliers comme pour les professionnels. Abelyan Arkadi s'engage personnellement sur chaque chantier.
-                    </p>
-                    <ul class="apropos-points">
-                        <li>Devis gratuit et détaillé, envoyé sous 48&nbsp;h après la visite</li>
-                        <li>Délais écrits au devis et tenus, sauf imprévu signalé tout de suite</li>
-                        <li>Sols et meubles protégés, chantier laissé propre</li>
-                        <li>Assurance décennale MAAF sur nos ouvrages, attestation fournie avant le chantier</li>
-                        <li>Entreprise immatriculée au Registre national des entreprises (RNE), SIREN 888 502 945</li>
-                    </ul>
-                    <a href="a-propos.html" class="btn btn-secondaire btn-fleche">En savoir plus sur l'entreprise</a>
-                </div>
             </div>
         </div>
     </section>
@@ -592,6 +522,24 @@
                 <span class="surtitre">Nos réalisations</span>
                 <h2>Quelques chantiers récents</h2>
                 <p class="lead">Cloisons, faux plafonds, rénovation : quelques photos de chantiers réalisés par nos soins.</p>
+            </div>
+
+            <div class="suivi-bloc fade-in">
+                <div class="suivi">
+                    <figure>
+                        <img src="assets/images/chantiers/piece-de-vie-placo-finitions/mur-fond-isole-laine-verre-montants-metalliques-640.webp" srcset="assets/images/chantiers/piece-de-vie-placo-finitions/mur-fond-isole-laine-verre-montants-metalliques-640.webp 640w, assets/images/chantiers/piece-de-vie-placo-finitions/mur-fond-isole-laine-verre-montants-metalliques.webp 1200w" sizes="(max-width: 600px) 82vw, 400px" width="1200" height="554" alt="Mur du fond isolé en laine de verre entre montants métalliques, avec un cadre réservé pour une niche" loading="lazy" decoding="async">
+                        <figcaption><strong>17 juin</strong> Isolant et ossature métallique, cadre de la niche en place.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/images/chantiers/piece-de-vie-placo-finitions/piece-entierement-bandee-joints-vis-enduits-plafond-640.webp" srcset="assets/images/chantiers/piece-de-vie-placo-finitions/piece-entierement-bandee-joints-vis-enduits-plafond-640.webp 640w, assets/images/chantiers/piece-de-vie-placo-finitions/piece-entierement-bandee-joints-vis-enduits-plafond.webp 1200w" sizes="(max-width: 600px) 82vw, 400px" width="1200" height="554" alt="Pièce entièrement bandée : joints et vis enduits au plafond et aux murs, niche et fenêtre en bandeau" loading="lazy" decoding="async">
+                        <figcaption><strong>24 juin</strong> Plaques posées, joints et vis enduits.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/images/chantiers/piece-de-vie-placo-finitions/mur-fond-lisse-sa-niche-rectangulaire-plafond-640.webp" srcset="assets/images/chantiers/piece-de-vie-placo-finitions/mur-fond-lisse-sa-niche-rectangulaire-plafond-640.webp 640w, assets/images/chantiers/piece-de-vie-placo-finitions/mur-fond-lisse-sa-niche-rectangulaire-plafond.webp 1200w" sizes="(max-width: 600px) 82vw, 400px" width="1200" height="554" alt="Mur du fond lissé avec sa niche rectangulaire, plafond lisse, pièce prête à peindre" loading="lazy" decoding="async">
+                        <figcaption><strong>30 juin</strong> Murs et plafond lissés, prêts à peindre.</figcaption>
+                    </figure>
+                </div>
+                <a href="article-chantier-piece-de-vie-placo-finitions.html" class="btn btn-secondaire btn-fleche">Suivre ce chantier étape par étape</a>
             </div>
 
             <div class="galerie-grille">
@@ -625,39 +573,133 @@
             </div>
 
             <!-- Un chantier raconté en photos (article du blog) -->
-            <div class="grille grille-2 fade-in" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); align-items: center; margin-top: 4rem;">
-                <img src="assets/images/chantiers/faux-plafond-led-appartement/autre-chambre-faux-plafond-caisson-eclairage-led-640.webp" srcset="assets/images/chantiers/faux-plafond-led-appartement/autre-chambre-faux-plafond-caisson-eclairage-led-640.webp 640w, assets/images/chantiers/faux-plafond-led-appartement/autre-chambre-faux-plafond-caisson-eclairage-led.webp 1200w" sizes="(max-width: 700px) 100vw, 600px" width="640" height="480" alt="Chambre en fin de chantier : faux plafond à caisson, éclairage LED bleu indirect et spots encastrés" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; border-radius: var(--rayon); box-shadow: var(--ombre-douce);">
+            <div class="chantier-detaille fade-in">
+                <img src="assets/images/chantiers/faux-plafond-led-appartement/autre-chambre-faux-plafond-caisson-eclairage-led-640.webp" srcset="assets/images/chantiers/faux-plafond-led-appartement/autre-chambre-faux-plafond-caisson-eclairage-led-640.webp 640w, assets/images/chantiers/faux-plafond-led-appartement/autre-chambre-faux-plafond-caisson-eclairage-led.webp 1200w" sizes="(max-width: 700px) 100vw, 600px" width="640" height="480" alt="Chambre en fin de chantier : faux plafond à caisson, éclairage LED bleu indirect et spots encastrés" loading="lazy" decoding="async">
                 <div>
                     <span class="surtitre">Un chantier en détail</span>
                     <h3>Faux plafond à caisson LED dans les chambres d'un appartement</h3>
                     <p>Un caisson en plaques de plâtre fait le tour du plafond et cache un bandeau LED, avec des spots encastrés au centre. L'article explique les étapes d'un caisson lumineux (du tracé jusqu'aux bandes et à l'enduit) et montre le résultat dans plusieurs pièces de l'appartement.</p>
-                    <a href="article-chantier-faux-plafond-led-appartement.html" class="btn btn-secondaire btn-fleche" style="margin-top: 1rem;">Voir ce chantier en photos</a>
+                    <a href="article-chantier-faux-plafond-led-appartement.html" class="btn btn-secondaire btn-fleche">Voir ce chantier en photos</a>
                 </div>
             </div>
 
-            <div style="text-align: center; margin-top: 3rem;">
+            <div class="suite">
                 <a href="realisations.html" class="btn btn-secondaire btn-fleche">Voir toutes les réalisations</a>
             </div>
         </div>
     </section>
 
+    <!-- ===================== ÉTAPES ===================== -->
+    <section class="section section-claire">
+        <div class="container">
+            <div class="entete-section fade-in">
+                <span class="surtitre">Méthode</span>
+                <h2>Votre chantier en 4 étapes</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-etape fade-in">
+                    <h3>Appel et visite</h3>
+                    <p>Vous nous appelez ou vous remplissez le formulaire. Nous fixons ensemble un rendez-vous pour voir votre chantier.</p>
+                </div>
+                <div class="timeline-etape fade-in">
+                    <h3>Devis gratuit</h3>
+                    <p>Vous recevez un devis détaillé sous 48&nbsp;h après la visite. Chaque poste y est chiffré.</p>
+                </div>
+                <div class="timeline-etape fade-in">
+                    <h3>Chantier protégé et propre</h3>
+                    <p>Sols et meubles sont protégés avant de commencer. Nous nettoyons en fin de journée.</p>
+                </div>
+                <div class="timeline-etape fade-in">
+                    <h3>Réception</h3>
+                    <p>Nous vérifions les travaux avec vous, pièce par pièce. Les éventuelles réserves sont notées, puis reprises.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== REPÈRES DE PRIX ===================== -->
+    <section class="section">
+        <div class="container">
+            <div class="entete-section fade-in">
+                <span class="surtitre">Repères de prix</span>
+                <h2>Combien coûtent vos travaux&nbsp;?</h2>
+                <p class="lead">Des ordres de grandeur pour un chantier courant, fourniture et pose comprises. Ce sont des prix indicatifs : votre prix exact est fixé après la visite.</p>
+            </div>
+
+            <div class="tarifs">
+                <div class="tarif-carte fade-in">
+                    <p class="tarif-titre">Cloison en placo</p>
+                    <p class="tarif-prix">45 à 65 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+                </div>
+                <div class="tarif-carte fade-in">
+                    <p class="tarif-titre">Faux plafond en placo</p>
+                    <p class="tarif-prix">50 à 90 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+                </div>
+                <div class="tarif-carte fade-in">
+                    <p class="tarif-titre">Doublage isolant des murs</p>
+                    <p class="tarif-prix">55 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+                </div>
+                <div class="tarif-carte fade-in">
+                    <p class="tarif-titre">Enduits décoratifs</p>
+                    <p class="tarif-prix">75 à 130 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+                </div>
+            </div>
+
+            <p class="suite">Le prix varie selon l'état des supports, l'accès au chantier et les finitions choisies. Le détail, prestation par prestation, est dans notre <a href="article-prix-platrier-m2.html" class="lien">guide des prix d'un plâtrier au m²</a>. Votre devis est gratuit et détaillé, envoyé sous 48&nbsp;h après la visite.</p>
+        </div>
+    </section>
+
+    <!-- ===================== À PROPOS EN BREF ===================== -->
+    <section class="section section-claire">
+        <div class="container">
+            <div class="apropos-bref">
+                <div class="apropos-image apropos-image-marque fade-in">
+                    <img src="assets/images/logo-apropos.webp" alt="Logo IPP Renovare" class="apropos-logo" width="400" height="400" loading="lazy" decoding="async">
+                    <div class="apropos-slogan">« Ensemble,<br>bâtissons un avenir solide »</div>
+                    <div class="apropos-meta-marque">IPP Renovare · Laxou</div>
+                </div>
+                <div class="fade-in">
+                    <span class="surtitre">À propos</span>
+                    <h2>Une entreprise artisanale installée à Laxou</h2>
+                    <p class="lead">
+                        IPP Renovare est l'entreprise individuelle d'Abelyan Arkadi, plaquiste depuis 2012, qui l'a créée en 2019.
+                        Nous intervenons comme <a href="platrier-nancy.html" class="lien">plâtrier plaquiste à Nancy</a> et dans les communes voisines,
+                        pour les particuliers comme pour les professionnels. Abelyan Arkadi s'engage personnellement sur chaque chantier.
+                    </p>
+                    <ul class="apropos-points">
+                        <li>Devis gratuit et détaillé, envoyé sous 48&nbsp;h après la visite</li>
+                        <li>Délais écrits au devis et tenus, sauf imprévu signalé tout de suite</li>
+                        <li>Sols et meubles protégés, chantier laissé propre</li>
+                        <li>Assurance décennale MAAF sur nos ouvrages, attestation fournie avant le chantier</li>
+                        <li>Entreprise immatriculée au Registre national des entreprises (RNE), SIREN 888 502 945</li>
+                    </ul>
+                    <a href="a-propos.html" class="btn btn-secondaire btn-fleche">En savoir plus sur l'entreprise</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- ===================== ZONE D'INTERVENTION ===================== -->
-    <section class="section section-claire" id="zone-intervention">
+    <section class="section" id="zone-intervention">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Zone d'intervention</span>
-                <h2>Où intervenons-nous ?</h2>
+                <h2>Où intervenons-nous&nbsp;?</h2>
             </div>
-            <div class="fade-in" style="max-width: 760px; margin: 0 auto;">
+            <div class="fade-in bloc-900">
                 <p>Depuis Laxou, nous intervenons d'abord dans le Grand Nancy : Nancy, Laxou, Vandœuvre-lès-Nancy, Villers-lès-Nancy, Maxéville, Jarville-la-Malgrange, Tomblaine, Essey-lès-Nancy et Saint-Max. Sur projet, nous allons jusqu'à 50 km autour de Nancy, notamment à Toul, Pont-à-Mousson, Lunéville, Saint-Nicolas-de-Port et Metz. Votre commune n'est pas citée ? Appelez-nous, nous vous dirons si nous pouvons intervenir.</p>
                 <p style="margin-top: 1rem;">Appartement ancien, maison des années 1930 ou logement récent : la méthode dépend du bâti. Dans l'ancien, les murs demandent souvent une reprise au plâtre avant la peinture. Dans une construction récente, les cloisons, les doublages et les faux plafonds se font le plus souvent en plaques de plâtre.</p>
-                <p style="margin-top: 1rem;">Pour en savoir plus sur nos interventions près de chez vous, consultez nos pages <a href="platrier-nancy.html" style="color: var(--rouge); font-weight: 600;">plaquiste à Nancy</a>, <a href="platrier-laxou.html" style="color: var(--rouge); font-weight: 600;">plâtrier à Laxou</a> et <a href="platrier-vandoeuvre.html" style="color: var(--rouge); font-weight: 600;">plâtrier à Vandœuvre-lès-Nancy</a>. Nos chantiers photographiés sont aussi classés par commune sur <a href="realisations.html#carte-chantiers" style="color: var(--rouge); font-weight: 600;">notre carte des chantiers</a>.</p>
+                <p style="margin-top: 1rem;">Pour en savoir plus sur nos interventions près de chez vous, consultez nos pages <a href="platrier-nancy.html" class="lien">plaquiste à Nancy</a>, <a href="platrier-laxou.html" class="lien">plâtrier à Laxou</a> et <a href="platrier-vandoeuvre.html" class="lien">plâtrier à Vandœuvre-lès-Nancy</a>. Nos chantiers photographiés sont aussi classés par commune sur <a href="realisations.html#carte-chantiers" class="lien">notre carte des chantiers</a>.</p>
             </div>
         </div>
     </section>
 
     <!-- ===================== TÉMOIGNAGES ===================== -->
-    <section class="section">
+    <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Ils nous ont fait confiance</span>
@@ -703,7 +745,7 @@
                 </article>
             </div>
 
-            <div style="text-align: center; margin-top: 3rem;">
+            <div class="suite">
                 <a href="avis.html" class="btn btn-secondaire btn-fleche">Lire tous les avis</a>
             </div>
         </div>
@@ -711,11 +753,16 @@
 
     <!-- ===================== CTA FINALE ===================== -->
     <section class="cta-final">
-        <div class="container">
-            <span class="surtitre">Démarrons votre projet</span>
-            <h2>Un projet en tête ?</h2>
-            <p>Appelez-nous ou écrivez-nous. Nous venons voir votre chantier, puis nous vous envoyons un devis gratuit et détaillé sous 48&nbsp;h après la visite. Vous décidez ensuite, sans engagement.</p>
-            <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis gratuit</a>
+        <div class="container cta-grille">
+            <div>
+                <span class="surtitre">Démarrons votre projet</span>
+                <h2>Un projet en tête&nbsp;?</h2>
+                <p>Appelez-nous ou écrivez-nous. Nous venons voir votre chantier, puis nous vous envoyons un devis gratuit et détaillé sous 48&nbsp;h après la visite. Vous décidez ensuite, sans engagement.</p>
+            </div>
+            <div class="cta-actions">
+                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis gratuit</a>
+                <a href="tel:+33781222522" class="btn btn-contour"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> 07&nbsp;81&nbsp;22&nbsp;25&nbsp;22</a>
+            </div>
         </div>
     </section>
 
@@ -782,6 +829,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261208c"></script>
+    <script src="assets/js/script.js?v=20261222a"></script>
 </body>
 </html>

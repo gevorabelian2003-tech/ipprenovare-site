@@ -192,8 +192,7 @@ def page_article(meta, corps_html, slug):
     <meta property="og:image" content="{html.escape(image)}">
     <meta name="theme-color" content="#a50e17">
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261219a">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222a">
     <script type="application/ld+json">
     {json_ld(article_ld)}
     </script>
@@ -208,7 +207,7 @@ def page_article(meta, corps_html, slug):
     <section class="article-banniere">
         <div class="article-banniere-contenu">
             <nav class="breadcrumb"><a href="/">Accueil</a><span class="sep">›</span><a href="blog.html">Blog</a><span class="sep">›</span>{titre}</nav>
-            <span class="surtitre" style="color: var(--rouge);">{badge}</span>
+            <span class="surtitre">{badge}</span>
             <h1>{titre}</h1>
             <div class="article-banniere-meta">
                 <span>Publié le <strong>{date_fr}</strong></span>
@@ -218,16 +217,28 @@ def page_article(meta, corps_html, slug):
         </div>
     </section>
     <article class="article-contenu">
+        <aside class="article-aide" aria-label="Demander un devis">
+            <div class="article-aide-carte">
+                <p class="article-aide-titre">Des travaux à prévoir&nbsp;?</p>
+                <p>Devis gratuit et détaillé, envoyé sous 48&nbsp;h après la visite.</p>
+                <a href="contact.html" class="btn btn-primaire">Demander un devis</a>
+                <a href="tel:+33781222522" class="btn btn-secondaire">07&nbsp;81&nbsp;22&nbsp;25&nbsp;22</a>
+                <p>7 jours sur 7, de 8&nbsp;h à 18&nbsp;h</p>
+            </div>
+        </aside>
 {corps_html}
         <div class="article-cta">
             <h3>Un projet de plâtrerie ou de rénovation près de Nancy ?</h3>
             <p>Devis gratuit et détaillé, envoyé sous 48 h après la visite.</p>
-            <a href="contact.html" class="btn btn-clair">Demander mon devis</a>
+            <div class="cta-actions">
+                <a href="contact.html" class="btn btn-clair">Demander mon devis</a>
+                <a href="tel:+33781222522" class="btn btn-contour">07&nbsp;81&nbsp;22&nbsp;25&nbsp;22</a>
+            </div>
         </div>
     </article>
     </main>
 {pied}
-    <script src="assets/js/script.js?v=20261208c"></script>
+    <script src="assets/js/script.js?v=20261222a"></script>
 </body>
 </html>
 """
