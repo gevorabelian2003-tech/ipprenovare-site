@@ -35,7 +35,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
 
     <!-- Schema LocalBusiness ciblé Nancy -->
     <script type="application/ld+json">
@@ -171,6 +171,15 @@
         <div class="banniere-photo"><img src="assets/images/bandeaux/corniche-ancienne-plafond-orange-900.webp" srcset="assets/images/bandeaux/corniche-ancienne-plafond-orange-640.webp 640w, assets/images/bandeaux/corniche-ancienne-plafond-orange-900.webp 900w, assets/images/bandeaux/corniche-ancienne-plafond-orange-1200.webp 1200w" sizes="(max-width: 968px) 100vw, 50vw" width="1200" height="900" alt="Local commercial : grande corniche moulurée conservée et plafond abaissé orange" fetchpriority="high"></div>
     </section>
 
+    <nav class="raccourcis" aria-label="Dans cette page">
+        <div class="container">
+            <a href="#photos">Photos</a>
+            <a href="#prix">Prix</a>
+            <a href="#quartiers">Quartiers</a>
+            <a href="#questions">Questions</a>
+        </div>
+    </nav>
+
     <!-- TRAVAUX DE PLAQUISTE -->
     <section class="section">
         <div class="container">
@@ -236,7 +245,7 @@
     </section>
 
     <!-- NOS CHANTIERS EN PHOTOS -->
-    <section class="section">
+    <section class="section" id="photos">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Réalisations</span>
@@ -277,7 +286,7 @@
     </section>
 
     <!-- REPÈRES DE PRIX -->
-    <section class="section section-claire">
+    <section class="section section-claire" id="prix">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Tarifs 2026</span>
@@ -342,7 +351,7 @@
     </section>
 
     <!-- QUARTIERS DESSERVIS ET TYPES DE LOGEMENTS -->
-    <section class="section section-claire">
+    <section class="section section-claire" id="quartiers">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Tous les quartiers</span>
@@ -353,7 +362,7 @@
             <div class="grille grille-2 bloc-900">
                 <div class="fade-in">
                     <h3 class="sous-titre-liste">Centre-ville et alentours</h3>
-                    <ul class="liste-cochee">
+                    <ul class="liste-cochee liste-lieux">
                         <li>Centre-ville et Charles III</li>
                         <li>Vieille-Ville et Léopold</li>
                         <li>Poincaré, Foch et Anatole France</li>
@@ -364,7 +373,7 @@
                 </div>
                 <div class="fade-in">
                     <h3 class="sous-titre-liste">Quartiers résidentiels</h3>
-                    <ul class="liste-cochee">
+                    <ul class="liste-cochee liste-lieux">
                         <li>Beauregard et Boufflers</li>
                         <li>Buthegnémont</li>
                         <li>Boudonville et Scarpone</li>
@@ -442,7 +451,7 @@
     </section>
 
     <!-- QUESTIONS FRÉQUENTES NANCY -->
-    <section class="section section-claire">
+    <section class="section section-claire" id="questions">
         <div class="container container-faq">
             <div class="entete-section fade-in">
                 <span class="surtitre">Questions fréquentes</span>
@@ -587,6 +596,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222a"></script>
+    <script src="assets/js/script.js?v=20261222b"></script>
 </body>
 </html>

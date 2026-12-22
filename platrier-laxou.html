@@ -34,7 +34,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
 
     <script type="application/ld+json">
     {
@@ -130,6 +130,15 @@
         <div class="banniere-photo"><img src="assets/images/bandeaux/escalier-marches-bois-murs-repeints-900.webp" srcset="assets/images/bandeaux/escalier-marches-bois-murs-repeints-640.webp 640w, assets/images/bandeaux/escalier-marches-bois-murs-repeints-900.webp 900w, assets/images/bandeaux/escalier-marches-bois-murs-repeints-1200.webp 1200w" sizes="(max-width: 968px) 100vw, 50vw" width="1200" height="900" alt="Cage d'escalier repeinte, marches en bois foncé et contremarches blanches" fetchpriority="high"></div>
     </section>
 
+    <nav class="raccourcis" aria-label="Dans cette page">
+        <div class="container">
+            <a href="#photos">Photos</a>
+            <a href="#prix">Prix</a>
+            <a href="#quartiers">Quartiers</a>
+            <a href="#questions">Questions</a>
+        </div>
+    </nav>
+
     <section class="section section-claire">
         <div class="container">
             <div class="apropos-bref">
@@ -207,7 +216,7 @@
     </section>
 
     <!-- QUARTIERS ET BÂTI -->
-    <section class="section section-claire">
+    <section class="section section-claire" id="quartiers">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Laxou, quartier par quartier</span>
@@ -225,7 +234,7 @@
             <div class="grille grille-2 bloc-900">
                 <div class="fade-in">
                     <h3 class="sous-titre-liste">Les quartiers où nous intervenons</h3>
-                    <ul class="liste-cochee">
+                    <ul class="liste-cochee liste-lieux">
                         <li>Le Village, cœur historique de la commune</li>
                         <li>Champ-le-Bœuf</li>
                         <li>Les Provinces</li>
@@ -261,7 +270,7 @@
     </section>
 
     <!-- PHOTOS DE CHANTIERS -->
-    <section class="section">
+    <section class="section" id="photos">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Nos chantiers en photos</span>
@@ -328,7 +337,7 @@
     </section>
 
     <!-- REPÈRES DE PRIX -->
-    <section class="section">
+    <section class="section" id="prix">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Repères de prix</span>
@@ -353,7 +362,7 @@
     </section>
 
     <!-- QUESTIONS FRÉQUENTES LAXOU -->
-    <section class="section section-claire">
+    <section class="section section-claire" id="questions">
         <div class="container container-faq">
             <div class="entete-section fade-in">
                 <span class="surtitre">Questions fréquentes</span>
@@ -479,6 +488,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222a"></script>
+    <script src="assets/js/script.js?v=20261222b"></script>
 </body>
 </html>

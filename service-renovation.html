@@ -47,7 +47,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
 
     <!-- Schema.org Service -->
     <script type="application/ld+json">
@@ -189,6 +189,15 @@
         <div class="banniere-photo"><img src="assets/images/bandeaux/local-renove-plafond-orange-spots-900.webp" srcset="assets/images/bandeaux/local-renove-plafond-orange-spots-640.webp 640w, assets/images/bandeaux/local-renove-plafond-orange-spots-900.webp 900w, assets/images/bandeaux/local-renove-plafond-orange-spots-1200.webp 1200w" sizes="(max-width: 968px) 100vw, 50vw" width="1200" height="900" alt="Local commercial : plafond abaissé orange et rails de spots" fetchpriority="high"></div>
     </section>
 
+    <nav class="raccourcis" aria-label="Dans cette page">
+        <div class="container">
+            <a href="#photos">Photos</a>
+            <a href="#prix">Prix</a>
+            <a href="#etapes">Étapes</a>
+            <a href="#questions">Questions</a>
+        </div>
+    </nav>
+
     <!-- INTRO + IMAGE -->
     <section class="section section-claire">
         <div class="container">
@@ -215,38 +224,75 @@
         </div>
     </section>
 
-    <!-- BÉNÉFICES -->
-    <section class="section">
+    <!-- PHOTOS DE CHANTIERS -->
+    <section class="section" id="photos">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Les bénéfices</span>
-                <h2>Pourquoi nous confier votre rénovation</h2>
-                <p class="lead">Un seul interlocuteur du devis à la livraison.</p>
+                <span class="surtitre">En images</span>
+                <h2>Nos chantiers de rénovation en photos</h2>
+                <p class="lead">Des pièces en cours de travaux et d'autres terminées, sur nos chantiers.</p>
             </div>
+            <div class="photos-chantier">
+                <figure>
+                    <img src="assets/album/renovation-chambre-renovee-finie-nette-r025-800.webp" srcset="assets/album/renovation-chambre-renovee-finie-nette-r025-400.webp 400w, assets/album/renovation-chambre-renovee-finie-nette-r025-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Chambre rénovée : murs peints, radiateur sous la fenêtre et sol en parquet" loading="lazy" decoding="async">
+                    <figcaption>Chambre rénovée, murs et plafond finis</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/album/renovation-piece-renovee-finie-sol-gris-g175-800.webp" srcset="assets/album/renovation-piece-renovee-finie-sol-gris-g175-400.webp 400w, assets/album/renovation-piece-renovee-finie-sol-gris-g175-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Grande pièce aux murs blancs, sol gris et spots au plafond, en fin de chantier" loading="lazy" decoding="async">
+                    <figcaption>Grande pièce en fin de chantier</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/album/renovation-chambre-combles-finie-lit-rangements-r133-800.webp" srcset="assets/album/renovation-chambre-combles-finie-lit-rangements-r133-400.webp 400w, assets/album/renovation-chambre-combles-finie-lit-rangements-r133-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Combles en cours d'aménagement : plafond en plaques de plâtre, panneaux isolants le long des murs, plaques stockées au sol" loading="lazy" decoding="async">
+                    <figcaption>Combles en cours d'aménagement</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/album/renovation-piece-mansardee-baie-vitree-parquet-r153-800.webp" srcset="assets/album/renovation-piece-mansardee-baie-vitree-parquet-r153-400.webp 400w, assets/album/renovation-piece-mansardee-baie-vitree-parquet-r153-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="787" height="1400" alt="Pièce doublée en plaques de plâtre autour d'une baie vitrée, chantier en cours" loading="lazy" decoding="async">
+                    <figcaption>Doublage autour d'une baie vitrée</figcaption>
+                </figure>
+            </div>
+            <p class="liens-utiles"><a href="album.html">Voir toutes nos photos de chantiers</a></p>
+        </div>
+    </section>
 
-            <div class="benefices">
-                <div class="benefice fade-in">
-                    <h3>Un devis détaillé</h3>
-                    <p>Chaque poste est chiffré ligne par ligne : quantités, prix unitaires, total. Vous savez où va votre budget avant de signer.</p>
+    <!-- REPÈRES DE PRIX -->
+    <section class="section section-claire" id="prix">
+        <div class="container">
+            <div class="entete-section fade-in">
+                <span class="surtitre">Tarifs</span>
+                <h2>Repères de prix</h2>
+                <p class="lead">Une rénovation se chiffre poste par poste : démolition, cloisons, isolation, finitions. Le chantier est suivi par votre <a href="platrier-nancy.html" class="lien">artisan plaquiste dans le Grand Nancy</a>, de la visite à la réception.</p>
+            </div>
+            <div class="tarifs">
+                <div class="tarif-carte">
+                    <p class="tarif-titre">Cloison en placo</p>
+                    <p class="tarif-prix">45 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
                 </div>
-                <div class="benefice fade-in">
-                    <h3>Une coordination suivie</h3>
-                    <p>Nous organisons l'ordre des corps de métier pour éviter les temps morts.</p>
+                <div class="tarif-carte">
+                    <p class="tarif-titre">Doublage isolant des murs</p>
+                    <p class="tarif-prix">55 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
                 </div>
-                <div class="benefice fade-in">
-                    <h3>Un planning clair</h3>
-                    <p>Planning précis communiqué dès le démarrage, et mis à jour sans attendre si un imprévu survient.</p>
+                <div class="tarif-carte">
+                    <p class="tarif-titre">Faux plafond simple</p>
+                    <p class="tarif-prix">50 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
                 </div>
-                <div class="benefice fade-in">
-                    <h3>Assurances</h3>
-                    <p>Nos ouvrages (cloisons, plafonds, doublages, isolation) sont couverts 10 ans par notre décennale MAAF. Nos partenaires électricien et plombier sont assurés pour leur métier.</p>
+                <div class="tarif-carte">
+                    <p class="tarif-titre">Lissage de finition</p>
+                    <p class="tarif-prix">18 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
                 </div>
+            </div>
+            <p class="suite">Prix indicatifs, votre prix exact après visite. Ces repères concernent nos travaux de plâtrerie et d'isolation ; l'électricité et la plomberie s'ajoutent selon votre projet. <a href="article-prix-platrier-m2.html" class="lien">Voir notre guide des prix au&nbsp;m²</a></p>
+            <div class="suite">
+                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis personnalisé</a>
             </div>
         </div>
     </section>
 
     <!-- PRESTATIONS DÉTAILLÉES -->
-    <section class="section section-claire">
+    <section class="section">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Notre périmètre</span>
@@ -280,46 +326,38 @@
         </div>
     </section>
 
-    <!-- MATÉRIAUX -->
-    <section class="section">
+    <!-- BÉNÉFICES -->
+    <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Matériaux</span>
-                <h2>Une sélection adaptée à votre projet</h2>
-                <p class="lead">Nous choisissons avec vous les matériaux adaptés à votre budget, à votre style et à l'usage de chaque pièce.</p>
+                <span class="surtitre">Les bénéfices</span>
+                <h2>Pourquoi nous confier votre rénovation</h2>
+                <p class="lead">Un seul interlocuteur du devis à la livraison.</p>
             </div>
 
-            <div class="materiaux">
-                <div class="materiau-carte fade-in">
-                    <h3>Plâtres et placos</h3>
-                    <p>Pour les cloisons, les doublages et les reprises. Plaques choisies selon la pièce : hydrofuges, coupe-feu ou phoniques.</p>
+            <div class="benefices">
+                <div class="benefice fade-in">
+                    <h3>Un devis détaillé</h3>
+                    <p>Chaque poste est chiffré ligne par ligne : quantités, prix unitaires, total. Vous savez où va votre budget avant de signer.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Isolants</h3>
-                    <p>Laine de verre, laine de roche, laine de bois, ouate de cellulose ou polyuréthane, selon la performance visée et le budget.</p>
+                <div class="benefice fade-in">
+                    <h3>Une coordination suivie</h3>
+                    <p>Nous organisons l'ordre des corps de métier pour éviter les temps morts.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Peintures</h3>
-                    <p>Peintures professionnelles en finition mate, satinée ou velours. Voir notre <a href="service-peinture.html" class="lien">peinture intérieure</a>.</p>
+                <div class="benefice fade-in">
+                    <h3>Un planning clair</h3>
+                    <p>Planning précis communiqué dès le démarrage, et mis à jour sans attendre si un imprévu survient.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Bandes et enduits</h3>
-                    <p>Bandes à joint, enduits de rebouchage et de lissage : des murs et des plafonds prêts à peindre.</p>
-                </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Éclairage</h3>
-                    <p>Spots LED et rubans lumineux intégrés au faux plafond, raccordés par notre électricien partenaire.</p>
-                </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Enduits décoratifs</h3>
-                    <p>Stuc, tadelakt ou béton ciré, sur un mur ou dans la pièce de votre choix.</p>
+                <div class="benefice fade-in">
+                    <h3>Assurances</h3>
+                    <p>Nos ouvrages (cloisons, plafonds, doublages, isolation) sont couverts 10 ans par notre décennale MAAF. Nos partenaires électricien et plombier sont assurés pour leur métier.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- MÉTHODOLOGIE -->
-    <section class="section section-claire">
+    <section class="section" id="etapes">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Notre méthode</span>
@@ -356,75 +394,46 @@
         </div>
     </section>
 
-    <!-- PHOTOS DE CHANTIERS -->
-    <section class="section">
-        <div class="container">
-            <div class="entete-section fade-in">
-                <span class="surtitre">En images</span>
-                <h2>Nos chantiers de rénovation en photos</h2>
-                <p class="lead">Des pièces en cours de travaux et d'autres terminées, sur nos chantiers.</p>
-            </div>
-            <div class="photos-chantier">
-                <figure>
-                    <img src="assets/album/renovation-chambre-renovee-finie-nette-r025-800.webp" srcset="assets/album/renovation-chambre-renovee-finie-nette-r025-400.webp 400w, assets/album/renovation-chambre-renovee-finie-nette-r025-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Chambre rénovée : murs peints, radiateur sous la fenêtre et sol en parquet" loading="lazy" decoding="async">
-                    <figcaption>Chambre rénovée, murs et plafond finis</figcaption>
-                </figure>
-                <figure>
-                    <img src="assets/album/renovation-piece-renovee-finie-sol-gris-g175-800.webp" srcset="assets/album/renovation-piece-renovee-finie-sol-gris-g175-400.webp 400w, assets/album/renovation-piece-renovee-finie-sol-gris-g175-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Grande pièce aux murs blancs, sol gris et spots au plafond, en fin de chantier" loading="lazy" decoding="async">
-                    <figcaption>Grande pièce en fin de chantier</figcaption>
-                </figure>
-                <figure>
-                    <img src="assets/album/renovation-chambre-combles-finie-lit-rangements-r133-800.webp" srcset="assets/album/renovation-chambre-combles-finie-lit-rangements-r133-400.webp 400w, assets/album/renovation-chambre-combles-finie-lit-rangements-r133-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Combles en cours d'aménagement : plafond en plaques de plâtre, panneaux isolants le long des murs, plaques stockées au sol" loading="lazy" decoding="async">
-                    <figcaption>Combles en cours d'aménagement</figcaption>
-                </figure>
-                <figure>
-                    <img src="assets/album/renovation-piece-mansardee-baie-vitree-parquet-r153-800.webp" srcset="assets/album/renovation-piece-mansardee-baie-vitree-parquet-r153-400.webp 400w, assets/album/renovation-piece-mansardee-baie-vitree-parquet-r153-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="787" height="1400" alt="Pièce doublée en plaques de plâtre autour d'une baie vitrée, chantier en cours" loading="lazy" decoding="async">
-                    <figcaption>Doublage autour d'une baie vitrée</figcaption>
-                </figure>
-            </div>
-            <p class="liens-utiles"><a href="album.html">Voir toutes nos photos de chantiers</a></p>
-        </div>
-    </section>
-
-    <!-- REPÈRES DE PRIX -->
+    <!-- MATÉRIAUX -->
     <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Tarifs</span>
-                <h2>Repères de prix</h2>
-                <p class="lead">Une rénovation se chiffre poste par poste : démolition, cloisons, isolation, finitions. Le chantier est suivi par votre <a href="platrier-nancy.html" class="lien">artisan plaquiste dans le Grand Nancy</a>, de la visite à la réception.</p>
+                <span class="surtitre">Matériaux</span>
+                <h2>Une sélection adaptée à votre projet</h2>
+                <p class="lead">Nous choisissons avec vous les matériaux adaptés à votre budget, à votre style et à l'usage de chaque pièce.</p>
             </div>
-            <div class="tarifs">
-                <div class="tarif-carte">
-                    <p class="tarif-titre">Cloison en placo</p>
-                    <p class="tarif-prix">45 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+
+            <div class="materiaux">
+                <div class="materiau-carte fade-in">
+                    <h3>Plâtres et placos</h3>
+                    <p>Pour les cloisons, les doublages et les reprises. Plaques choisies selon la pièce : hydrofuges, coupe-feu ou phoniques.</p>
                 </div>
-                <div class="tarif-carte">
-                    <p class="tarif-titre">Doublage isolant des murs</p>
-                    <p class="tarif-prix">55 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+                <div class="materiau-carte fade-in">
+                    <h3>Isolants</h3>
+                    <p>Laine de verre, laine de roche, laine de bois, ouate de cellulose ou polyuréthane, selon la performance visée et le budget.</p>
                 </div>
-                <div class="tarif-carte">
-                    <p class="tarif-titre">Faux plafond simple</p>
-                    <p class="tarif-prix">50 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+                <div class="materiau-carte fade-in">
+                    <h3>Peintures</h3>
+                    <p>Peintures professionnelles en finition mate, satinée ou velours. Voir notre <a href="service-peinture.html" class="lien">peinture intérieure</a>.</p>
                 </div>
-                <div class="tarif-carte">
-                    <p class="tarif-titre">Lissage de finition</p>
-                    <p class="tarif-prix">18 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+                <div class="materiau-carte fade-in">
+                    <h3>Bandes et enduits</h3>
+                    <p>Bandes à joint, enduits de rebouchage et de lissage : des murs et des plafonds prêts à peindre.</p>
                 </div>
-            </div>
-            <p class="suite">Prix indicatifs, votre prix exact après visite. Ces repères concernent nos travaux de plâtrerie et d'isolation ; l'électricité et la plomberie s'ajoutent selon votre projet. <a href="article-prix-platrier-m2.html" class="lien">Voir notre guide des prix au&nbsp;m²</a></p>
-            <div class="suite">
-                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis personnalisé</a>
+                <div class="materiau-carte fade-in">
+                    <h3>Éclairage</h3>
+                    <p>Spots LED et rubans lumineux intégrés au faux plafond, raccordés par notre électricien partenaire.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Enduits décoratifs</h3>
+                    <p>Stuc, tadelakt ou béton ciré, sur un mur ou dans la pièce de votre choix.</p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- QUESTIONS FRÉQUENTES -->
-    <section class="section">
+    <section class="section" id="questions">
         <div class="container container-faq">
             <div class="entete-section fade-in">
                 <span class="surtitre">Questions fréquentes</span>
@@ -576,6 +585,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222a"></script>
+    <script src="assets/js/script.js?v=20261222b"></script>
 </body>
 </html>

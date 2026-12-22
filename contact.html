@@ -47,7 +47,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
 
     <!-- Schema.org WebPage -->
     <script type="application/ld+json">
@@ -75,7 +75,7 @@
     {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://ipprenovare.fr/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://ipprenovare.fr/contact.html"}]}
     </script>
 </head>
-<body>
+<body class="page-contact">
     <a class="lien-evitement" href="#contenu">Aller au contenu</a>
 
     <header class="header">
@@ -125,7 +125,7 @@
                 <div>
                     <span class="surtitre">Formulaire de devis</span>
                     <h2>Décrivez votre projet</h2>
-                    <p>Tous les champs marqués <span style="color: var(--rouge);">*</span> sont obligatoires. Le reste nous aide à mieux préparer notre réponse.</p>
+                    <p>Les champs marqués <span style="color: var(--rouge);">*</span> sont obligatoires.</p>
 
                     <form id="formulaire-devis" name="contact" method="POST" action="/merci.html" data-netlify="true" netlify-honeypot="bot-field" class="formulaire" style="margin-top: 2rem;">
                         <input type="hidden" name="form-name" value="contact">
@@ -133,7 +133,7 @@
 
                         <div class="formulaire-message" role="alert" aria-live="assertive"></div>
 
-                        <div class="ligne-2">
+                        <div class="ligne-2 ligne-noms">
                             <div class="champ">
                                 <label for="prenom">Prénom <span class="obligatoire">*</span></label>
                                 <input type="text" id="prenom" name="prenom" autocomplete="given-name" required>
@@ -150,8 +150,8 @@
                                 <input type="tel" id="telephone" name="telephone" autocomplete="tel" required placeholder="06 12 34 56 78">
                             </div>
                             <div class="champ">
-                                <label for="email">E-mail <span class="obligatoire">*</span></label>
-                                <input type="email" id="email" name="email" autocomplete="email" required>
+                                <label for="email">E-mail (facultatif)</label>
+                                <input type="email" id="email" name="email" autocomplete="email">
                             </div>
                         </div>
 
@@ -166,13 +166,14 @@
                                 <option value="enduits">Enduits décoratifs</option>
                                 <option value="peinture">Peinture intérieure</option>
                                 <option value="renovation">Rénovation complète</option>
+                                <option value="probleme">Un problème à réparer : fissure, tache, moisissure…</option>
                                 <option value="autre">Autre, ou je ne sais pas encore</option>
                             </select>
                         </div>
 
                         <div class="champ">
                             <label for="message">Décrivez votre projet <span class="obligatoire">*</span></label>
-                            <textarea id="message" name="message" required placeholder="Ex : rénovation complète d'un T3, cloisons à refaire dans 2 chambres, plafonds à reprendre…"></textarea>
+                            <textarea id="message" name="message" required placeholder="Ex : fissure au plafond du salon, cloison à créer dans une chambre, T3 à rénover…"></textarea>
                         </div>
 
                         <details class="champs-plus">
@@ -349,6 +350,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222a"></script>
+    <script src="assets/js/script.js?v=20261222b"></script>
 </body>
 </html>

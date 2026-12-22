@@ -47,7 +47,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
 
     <!-- Schema.org Service -->
     <script type="application/ld+json">
@@ -188,6 +188,15 @@
         </div>
     </section>
 
+    <nav class="raccourcis" aria-label="Dans cette page">
+        <div class="container">
+            <a href="#photos">Photos</a>
+            <a href="#prix">Prix</a>
+            <a href="#etapes">Étapes</a>
+            <a href="#questions">Questions</a>
+        </div>
+    </nav>
+
     <!-- INTRO + IMAGE -->
     <section class="section section-claire">
         <div class="container">
@@ -214,38 +223,71 @@
         </div>
     </section>
 
-    <!-- BÉNÉFICES -->
-    <section class="section">
+    <!-- PHOTOS DE CHANTIERS -->
+    <section class="section" id="photos">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Les bénéfices</span>
-                <h2>Pourquoi choisir un enduit décoratif</h2>
-                <p class="lead">Une finition durable qui valorise votre intérieur.</p>
+                <span class="surtitre">En images</span>
+                <h2>Le support, notre point de départ</h2>
+                <p class="lead">Un enduit décoratif demande un mur sain et plan. Voici des murs et des plafonds que nous avons préparés et lissés sur nos chantiers.</p>
             </div>
+            <div class="photos-chantier">
+                <figure>
+                    <img src="assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-800.webp" srcset="assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-400.webp 400w, assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Pièce aux murs et au plafond blancs et lisses, avec une fenêtre et une retombée de plafond" loading="lazy" decoding="async">
+                    <figcaption>Murs et plafond lissés, sol encore brut</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/album/platrerie-grande-piece-plafond-lisse-g096-800.webp" srcset="assets/album/platrerie-grande-piece-plafond-lisse-g096-400.webp 400w, assets/album/platrerie-grande-piece-plafond-lisse-g096-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Grande pièce aux murs et au plafond lisses, spots encastrés et pots de peinture au sol" loading="lazy" decoding="async">
+                    <figcaption>Plafond lisse avec spots encastrés</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-800.webp" srcset="assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-400.webp 400w, assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Rampant en plaques de plâtre sous une fenêtre de toit, bandes et joints enduits" loading="lazy" decoding="async">
+                    <figcaption>Bandes et joints enduits sous une fenêtre de toit</figcaption>
+                </figure>
+            </div>
+            <p class="liens-utiles"><a href="album.html">Voir toutes nos photos de chantiers</a></p>
+        </div>
+    </section>
 
-            <div class="benefices">
-                <div class="benefice fade-in">
-                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Un aspect vivant</h3>
-                    <p>Posé à la main, l'enduit garde de légères variations de matière. C'est ce qui fait son charme.</p>
+    <!-- REPÈRES DE PRIX -->
+    <section class="section section-claire" id="prix">
+        <div class="container">
+            <div class="entete-section fade-in">
+                <span class="surtitre">Tarifs</span>
+                <h2>Repères de prix</h2>
+                <p class="lead">Le prix dépend de l'enduit, de la surface et de l'état du support. Si le mur doit être repris avant l'enduit, comptez de 12 à 25 €/m² de rebouchage en plus, selon son état.</p>
+            </div>
+            <div class="tarifs">
+                <div class="tarif-carte">
+                    <p class="tarif-titre">Enduit à la chaux décoratif</p>
+                    <p class="tarif-prix">75 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
                 </div>
-                <div class="benefice fade-in">
-                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Une finition qui dure</h3>
-                    <p>Bien posé et bien entretenu, un enduit décoratif se garde de longues années sans être refait. Sa durée de vie dépend de la pièce et de l'entretien.</p>
+                <div class="tarif-carte">
+                    <p class="tarif-titre">Béton ciré</p>
+                    <p class="tarif-prix">95 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
                 </div>
-                <div class="benefice fade-in">
-                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Personnalisable</h3>
-                    <p>De nombreuses teintes, effets et finitions, choisis avec vous.</p>
+                <div class="tarif-carte">
+                    <p class="tarif-titre">Tadelakt</p>
+                    <p class="tarif-prix">110 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
                 </div>
-                <div class="benefice fade-in">
-                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Un mur mis en valeur</h3>
-                    <p>Un seul mur en stuc ou en béton ciré suffit souvent à changer l'ambiance d'une pièce.</p>
+                <div class="tarif-carte">
+                    <p class="tarif-titre">Stuc vénitien</p>
+                    <p class="tarif-prix">130 <small>€/m²</small></p>
+                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
                 </div>
+            </div>
+            <p class="suite">Prix indicatifs, votre prix exact après visite. <a href="article-prix-platrier-m2.html" class="lien">Voir notre guide des prix au&nbsp;m²</a></p>
+            <div class="suite">
+                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis personnalisé</a>
             </div>
         </div>
     </section>
 
     <!-- PRESTATIONS DÉTAILLÉES -->
-    <section class="section section-claire">
+    <section class="section">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Nos prestations d'enduits décoratifs</span>
@@ -279,46 +321,38 @@
         </div>
     </section>
 
-    <!-- MATÉRIAUX -->
-    <section class="section">
+    <!-- BÉNÉFICES -->
+    <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Matériaux</span>
-                <h2>Les matériaux de nos enduits</h2>
-                <p class="lead">Chaux, poudre de marbre, pigments minéraux : nous achetons nos produits chez des fournisseurs spécialisés.</p>
+                <span class="surtitre">Les bénéfices</span>
+                <h2>Pourquoi choisir un enduit décoratif</h2>
+                <p class="lead">Une finition durable qui valorise votre intérieur.</p>
             </div>
 
-            <div class="materiaux">
-                <div class="materiau-carte fade-in">
-                    <h3>Stuc vénitien</h3>
-                    <p>Mélange de chaux et de poudre de marbre, poli à la lisseuse pour un effet marbre.</p>
+            <div class="benefices">
+                <div class="benefice fade-in">
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Un aspect vivant</h3>
+                    <p>Posé à la main, l'enduit garde de légères variations de matière. C'est ce qui fait son charme.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Tadelakt</h3>
-                    <p>Enduit à la chaux d'origine marocaine, serré au galet et imperméabilisé au savon noir. Adapté aux salles de bain.</p>
+                <div class="benefice fade-in">
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Une finition qui dure</h3>
+                    <p>Bien posé et bien entretenu, un enduit décoratif se garde de longues années sans être refait. Sa durée de vie dépend de la pièce et de l'entretien.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Béton ciré</h3>
-                    <p>Mortier minéral coloré dans la masse, poncé puis protégé par une cire ou un vernis. Pour les sols, les murs et les plans de travail.</p>
+                <div class="benefice fade-in">
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Personnalisable</h3>
+                    <p>De nombreuses teintes, effets et finitions, choisis avec vous.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Enduit à la chaux</h3>
-                    <p>Matériau ancien qui laisse respirer les murs. Il permet des effets sobres ou plus marqués.</p>
-                </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Pigments minéraux</h3>
-                    <p>Pigments naturels, dosés à la demande pour obtenir la teinte choisie.</p>
-                </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Cire de finition</h3>
-                    <p>Cire naturelle ou cire de protection : elle ravive les couleurs et protège la surface.</p>
+                <div class="benefice fade-in">
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Un mur mis en valeur</h3>
+                    <p>Un seul mur en stuc ou en béton ciré suffit souvent à changer l'ambiance d'une pièce.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- MÉTHODOLOGIE -->
-    <section class="section section-claire">
+    <section class="section" id="etapes">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Notre méthode</span>
@@ -355,71 +389,46 @@
         </div>
     </section>
 
-    <!-- PHOTOS DE CHANTIERS -->
-    <section class="section">
-        <div class="container">
-            <div class="entete-section fade-in">
-                <span class="surtitre">En images</span>
-                <h2>Le support, notre point de départ</h2>
-                <p class="lead">Un enduit décoratif demande un mur sain et plan. Voici des murs et des plafonds que nous avons préparés et lissés sur nos chantiers.</p>
-            </div>
-            <div class="photos-chantier">
-                <figure>
-                    <img src="assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-800.webp" srcset="assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-400.webp 400w, assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Pièce aux murs et au plafond blancs et lisses, avec une fenêtre et une retombée de plafond" loading="lazy" decoding="async">
-                    <figcaption>Murs et plafond lissés, sol encore brut</figcaption>
-                </figure>
-                <figure>
-                    <img src="assets/album/platrerie-grande-piece-plafond-lisse-g096-800.webp" srcset="assets/album/platrerie-grande-piece-plafond-lisse-g096-400.webp 400w, assets/album/platrerie-grande-piece-plafond-lisse-g096-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Grande pièce aux murs et au plafond lisses, spots encastrés et pots de peinture au sol" loading="lazy" decoding="async">
-                    <figcaption>Plafond lisse avec spots encastrés</figcaption>
-                </figure>
-                <figure>
-                    <img src="assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-800.webp" srcset="assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-400.webp 400w, assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Rampant en plaques de plâtre sous une fenêtre de toit, bandes et joints enduits" loading="lazy" decoding="async">
-                    <figcaption>Bandes et joints enduits sous une fenêtre de toit</figcaption>
-                </figure>
-            </div>
-            <p class="liens-utiles"><a href="album.html">Voir toutes nos photos de chantiers</a></p>
-        </div>
-    </section>
-
-    <!-- REPÈRES DE PRIX -->
+    <!-- MATÉRIAUX -->
     <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Tarifs</span>
-                <h2>Repères de prix</h2>
-                <p class="lead">Le prix dépend de l'enduit, de la surface et de l'état du support. Si le mur doit être repris avant l'enduit, comptez de 12 à 25 €/m² de rebouchage en plus, selon son état.</p>
+                <span class="surtitre">Matériaux</span>
+                <h2>Les matériaux de nos enduits</h2>
+                <p class="lead">Chaux, poudre de marbre, pigments minéraux : nous achetons nos produits chez des fournisseurs spécialisés.</p>
             </div>
-            <div class="tarifs">
-                <div class="tarif-carte">
-                    <p class="tarif-titre">Enduit à la chaux décoratif</p>
-                    <p class="tarif-prix">75 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+
+            <div class="materiaux">
+                <div class="materiau-carte fade-in">
+                    <h3>Stuc vénitien</h3>
+                    <p>Mélange de chaux et de poudre de marbre, poli à la lisseuse pour un effet marbre.</p>
                 </div>
-                <div class="tarif-carte">
-                    <p class="tarif-titre">Béton ciré</p>
-                    <p class="tarif-prix">95 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+                <div class="materiau-carte fade-in">
+                    <h3>Tadelakt</h3>
+                    <p>Enduit à la chaux d'origine marocaine, serré au galet et imperméabilisé au savon noir. Adapté aux salles de bain.</p>
                 </div>
-                <div class="tarif-carte">
-                    <p class="tarif-titre">Tadelakt</p>
-                    <p class="tarif-prix">110 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+                <div class="materiau-carte fade-in">
+                    <h3>Béton ciré</h3>
+                    <p>Mortier minéral coloré dans la masse, poncé puis protégé par une cire ou un vernis. Pour les sols, les murs et les plans de travail.</p>
                 </div>
-                <div class="tarif-carte">
-                    <p class="tarif-titre">Stuc vénitien</p>
-                    <p class="tarif-prix">130 <small>€/m²</small></p>
-                    <p class="tarif-mention">Prix indicatif, fourni posé</p>
+                <div class="materiau-carte fade-in">
+                    <h3>Enduit à la chaux</h3>
+                    <p>Matériau ancien qui laisse respirer les murs. Il permet des effets sobres ou plus marqués.</p>
                 </div>
-            </div>
-            <p class="suite">Prix indicatifs, votre prix exact après visite. <a href="article-prix-platrier-m2.html" class="lien">Voir notre guide des prix au&nbsp;m²</a></p>
-            <div class="suite">
-                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis personnalisé</a>
+                <div class="materiau-carte fade-in">
+                    <h3>Pigments minéraux</h3>
+                    <p>Pigments naturels, dosés à la demande pour obtenir la teinte choisie.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Cire de finition</h3>
+                    <p>Cire naturelle ou cire de protection : elle ravive les couleurs et protège la surface.</p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- QUESTIONS FRÉQUENTES -->
-    <section class="section">
+    <section class="section" id="questions">
         <div class="container container-faq">
             <div class="entete-section fade-in">
                 <span class="surtitre">Questions fréquentes</span>
@@ -569,6 +578,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222a"></script>
+    <script src="assets/js/script.js?v=20261222b"></script>
 </body>
 </html>

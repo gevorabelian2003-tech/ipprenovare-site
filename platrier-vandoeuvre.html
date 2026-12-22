@@ -34,7 +34,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
 
     <script type="application/ld+json">
     {
@@ -129,6 +129,15 @@
         </div>
         <div class="banniere-photo"><img src="assets/images/bandeaux/plafond-caisson-eclairage-led-900.webp" srcset="assets/images/bandeaux/plafond-caisson-eclairage-led-640.webp 640w, assets/images/bandeaux/plafond-caisson-eclairage-led-900.webp 900w, assets/images/bandeaux/plafond-caisson-eclairage-led-1200.webp 1200w" sizes="(max-width: 968px) 100vw, 50vw" width="1200" height="900" alt="Faux plafond à caisson avec éclairage LED indirect et spots encastrés" fetchpriority="high"></div>
     </section>
+
+    <nav class="raccourcis" aria-label="Dans cette page">
+        <div class="container">
+            <a href="#photos">Photos</a>
+            <a href="#prix">Prix</a>
+            <a href="#quartiers">Quartiers</a>
+            <a href="#questions">Questions</a>
+        </div>
+    </nav>
 
     <section class="section section-claire">
         <div class="container">
@@ -235,7 +244,7 @@
     </section>
 
     <!-- QUARTIERS -->
-    <section class="section">
+    <section class="section" id="quartiers">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Tous les quartiers</span>
@@ -245,7 +254,7 @@
             <div class="grille grille-2 bloc-900">
                 <div class="fade-in">
                     <h3 class="sous-titre-liste">Quartiers</h3>
-                    <ul class="liste-cochee">
+                    <ul class="liste-cochee liste-lieux">
                         <li>Le Village</li>
                         <li>Brichambeau et le Charmois</li>
                         <li>Le Vélodrome et Tourtel</li>
@@ -270,7 +279,7 @@
     </section>
 
     <!-- PHOTOS DE CHANTIERS -->
-    <section class="section section-claire">
+    <section class="section section-claire" id="photos">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Nos chantiers en photos</span>
@@ -300,7 +309,7 @@
     </section>
 
     <!-- REPÈRES DE PRIX -->
-    <section class="section">
+    <section class="section" id="prix">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Repères de prix</span>
@@ -326,7 +335,7 @@
     </section>
 
     <!-- QUESTIONS FRÉQUENTES VANDŒUVRE -->
-    <section class="section section-claire">
+    <section class="section section-claire" id="questions">
         <div class="container container-faq">
             <div class="entete-section fade-in">
                 <span class="surtitre">Questions fréquentes</span>
@@ -452,6 +461,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222a"></script>
+    <script src="assets/js/script.js?v=20261222b"></script>
 </body>
 </html>

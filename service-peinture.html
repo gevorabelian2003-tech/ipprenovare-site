@@ -47,7 +47,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
 
     <!-- Schema.org Service -->
     <script type="application/ld+json">
@@ -189,6 +189,14 @@
         <div class="banniere-photo"><img src="assets/images/bandeaux/mur-accent-bordeaux-parquet-900.webp" srcset="assets/images/bandeaux/mur-accent-bordeaux-parquet-640.webp 640w, assets/images/bandeaux/mur-accent-bordeaux-parquet-900.webp 900w, assets/images/bandeaux/mur-accent-bordeaux-parquet-1200.webp 1200w" sizes="(max-width: 968px) 100vw, 50vw" width="1200" height="900" alt="Mur d'accent peint en bordeaux, sol gris aspect bois" fetchpriority="high"></div>
     </section>
 
+    <nav class="raccourcis" aria-label="Dans cette page">
+        <div class="container">
+            <a href="#photos">Photos</a>
+            <a href="#etapes">Étapes</a>
+            <a href="#questions">Questions</a>
+        </div>
+    </nav>
+
     <!-- INTRO + IMAGE -->
     <section class="section section-claire">
         <div class="container">
@@ -215,33 +223,29 @@
         </div>
     </section>
 
-    <!-- BÉNÉFICES -->
-    <section class="section">
+    <!-- PHOTOS DE CHANTIERS -->
+    <section class="section" id="photos">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Les bénéfices</span>
-                <h2>Pourquoi confier votre peinture à un plâtrier</h2>
-                <p class="lead">Le support d'abord, la couleur ensuite.</p>
+                <span class="surtitre">En images</span>
+                <h2>Nos chantiers de peinture en photos</h2>
+                <p class="lead">Une chambre en teinte claire puis avec son mur d'accent bordeaux, et une cage d'escalier aux murs grège : des photos prises sur nos chantiers.</p>
             </div>
-
-            <div class="benefices">
-                <div class="benefice fade-in">
-                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Un support préparé</h3>
-                    <p>Trous, fissures et joints sont repris avant la peinture, qui se pose sur un mur sain et plan.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Des finitions nettes</h3>
-                    <p>Protections posées avant de commencer, raccords francs aux angles, au plafond et entre deux couleurs.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Du placo à la peinture</h3>
-                    <p>Après une cloison, un doublage ou un faux plafond, nous enchaînons bandes, enduits et peinture, sans attendre un autre corps de métier.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Des couleurs choisies avec vous</h3>
-                    <p>Teinte unie, mur d'accent ou papier peint : la couleur et la finition se décident avec vous, pièce par pièce.</p>
-                </div>
+            <div class="photos-chantier">
+                <figure>
+                    <img src="assets/images/chantiers/peinture-finitions/chambre-murs-peints-teinte-claire-rosee-attentes.webp" srcset="assets/images/chantiers/peinture-finitions/chambre-murs-peints-teinte-claire-rosee-attentes-640.webp 640w, assets/images/chantiers/peinture-finitions/chambre-murs-peints-teinte-claire-rosee-attentes.webp 1200w" sizes="(max-width: 600px) 100vw, 300px" width="1200" height="900" alt="Chambre vide aux murs peints d'une teinte claire légèrement rosée, sol couvert de protections, pot de peinture dans un coin" loading="lazy" decoding="async">
+                    <figcaption>Murs en teinte claire, sol protégé</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/images/chantiers/peinture-finitions/meme-chambre-mur-accent-peint-bordeaux-sol.webp" srcset="assets/images/chantiers/peinture-finitions/meme-chambre-mur-accent-peint-bordeaux-sol-640.webp 640w, assets/images/chantiers/peinture-finitions/meme-chambre-mur-accent-peint-bordeaux-sol.webp 1200w" sizes="(max-width: 600px) 100vw, 300px" width="1200" height="900" alt="Chambre vide dont le mur du fond est peint en bordeaux, murs voisins et plafond clairs, sol gris aspect bois" loading="lazy" decoding="async">
+                    <figcaption>La même chambre, mur du fond en bordeaux</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/images/chantiers/peinture-finitions/depart-escalier-tournant-marches-bois-fonce-contremarches.webp" srcset="assets/images/chantiers/peinture-finitions/depart-escalier-tournant-marches-bois-fonce-contremarches-640.webp 295w, assets/images/chantiers/peinture-finitions/depart-escalier-tournant-marches-bois-fonce-contremarches.webp 554w" sizes="(max-width: 600px) 100vw, 300px" width="554" height="1200" alt="Escalier tournant aux marches en bois foncé et contremarches blanches, rampe blanche, murs grège" loading="lazy" decoding="async">
+                    <figcaption>Cage d'escalier aux murs grège</figcaption>
+                </figure>
             </div>
+            <p class="liens-utiles"><a href="realisations.html">Voir toutes nos réalisations</a></p>
         </div>
     </section>
 
@@ -278,6 +282,74 @@
                 </div>
             </div>
             <p class="suite">Installés à Laxou, nous travaillons aussi à Nancy, dans le reste du Grand Nancy et jusqu'à 50 km autour de Nancy. Pour les cloisons, les doublages et les plafonds, voir nos pages <a href="platrier-laxou.html" class="lien">plâtrier plaquiste à Laxou</a> et <a href="platrier-nancy.html" class="lien">plâtrier plaquiste à Nancy</a>.</p>
+        </div>
+    </section>
+
+    <!-- BÉNÉFICES -->
+    <section class="section">
+        <div class="container">
+            <div class="entete-section fade-in">
+                <span class="surtitre">Les bénéfices</span>
+                <h2>Pourquoi confier votre peinture à un plâtrier</h2>
+                <p class="lead">Le support d'abord, la couleur ensuite.</p>
+            </div>
+
+            <div class="benefices">
+                <div class="benefice fade-in">
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Un support préparé</h3>
+                    <p>Trous, fissures et joints sont repris avant la peinture, qui se pose sur un mur sain et plan.</p>
+                </div>
+                <div class="benefice fade-in">
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Des finitions nettes</h3>
+                    <p>Protections posées avant de commencer, raccords francs aux angles, au plafond et entre deux couleurs.</p>
+                </div>
+                <div class="benefice fade-in">
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Du placo à la peinture</h3>
+                    <p>Après une cloison, un doublage ou un faux plafond, nous enchaînons bandes, enduits et peinture, sans attendre un autre corps de métier.</p>
+                </div>
+                <div class="benefice fade-in">
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Des couleurs choisies avec vous</h3>
+                    <p>Teinte unie, mur d'accent ou papier peint : la couleur et la finition se décident avec vous, pièce par pièce.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MÉTHODOLOGIE -->
+    <section class="section section-claire" id="etapes">
+        <div class="container">
+            <div class="entete-section fade-in">
+                <span class="surtitre">Notre méthode</span>
+                <h2>Une peinture intérieure, étape par étape</h2>
+                <p class="lead">L'essentiel du travail se fait avant la première couche de finition.</p>
+            </div>
+
+            <div class="timeline" style="margin-top: 4rem;">
+                <div class="timeline-etape fade-in">
+                    <h3>Protection</h3>
+                    <p>Sols et meubles sont couverts, plinthes et menuiseries masquées avant le ponçage et la peinture.</p>
+                </div>
+                <div class="timeline-etape fade-in">
+                    <h3>Préparation du support</h3>
+                    <p>Trous et fissures rebouchés, enduit si besoin, puis ponçage et dépoussiérage. Un mur déjà peint est d'abord lessivé.</p>
+                </div>
+                <div class="timeline-etape fade-in">
+                    <h3>Impression</h3>
+                    <p>Sur placo neuf ou sur un enduit neuf bien sec, une sous-couche d'impression est posée avant la teinte.</p>
+                </div>
+                <div class="timeline-etape fade-in">
+                    <h3>Deux couches</h3>
+                    <p>Deux couches de la teinte choisie, parfois trois pour une teinte foncée, avec le temps de séchage indiqué par le fabricant entre deux couches.</p>
+                </div>
+                <div class="timeline-etape fade-in">
+                    <h3>Finitions</h3>
+                    <p>Rubans de masquage retirés, contrôle des raccords, puis dernières retouches.</p>
+                </div>
+                <div class="timeline-etape fade-in">
+                    <h3>Nettoyage</h3>
+                    <p>Retrait des protections et nettoyage du chantier : la pièce vous est rendue propre.</p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -319,72 +391,8 @@
         </div>
     </section>
 
-    <!-- MÉTHODOLOGIE -->
-    <section class="section section-claire">
-        <div class="container">
-            <div class="entete-section fade-in">
-                <span class="surtitre">Notre méthode</span>
-                <h2>Une peinture intérieure, étape par étape</h2>
-                <p class="lead">L'essentiel du travail se fait avant la première couche de finition.</p>
-            </div>
-
-            <div class="timeline" style="margin-top: 4rem;">
-                <div class="timeline-etape fade-in">
-                    <h3>Protection</h3>
-                    <p>Sols et meubles sont couverts, plinthes et menuiseries masquées avant le ponçage et la peinture.</p>
-                </div>
-                <div class="timeline-etape fade-in">
-                    <h3>Préparation du support</h3>
-                    <p>Trous et fissures rebouchés, enduit si besoin, puis ponçage et dépoussiérage. Un mur déjà peint est d'abord lessivé.</p>
-                </div>
-                <div class="timeline-etape fade-in">
-                    <h3>Impression</h3>
-                    <p>Sur placo neuf ou sur un enduit neuf bien sec, une sous-couche d'impression est posée avant la teinte.</p>
-                </div>
-                <div class="timeline-etape fade-in">
-                    <h3>Deux couches</h3>
-                    <p>Deux couches de la teinte choisie, parfois trois pour une teinte foncée, avec le temps de séchage indiqué par le fabricant entre deux couches.</p>
-                </div>
-                <div class="timeline-etape fade-in">
-                    <h3>Finitions</h3>
-                    <p>Rubans de masquage retirés, contrôle des raccords, puis dernières retouches.</p>
-                </div>
-                <div class="timeline-etape fade-in">
-                    <h3>Nettoyage</h3>
-                    <p>Retrait des protections et nettoyage du chantier : la pièce vous est rendue propre.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- PHOTOS DE CHANTIERS -->
-    <section class="section">
-        <div class="container">
-            <div class="entete-section fade-in">
-                <span class="surtitre">En images</span>
-                <h2>Nos chantiers de peinture en photos</h2>
-                <p class="lead">Une chambre en teinte claire puis avec son mur d'accent bordeaux, et une cage d'escalier aux murs grège : des photos prises sur nos chantiers.</p>
-            </div>
-            <div class="photos-chantier">
-                <figure>
-                    <img src="assets/images/chantiers/peinture-finitions/chambre-murs-peints-teinte-claire-rosee-attentes.webp" srcset="assets/images/chantiers/peinture-finitions/chambre-murs-peints-teinte-claire-rosee-attentes-640.webp 640w, assets/images/chantiers/peinture-finitions/chambre-murs-peints-teinte-claire-rosee-attentes.webp 1200w" sizes="(max-width: 600px) 100vw, 300px" width="1200" height="900" alt="Chambre vide aux murs peints d'une teinte claire légèrement rosée, sol couvert de protections, pot de peinture dans un coin" loading="lazy" decoding="async">
-                    <figcaption>Murs en teinte claire, sol protégé</figcaption>
-                </figure>
-                <figure>
-                    <img src="assets/images/chantiers/peinture-finitions/meme-chambre-mur-accent-peint-bordeaux-sol.webp" srcset="assets/images/chantiers/peinture-finitions/meme-chambre-mur-accent-peint-bordeaux-sol-640.webp 640w, assets/images/chantiers/peinture-finitions/meme-chambre-mur-accent-peint-bordeaux-sol.webp 1200w" sizes="(max-width: 600px) 100vw, 300px" width="1200" height="900" alt="Chambre vide dont le mur du fond est peint en bordeaux, murs voisins et plafond clairs, sol gris aspect bois" loading="lazy" decoding="async">
-                    <figcaption>La même chambre, mur du fond en bordeaux</figcaption>
-                </figure>
-                <figure>
-                    <img src="assets/images/chantiers/peinture-finitions/depart-escalier-tournant-marches-bois-fonce-contremarches.webp" srcset="assets/images/chantiers/peinture-finitions/depart-escalier-tournant-marches-bois-fonce-contremarches-640.webp 295w, assets/images/chantiers/peinture-finitions/depart-escalier-tournant-marches-bois-fonce-contremarches.webp 554w" sizes="(max-width: 600px) 100vw, 300px" width="554" height="1200" alt="Escalier tournant aux marches en bois foncé et contremarches blanches, rampe blanche, murs grège" loading="lazy" decoding="async">
-                    <figcaption>Cage d'escalier aux murs grège</figcaption>
-                </figure>
-            </div>
-            <p class="liens-utiles"><a href="realisations.html">Voir toutes nos réalisations</a></p>
-        </div>
-    </section>
-
     <!-- QUESTIONS FRÉQUENTES -->
-    <section class="section section-claire">
+    <section class="section section-claire" id="questions">
         <div class="container container-faq">
             <div class="entete-section fade-in">
                 <span class="surtitre">Questions fréquentes</span>
@@ -533,6 +541,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222a"></script>
+    <script src="assets/js/script.js?v=20261222b"></script>
 </body>
 </html>

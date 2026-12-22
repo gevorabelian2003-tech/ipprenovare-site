@@ -47,7 +47,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
 
     <!-- Schema.org Service -->
     <script type="application/ld+json">
@@ -183,6 +183,15 @@
         <div class="banniere-photo"><img src="assets/images/bandeaux/grande-piece-murs-plafond-lisses-900.webp" srcset="assets/images/bandeaux/grande-piece-murs-plafond-lisses-640.webp 640w, assets/images/bandeaux/grande-piece-murs-plafond-lisses-900.webp 900w, assets/images/bandeaux/grande-piece-murs-plafond-lisses-1200.webp 1200w" sizes="(max-width: 968px) 100vw, 50vw" width="1200" height="900" alt="Grande pièce sous pente, murs et plafond blancs et lisses" fetchpriority="high"></div>
     </section>
 
+    <nav class="raccourcis" aria-label="Dans cette page">
+        <div class="container">
+            <a href="#photos">Photos</a>
+            <a href="#prix">Prix</a>
+            <a href="#etapes">Étapes</a>
+            <a href="#questions">Questions</a>
+        </div>
+    </nav>
+
     <!-- INTRO + IMAGE -->
     <section class="section section-claire">
         <div class="container">
@@ -208,38 +217,48 @@
         </div>
     </section>
 
-    <!-- BÉNÉFICES -->
-    <section class="section">
+    <!-- PHOTOS DE CHANTIERS -->
+    <section class="section" id="photos">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Les bénéfices</span>
-                <h2>Pourquoi choisir la plâtrerie traditionnelle</h2>
-                <p class="lead">Une finition durable, qui met en valeur la peinture ou le papier posés ensuite.</p>
+                <span class="surtitre">En images</span>
+                <h2>Nos chantiers de plâtrerie en photos</h2>
+                <p class="lead">Des photos de nos propres chantiers, prises pendant les travaux ou en fin de chantier.</p>
             </div>
+            <div class="photos-chantier">
+                <figure><img src="assets/album/platrerie-grande-piece-plafond-lisse-g096-800.webp" srcset="assets/album/platrerie-grande-piece-plafond-lisse-g096-400.webp 400w, assets/album/platrerie-grande-piece-plafond-lisse-g096-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Grande pièce aux murs et au plafond lisses, avant peinture" loading="lazy" decoding="async"><figcaption>Murs et plafond lisses, avant peinture</figcaption></figure>
+                <figure><img src="assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-800.webp" srcset="assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-400.webp 400w, assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Pièce aux murs enduits en blanc, avec une fenêtre et un caisson le long du plafond" loading="lazy" decoding="async"><figcaption>Murs enduits et caisson le long du plafond</figcaption></figure>
+                <figure><img src="assets/album/platrerie-piece-enduite-blanche-niche-g122-800.webp" srcset="assets/album/platrerie-piece-enduite-blanche-niche-g122-400.webp 400w, assets/album/platrerie-piece-enduite-blanche-niche-g122-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1050" height="1400" alt="Coffrage de WC suspendu avec trappe de visite, murs enduits en blanc" loading="lazy" decoding="async"><figcaption>Coffrage de WC suspendu et murs enduits</figcaption></figure>
+                <figure><img src="assets/album/platrerie-plafond-rampant-enduit-bandes-joints-r115-800.webp" srcset="assets/album/platrerie-plafond-rampant-enduit-bandes-joints-r115-400.webp 400w, assets/album/platrerie-plafond-rampant-enduit-bandes-joints-r115-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Plafond en plaques de plâtre avec bandes et joints enduits" loading="lazy" decoding="async"><figcaption>Bandes et joints enduits au plafond</figcaption></figure>
+                <figure><img src="assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-800.webp" srcset="assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-400.webp 400w, assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Rampant de combles autour d'une fenêtre de toit, joints enduits" loading="lazy" decoding="async"><figcaption>Rampant sous combles, joints enduits</figcaption></figure>
+                <figure><img src="assets/album/platrerie-poteau-habille-platre-chantier-r016-800.webp" srcset="assets/album/platrerie-poteau-habille-platre-chantier-r016-400.webp 400w, assets/album/platrerie-poteau-habille-platre-chantier-r016-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="787" height="1400" alt="Poteau et arche habillés de plaques de plâtre, têtes de vis enduites" loading="lazy" decoding="async"><figcaption>Poteau et arche habillés, enduit en cours</figcaption></figure>
+            </div>
+            <p class="liens-utiles"><a href="album.html">Voir toutes nos photos de chantiers</a></p>
+        </div>
+    </section>
 
-            <div class="benefices">
-                <div class="benefice fade-in">
-                    <h3>Des murs plans</h3>
-                    <p>Le plâtre est dressé à la règle puis lissé : les ondulations et les défauts de surface sont rattrapés.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3>Régulation de l'humidité</h3>
-                    <p>Le plâtre absorbe une partie de l'humidité de l'air et la restitue quand l'air s'assèche.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3>Un aspect lisse et mat</h3>
-                    <p>Une finition mate et douce au toucher, celle des enduits traditionnels.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3>Prêt pour tous revêtements</h3>
-                    <p>Peinture, papier peint ou enduit décoratif : le support est prêt pour la suite.</p>
-                </div>
+    <!-- REPÈRES DE PRIX -->
+    <section class="section section-claire" id="prix">
+        <div class="container">
+            <div class="entete-section fade-in">
+                <span class="surtitre">Tarifs</span>
+                <h2>Repères de prix</h2>
+                <p class="lead">Le prix d'un enduit dépend surtout de l'état de vos murs : un support sain ne se chiffre pas comme un mur ancien qui s'effrite. Nous venons voir et sonder les murs avant de chiffrer. Murs anciens ou supports neufs, votre <a href="platrier-nancy.html" class="lien">plâtrier plaquiste à Nancy</a> adapte la méthode à chaque cas.</p>
+            </div>
+            <div class="tarifs fade-in">
+                <div class="tarif-carte"><p class="tarif-titre">Enduit plâtre traditionnel</p><p class="tarif-prix">35 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
+                <div class="tarif-carte"><p class="tarif-titre">Lissage de finition</p><p class="tarif-prix">18 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
+                <div class="tarif-carte"><p class="tarif-titre">Rebouchage et reprises</p><p class="tarif-prix">12 à 25 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, en plus de l'enduit</p></div>
+            </div>
+            <p class="suite">Prix indicatifs pour un cas standard : pièce d'habitation, support sain, accès facile. Votre prix exact après visite, dans un devis gratuit et détaillé. Tous nos repères sont dans notre guide du <a href="article-prix-platrier-m2.html" class="lien">prix d'un plâtrier au m²</a>.</p>
+            <div class="suite">
+                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis personnalisé</a>
             </div>
         </div>
     </section>
 
     <!-- PRESTATIONS DÉTAILLÉES -->
-    <section class="section section-claire">
+    <section class="section">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Nos prestations de plâtrerie</span>
@@ -273,46 +292,38 @@
         </div>
     </section>
 
-    <!-- MATÉRIAUX -->
-    <section class="section">
+    <!-- BÉNÉFICES -->
+    <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Matériaux</span>
-                <h2>Les bons produits pour chaque usage</h2>
-                <p class="lead">Nous choisissons le plâtre ou l'enduit selon le support et la finition voulue.</p>
+                <span class="surtitre">Les bénéfices</span>
+                <h2>Pourquoi choisir la plâtrerie traditionnelle</h2>
+                <p class="lead">Une finition durable, qui met en valeur la peinture ou le papier posés ensuite.</p>
             </div>
 
-            <div class="materiaux">
-                <div class="materiau-carte fade-in">
-                    <h3>Plâtre traditionnel</h3>
-                    <p>Plâtre gros, appliqué en première couche. Il assure l'adhérence et la régularité du support.</p>
+            <div class="benefices">
+                <div class="benefice fade-in">
+                    <h3>Des murs plans</h3>
+                    <p>Le plâtre est dressé à la règle puis lissé : les ondulations et les défauts de surface sont rattrapés.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Enduit prêt à l'emploi</h3>
-                    <p>Pratique pour les retouches et les petites surfaces. Bonne adhérence sur les supports récents.</p>
+                <div class="benefice fade-in">
+                    <h3>Régulation de l'humidité</h3>
+                    <p>Le plâtre absorbe une partie de l'humidité de l'air et la restitue quand l'air s'assèche.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Plâtre fin</h3>
-                    <p>Pour la couche de finition. Il donne une surface lisse au toucher.</p>
+                <div class="benefice fade-in">
+                    <h3>Un aspect lisse et mat</h3>
+                    <p>Une finition mate et douce au toucher, celle des enduits traditionnels.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Enduit de lissage</h3>
-                    <p>Couche finale très fine, qui efface les dernières imperfections avant peinture.</p>
-                </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Bandes à joint</h3>
-                    <p>Bandes en papier ou armées, pour les jonctions entre plaques et les angles rentrants.</p>
-                </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Cornières</h3>
-                    <p>Profilés métalliques ou en PVC, pour des angles saillants nets et solides.</p>
+                <div class="benefice fade-in">
+                    <h3>Prêt pour tous revêtements</h3>
+                    <p>Peinture, papier peint ou enduit décoratif : le support est prêt pour la suite.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- MÉTHODOLOGIE -->
-    <section class="section section-claire">
+    <section class="section" id="etapes">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Notre méthode</span>
@@ -349,48 +360,46 @@
         </div>
     </section>
 
-    <!-- PHOTOS DE CHANTIERS -->
-    <section class="section">
-        <div class="container">
-            <div class="entete-section fade-in">
-                <span class="surtitre">En images</span>
-                <h2>Nos chantiers de plâtrerie en photos</h2>
-                <p class="lead">Des photos de nos propres chantiers, prises pendant les travaux ou en fin de chantier.</p>
-            </div>
-            <div class="photos-chantier">
-                <figure><img src="assets/album/platrerie-grande-piece-plafond-lisse-g096-800.webp" srcset="assets/album/platrerie-grande-piece-plafond-lisse-g096-400.webp 400w, assets/album/platrerie-grande-piece-plafond-lisse-g096-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Grande pièce aux murs et au plafond lisses, avant peinture" loading="lazy" decoding="async"><figcaption>Murs et plafond lisses, avant peinture</figcaption></figure>
-                <figure><img src="assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-800.webp" srcset="assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-400.webp 400w, assets/album/platrerie-belle-piece-mansardee-fenetre-lumineuse-g127-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Pièce aux murs enduits en blanc, avec une fenêtre et un caisson le long du plafond" loading="lazy" decoding="async"><figcaption>Murs enduits et caisson le long du plafond</figcaption></figure>
-                <figure><img src="assets/album/platrerie-piece-enduite-blanche-niche-g122-800.webp" srcset="assets/album/platrerie-piece-enduite-blanche-niche-g122-400.webp 400w, assets/album/platrerie-piece-enduite-blanche-niche-g122-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1050" height="1400" alt="Coffrage de WC suspendu avec trappe de visite, murs enduits en blanc" loading="lazy" decoding="async"><figcaption>Coffrage de WC suspendu et murs enduits</figcaption></figure>
-                <figure><img src="assets/album/platrerie-plafond-rampant-enduit-bandes-joints-r115-800.webp" srcset="assets/album/platrerie-plafond-rampant-enduit-bandes-joints-r115-400.webp 400w, assets/album/platrerie-plafond-rampant-enduit-bandes-joints-r115-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Plafond en plaques de plâtre avec bandes et joints enduits" loading="lazy" decoding="async"><figcaption>Bandes et joints enduits au plafond</figcaption></figure>
-                <figure><img src="assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-800.webp" srcset="assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-400.webp 400w, assets/album/platrerie-combles-finis-plafond-rampant-lisse-r116-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Rampant de combles autour d'une fenêtre de toit, joints enduits" loading="lazy" decoding="async"><figcaption>Rampant sous combles, joints enduits</figcaption></figure>
-                <figure><img src="assets/album/platrerie-poteau-habille-platre-chantier-r016-800.webp" srcset="assets/album/platrerie-poteau-habille-platre-chantier-r016-400.webp 400w, assets/album/platrerie-poteau-habille-platre-chantier-r016-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="787" height="1400" alt="Poteau et arche habillés de plaques de plâtre, têtes de vis enduites" loading="lazy" decoding="async"><figcaption>Poteau et arche habillés, enduit en cours</figcaption></figure>
-            </div>
-            <p class="liens-utiles"><a href="album.html">Voir toutes nos photos de chantiers</a></p>
-        </div>
-    </section>
-
-    <!-- REPÈRES DE PRIX -->
+    <!-- MATÉRIAUX -->
     <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Tarifs</span>
-                <h2>Repères de prix</h2>
-                <p class="lead">Le prix d'un enduit dépend surtout de l'état de vos murs : un support sain ne se chiffre pas comme un mur ancien qui s'effrite. Nous venons voir et sonder les murs avant de chiffrer. Murs anciens ou supports neufs, votre <a href="platrier-nancy.html" class="lien">plâtrier plaquiste à Nancy</a> adapte la méthode à chaque cas.</p>
+                <span class="surtitre">Matériaux</span>
+                <h2>Les bons produits pour chaque usage</h2>
+                <p class="lead">Nous choisissons le plâtre ou l'enduit selon le support et la finition voulue.</p>
             </div>
-            <div class="tarifs fade-in">
-                <div class="tarif-carte"><p class="tarif-titre">Enduit plâtre traditionnel</p><p class="tarif-prix">35 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
-                <div class="tarif-carte"><p class="tarif-titre">Lissage de finition</p><p class="tarif-prix">18 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
-                <div class="tarif-carte"><p class="tarif-titre">Rebouchage et reprises</p><p class="tarif-prix">12 à 25 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, en plus de l'enduit</p></div>
-            </div>
-            <p class="suite">Prix indicatifs pour un cas standard : pièce d'habitation, support sain, accès facile. Votre prix exact après visite, dans un devis gratuit et détaillé. Tous nos repères sont dans notre guide du <a href="article-prix-platrier-m2.html" class="lien">prix d'un plâtrier au m²</a>.</p>
-            <div class="suite">
-                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis personnalisé</a>
+
+            <div class="materiaux">
+                <div class="materiau-carte fade-in">
+                    <h3>Plâtre traditionnel</h3>
+                    <p>Plâtre gros, appliqué en première couche. Il assure l'adhérence et la régularité du support.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Enduit prêt à l'emploi</h3>
+                    <p>Pratique pour les retouches et les petites surfaces. Bonne adhérence sur les supports récents.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Plâtre fin</h3>
+                    <p>Pour la couche de finition. Il donne une surface lisse au toucher.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Enduit de lissage</h3>
+                    <p>Couche finale très fine, qui efface les dernières imperfections avant peinture.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Bandes à joint</h3>
+                    <p>Bandes en papier ou armées, pour les jonctions entre plaques et les angles rentrants.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Cornières</h3>
+                    <p>Profilés métalliques ou en PVC, pour des angles saillants nets et solides.</p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- QUESTIONS FRÉQUENTES -->
-    <section class="section">
+    <section class="section" id="questions">
         <div class="container container-faq">
             <div class="entete-section fade-in">
                 <span class="surtitre">Questions fréquentes</span>
@@ -545,6 +554,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222a"></script>
+    <script src="assets/js/script.js?v=20261222b"></script>
 </body>
 </html>
