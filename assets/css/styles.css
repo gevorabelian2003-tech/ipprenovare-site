@@ -215,6 +215,12 @@ h1 + .lead { margin-top: 1.1rem; }
 .banniere, .article-banniere { padding: calc(76px + 2.75rem) 0 3.75rem; background: var(--fond); border-bottom: 1px solid var(--gris-clair); }
 .banniere h1, .banniere p { max-width: 50rem; }
 .banniere p { font-size: 1.125rem; margin-top: 1.1rem; }
+/* Bandeau avec photo : texte à gauche, photo jusqu'au bord droit */
+.banniere-duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 76px 0 0; }
+.banniere-duo > .container { align-self: center; justify-self: end; max-width: calc(var(--max-largeur) / 2); margin: 0; padding: 2.5rem 3rem 3rem 1.5rem; }
+.banniere-duo h1 { font-size: clamp(2.125rem, 1.35rem + 2.3vw, 3.125rem); }
+.banniere-photo { position: relative; min-height: 520px; background: var(--sable); }
+.banniere-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .breadcrumb { font-size: 0.95rem; color: var(--gris); margin-bottom: 1.75rem; }
 .breadcrumb a { display: inline-block; padding: 0.35rem 0; color: var(--noir); text-decoration: underline; text-decoration-color: var(--gris-clair); text-underline-offset: 4px; }
 .breadcrumb a:hover { color: var(--rouge); }
@@ -433,6 +439,9 @@ a.contact-info-bloc:hover p:first-of-type { color: var(--rouge); }
     .hero-sous { font-size: 1.0625rem; max-width: 40rem; }
     .hero-fond { min-height: 0; aspect-ratio: 4 / 3; max-height: 460px; width: 100%; }
     .banniere, .article-banniere { padding: calc(64px + 1.5rem) 0 2.75rem; }
+    .banniere-duo { display: block; padding-bottom: 0; }
+    .banniere-duo > .container { max-width: none; padding: 0 1.5rem 2rem; }
+    .banniere-photo { min-height: 0; aspect-ratio: 16 / 10; max-height: 440px; }
     .breadcrumb { margin-bottom: 1.1rem; }
     .grille-services, .blog-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .apropos-bref, .contact-grille, .chantier-detaille { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
@@ -462,6 +471,7 @@ a.contact-info-bloc:hover p:first-of-type { color: var(--rouge); }
 @media (max-width: 600px) {
     .container { padding: 0 1.25rem; }
     .hero-contenu { padding: 1.75rem 1.25rem 1.75rem; }
+    .banniere-duo > .container { padding: 0 1.25rem 1.75rem; }
     .hero-boutons .btn, .banniere-actions .btn, .cta-actions .btn { width: 100%; }
     .hero-liens { margin-top: 0.5rem; gap: 0 1.1rem; font-size: 0.9375rem; }
     .article-banniere-contenu, .article-contenu { padding-left: 1.25rem; padding-right: 1.25rem; }
