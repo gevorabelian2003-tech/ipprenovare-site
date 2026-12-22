@@ -56,8 +56,13 @@ def ecrire(p, s):
         f.write(s)
 
 
+def insecables(t):
+    """Espaces insécables devant : ; ? ! et dans les guillemets : un titre ne passe pas à la ligne juste avant."""
+    return re.sub(r' (?=[:;!?»])', '&nbsp;', t.replace('« ', '«&nbsp;'))
+
+
 def carte(a, mois_annee):
-    e = lambda t: t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+    e = lambda t: insecables(t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;'))
     return (
         f'\n                <!-- Article SEO : {a["slug"]} -->\n'
         f'                <article class="article-carte fade-in" data-categorie="{a["categorie"]}">\n'
