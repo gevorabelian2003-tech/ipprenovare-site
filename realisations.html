@@ -84,7 +84,7 @@
                 <img src="assets/images/logo-entete.webp" alt="Logo IPP Renovare" width="44" height="44" onerror="this.onerror=null;this.src='assets/images/logo.png';">
                 <div>IPP Renovare<span class="logo-sous">Plâtrier · Nancy</span></div>
             </a>
-            <nav class="nav">
+            <nav class="nav" aria-label="Menu principal">
                 <ul class="nav-liens">
                     <li><a href="/">Accueil</a></li>
                     <li><a href="services.html">Services</a></li>
@@ -105,7 +105,7 @@
 
     <section class="banniere">
         <div class="container">
-            <nav class="breadcrumb">
+            <nav class="breadcrumb" aria-label="Fil d'Ariane">
                 <a href="/">Accueil</a>
                 <span class="sep">›</span>
                 Réalisations
@@ -346,17 +346,8 @@
 
             <!-- GALERIE -->
             <div class="galerie-grille">
-                <div class="galerie-item fade-in" data-categorie="cloisons">
-                    <img src="assets/chantiers/cloisons/piece-ronde-fenetres-cintrees.jpg" alt="Pièce ronde en placo avec trois fenêtres cintrées" loading="lazy">
-                    <div class="galerie-overlay">
-                        <div>
-                            <span class="galerie-categorie">Cloisons</span>
-                            <div class="galerie-titre">Pièce cintrée à fenêtres en arc</div>
-                        </div>
-                    </div>
-                </div>
                 <div class="galerie-item fade-in" data-categorie="faux-plafonds">
-                    <img src="assets/chantiers/faux-plafonds/faux-plafond-led-verte-spots.jpg" alt="Faux-plafond avec bandeau LED et spots encastrés" loading="lazy">
+                    <img src="assets/chantiers/faux-plafonds/faux-plafond-led-verte-spots-640.webp" srcset="assets/chantiers/faux-plafonds/faux-plafond-led-verte-spots-640.webp 640w, assets/chantiers/faux-plafonds/faux-plafond-led-verte-spots.jpg 1600w" sizes="(max-width: 600px) 50vw, 400px" width="1600" height="1200" alt="Faux-plafond avec bandeau LED et spots encastrés" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Faux-plafond</span>
@@ -364,8 +355,17 @@
                         </div>
                     </div>
                 </div>
+                <div class="galerie-item fade-in" data-categorie="cloisons">
+                    <img src="assets/chantiers/cloisons/piece-ronde-fenetres-cintrees-640.webp" srcset="assets/chantiers/cloisons/piece-ronde-fenetres-cintrees-640.webp 640w, assets/chantiers/cloisons/piece-ronde-fenetres-cintrees.jpg 900w" sizes="(max-width: 600px) 50vw, 400px" width="900" height="1600" alt="Pièce ronde en placo avec trois fenêtres cintrées" loading="lazy">
+                    <div class="galerie-overlay">
+                        <div>
+                            <span class="galerie-categorie">Cloisons</span>
+                            <div class="galerie-titre">Pièce cintrée à fenêtres en arc</div>
+                        </div>
+                    </div>
+                </div>
                 <div class="galerie-item fade-in" data-categorie="renovation">
-                    <img src="assets/chantiers/renovation/salon-renove-parquet-nancy.jpg" alt="Salon entièrement rénové avec parquet" loading="lazy">
+                    <img src="assets/chantiers/renovation/salon-renove-parquet-nancy-640.webp" srcset="assets/chantiers/renovation/salon-renove-parquet-nancy-640.webp 640w, assets/chantiers/renovation/salon-renove-parquet-nancy.jpg 900w" sizes="(max-width: 600px) 50vw, 400px" width="900" height="1600" alt="Salon entièrement rénové avec parquet" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Rénovation</span>
@@ -374,7 +374,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="cloisons">
-                    <img src="assets/chantiers/cloisons/cloison-courbe-design-placo.jpg" alt="Cloison ondulée en placo, réalisation design" loading="lazy">
+                    <img src="assets/chantiers/cloisons/cloison-courbe-design-placo-640.webp" srcset="assets/chantiers/cloisons/cloison-courbe-design-placo-640.webp 640w, assets/chantiers/cloisons/cloison-courbe-design-placo.jpg 900w" sizes="(max-width: 600px) 50vw, 400px" width="900" height="1600" alt="Cloison ondulée en placo, réalisation design" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Cloisons</span>
@@ -383,7 +383,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="faux-plafonds">
-                    <img src="assets/chantiers/faux-plafonds/faux-plafond-led-bleue-spots.jpg" alt="Faux-plafond lumineux LED bleue et spots" loading="lazy">
+                    <img src="assets/chantiers/faux-plafonds/faux-plafond-led-bleue-spots-640.webp" srcset="assets/chantiers/faux-plafonds/faux-plafond-led-bleue-spots-640.webp 640w, assets/chantiers/faux-plafonds/faux-plafond-led-bleue-spots.jpg 1600w" sizes="(max-width: 600px) 50vw, 400px" width="1600" height="1200" alt="Faux-plafond lumineux LED bleue et spots" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Faux-plafond</span>
@@ -392,7 +392,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="renovation">
-                    <img src="assets/chantiers/renovation/cuisine-renovee-laque-orange.jpg" alt="Cuisine rénovée avec mobilier laqué orange" loading="lazy">
+                    <img src="assets/chantiers/renovation/cuisine-renovee-laque-orange-640.webp" srcset="assets/chantiers/renovation/cuisine-renovee-laque-orange-640.webp 640w, assets/chantiers/renovation/cuisine-renovee-laque-orange.jpg 1200w" sizes="(max-width: 600px) 50vw, 400px" width="1200" height="1600" alt="Cuisine rénovée avec mobilier laqué orange" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Rénovation</span>
@@ -401,7 +401,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="isolation">
-                    <img src="assets/chantiers/isolation/isolation-murs-deux-fenetres.jpg" alt="Isolation complète des murs d'une pièce" loading="lazy">
+                    <img src="assets/chantiers/isolation/isolation-murs-deux-fenetres-640.webp" srcset="assets/chantiers/isolation/isolation-murs-deux-fenetres-640.webp 640w, assets/chantiers/isolation/isolation-murs-deux-fenetres.jpg 1600w" sizes="(max-width: 600px) 50vw, 400px" width="1600" height="1200" alt="Isolation complète des murs d'une pièce" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Isolation</span>
@@ -410,7 +410,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="cloisons">
-                    <img src="assets/chantiers/cloisons/cloison-cintree-fenetres-cintrees-nancy.jpg" alt="Cloison cintrée en placo avec fenêtres cintrées" loading="lazy">
+                    <img src="assets/chantiers/cloisons/cloison-cintree-fenetres-cintrees-nancy-640.webp" srcset="assets/chantiers/cloisons/cloison-cintree-fenetres-cintrees-nancy-640.webp 640w, assets/chantiers/cloisons/cloison-cintree-fenetres-cintrees-nancy.jpg 900w" sizes="(max-width: 600px) 50vw, 400px" width="900" height="1600" alt="Cloison cintrée en placo avec fenêtres cintrées" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Cloisons</span>
@@ -419,7 +419,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="platrerie">
-                    <img src="assets/chantiers/platrerie/piece-platre-lisse-mansardee.jpg" alt="Pièce mansardée avec plâtre parfaitement lissé" loading="lazy">
+                    <img src="assets/chantiers/platrerie/piece-platre-lisse-mansardee-640.webp" srcset="assets/chantiers/platrerie/piece-platre-lisse-mansardee-640.webp 640w, assets/chantiers/platrerie/piece-platre-lisse-mansardee.jpg 1600w" sizes="(max-width: 600px) 50vw, 400px" width="1600" height="1200" alt="Pièce mansardée avec plâtre parfaitement lissé" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Plâtrerie</span>
@@ -428,7 +428,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="renovation">
-                    <img src="assets/chantiers/renovation/couloir-placards-laques-design.jpg" alt="Couloir rénové avec placards laqués sur-mesure" loading="lazy">
+                    <img src="assets/chantiers/renovation/couloir-placards-laques-design-640.webp" srcset="assets/chantiers/renovation/couloir-placards-laques-design-640.webp 640w, assets/chantiers/renovation/couloir-placards-laques-design.jpg 1200w" sizes="(max-width: 600px) 50vw, 400px" width="1200" height="1600" alt="Couloir rénové avec placards laqués sur-mesure" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Rénovation</span>
@@ -437,7 +437,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="isolation">
-                    <img src="assets/chantiers/isolation/isolation-laine-de-roche-rockwool.jpg" alt="Pose de panneaux de laine de roche Rockwool" loading="lazy">
+                    <img src="assets/chantiers/isolation/isolation-laine-de-roche-rockwool-640.webp" srcset="assets/chantiers/isolation/isolation-laine-de-roche-rockwool-640.webp 640w, assets/chantiers/isolation/isolation-laine-de-roche-rockwool.jpg 900w" sizes="(max-width: 600px) 50vw, 400px" width="900" height="1600" alt="Pose de panneaux de laine de roche Rockwool" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Isolation</span>
@@ -446,7 +446,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="faux-plafonds">
-                    <img src="assets/chantiers/faux-plafonds/faux-plafond-soffite-spots.jpg" alt="Faux-plafond avec soffite et spots encastrés" loading="lazy">
+                    <img src="assets/chantiers/faux-plafonds/faux-plafond-soffite-spots-640.webp" srcset="assets/chantiers/faux-plafonds/faux-plafond-soffite-spots-640.webp 640w, assets/chantiers/faux-plafonds/faux-plafond-soffite-spots.jpg 1600w" sizes="(max-width: 600px) 50vw, 400px" width="1600" height="1200" alt="Faux-plafond avec soffite et spots encastrés" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Faux-plafond</span>
@@ -455,7 +455,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="cloisons">
-                    <img src="assets/chantiers/cloisons/cloison-placo-finie-lumineuse.jpg" alt="Cloison en placo BA13 finie, pièce lumineuse" loading="lazy">
+                    <img src="assets/chantiers/cloisons/cloison-placo-finie-lumineuse-640.webp" srcset="assets/chantiers/cloisons/cloison-placo-finie-lumineuse-640.webp 640w, assets/chantiers/cloisons/cloison-placo-finie-lumineuse.jpg 1600w" sizes="(max-width: 600px) 50vw, 400px" width="1600" height="1200" alt="Cloison en placo BA13 finie, pièce lumineuse" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Cloisons</span>
@@ -464,7 +464,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="isolation">
-                    <img src="assets/chantiers/isolation/isolation-isover-fenetre.jpg" alt="Isolation des murs avec panneaux ISOVER" loading="lazy">
+                    <img src="assets/chantiers/isolation/isolation-isover-fenetre-640.webp" srcset="assets/chantiers/isolation/isolation-isover-fenetre-640.webp 640w, assets/chantiers/isolation/isolation-isover-fenetre.jpg 1600w" sizes="(max-width: 600px) 50vw, 400px" width="1600" height="1200" alt="Isolation des murs avec panneaux ISOVER" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Isolation</span>
@@ -473,7 +473,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="platrerie">
-                    <img src="assets/chantiers/platrerie/piece-platrerie-finie.jpg" alt="Pièce avec plâtrerie entièrement terminée" loading="lazy">
+                    <img src="assets/chantiers/platrerie/piece-platrerie-finie-640.webp" srcset="assets/chantiers/platrerie/piece-platrerie-finie-640.webp 640w, assets/chantiers/platrerie/piece-platrerie-finie.jpg 1200w" sizes="(max-width: 600px) 50vw, 400px" width="1200" height="1600" alt="Pièce avec plâtrerie entièrement terminée" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Plâtrerie</span>
@@ -482,7 +482,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="renovation">
-                    <img src="assets/chantiers/renovation/piece-renovee-moderne-sol-gris.jpg" alt="Pièce rénovée moderne, sol gris, spots" loading="lazy">
+                    <img src="assets/chantiers/renovation/piece-renovee-moderne-sol-gris-640.webp" srcset="assets/chantiers/renovation/piece-renovee-moderne-sol-gris-640.webp 640w, assets/chantiers/renovation/piece-renovee-moderne-sol-gris.jpg 1600w" sizes="(max-width: 600px) 50vw, 400px" width="1600" height="1200" alt="Pièce rénovée moderne, sol gris, spots" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Rénovation</span>
@@ -491,7 +491,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="platrerie">
-                    <img src="assets/chantiers/platrerie/plafond-rampant-lisse-velux.jpg" alt="Plafond rampant lissé avec fenêtre de toit" loading="lazy">
+                    <img src="assets/chantiers/platrerie/plafond-rampant-lisse-velux-640.webp" srcset="assets/chantiers/platrerie/plafond-rampant-lisse-velux-640.webp 640w, assets/chantiers/platrerie/plafond-rampant-lisse-velux.jpg 1600w" sizes="(max-width: 600px) 50vw, 400px" width="1600" height="900" alt="Plafond rampant lissé avec fenêtre de toit" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Plâtrerie</span>
@@ -500,7 +500,7 @@
                     </div>
                 </div>
                 <div class="galerie-item fade-in" data-categorie="renovation">
-                    <img src="assets/chantiers/renovation/chambre-renovee-lumineuse.jpg" alt="Chambre entièrement rénovée et lumineuse" loading="lazy">
+                    <img src="assets/chantiers/renovation/chambre-renovee-lumineuse-640.webp" srcset="assets/chantiers/renovation/chambre-renovee-lumineuse-640.webp 640w, assets/chantiers/renovation/chambre-renovee-lumineuse.jpg 1600w" sizes="(max-width: 600px) 50vw, 400px" width="1600" height="900" alt="Chambre entièrement rénovée et lumineuse" loading="lazy">
                     <div class="galerie-overlay">
                         <div>
                             <span class="galerie-categorie">Rénovation</span>

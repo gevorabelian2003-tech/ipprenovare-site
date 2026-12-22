@@ -34,6 +34,7 @@ def md_inline(t):
     t = html.escape(t, quote=False)
     t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
     t = re.sub(r'(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)', r'<em>\1</em>', t)
+    t = re.sub(r'!\[([^\]]*)\]\(([^)\s]+)[^)]*\)', lambda m: '<img src="' + m.group(2) + '" alt="' + m.group(1).replace('"', '&quot;') + '" loading="lazy" decoding="async">', t)
     t = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', t)
     return t
 
@@ -61,14 +62,14 @@ def md_to_html(md):
         if re.match(r'^[-*]\s+', l):
             items = []
             while i < n and re.match(r'^[-*]\s+', lignes[i].strip()):
-                items.append(f"<li>{md_inline(re.sub(r'^[-*]\\s+','',lignes[i].strip()))}</li>"); i += 1
+                items.append("<li>" + md_inline(re.sub(r'^[-*]\s+', '', lignes[i].strip())) + "</li>"); i += 1
             out.append("<ul>" + "".join(items) + "</ul>")
             continue
         # Liste ordonnée
         if re.match(r'^\d+\.\s+', l):
             items = []
             while i < n and re.match(r'^\d+\.\s+', lignes[i].strip()):
-                items.append(f"<li>{md_inline(re.sub(r'^\\d+\\.\\s+','',lignes[i].strip()))}</li>"); i += 1
+                items.append("<li>" + md_inline(re.sub(r'^\d+\.\s+', '', lignes[i].strip())) + "</li>"); i += 1
             out.append("<ol>" + "".join(items) + "</ol>")
             continue
         # Paragraphe
@@ -206,7 +207,7 @@ def page_article(meta, corps_html, slug):
     <main id="contenu">
     <section class="article-banniere">
         <div class="article-banniere-contenu">
-            <nav class="breadcrumb"><a href="/">Accueil</a><span class="sep">›</span><a href="blog.html">Blog</a><span class="sep">›</span>{titre}</nav>
+            <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a><span class="sep">›</span><a href="blog.html">Blog</a><span class="sep">›</span>{titre}</nav>
             <span class="surtitre">{badge}</span>
             <h1>{titre}</h1>
             <div class="article-banniere-meta">
