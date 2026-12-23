@@ -59,6 +59,7 @@ exports.handler = async (event) => {
 <script>
   (function () {
     function receiveMessage(e) {
+      if (e.origin !== window.location.origin) return; // l'accès n'est remis qu'à la page /admin de ce site
       window.opener.postMessage(${JSON.stringify(message)}, e.origin);
       window.removeEventListener("message", receiveMessage, false);
     }

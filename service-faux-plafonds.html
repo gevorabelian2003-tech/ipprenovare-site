@@ -47,7 +47,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
 
     <!-- Schema.org Service -->
     <script type="application/ld+json">
@@ -183,6 +183,15 @@
         <div class="banniere-photo"><img src="assets/images/bandeaux/plafond-caisson-spots-encastres-900.webp" srcset="assets/images/bandeaux/plafond-caisson-spots-encastres-640.webp 640w, assets/images/bandeaux/plafond-caisson-spots-encastres-900.webp 900w, assets/images/bandeaux/plafond-caisson-spots-encastres-1200.webp 1200w" sizes="(max-width: 968px) 100vw, 50vw" width="1200" height="900" alt="Faux plafond à caisson avec spots encastrés et corniche" fetchpriority="high"></div>
     </section>
 
+    <nav class="raccourcis" aria-label="Dans cette page">
+        <div class="container">
+            <a href="#photos">Photos</a>
+            <a href="#prix">Prix</a>
+            <a href="#etapes">Étapes</a>
+            <a href="#questions">Questions</a>
+        </div>
+    </nav>
+
     <!-- INTRO + IMAGE -->
     <section class="section section-claire">
         <div class="container">
@@ -203,44 +212,54 @@
                     </p>
                 </div>
                 <div class="apropos-image">
-                    <img src="assets/images/services/faux-plafond-led-spots-640.webp" srcset="assets/images/services/faux-plafond-led-spots-640.webp 640w, assets/images/services/faux-plafond-led-spots-1000.webp 1000w" sizes="(max-width: 968px) calc(100vw - 48px), 564px" width="640" height="800" alt="Faux plafond avec éclairage LED indirect et spots intégrés" decoding="async">
+                    <img src="assets/images/services/faux-plafond-led-spots-640.webp" srcset="assets/images/services/faux-plafond-led-spots-640.webp 640w, assets/images/services/faux-plafond-led-spots-1000.webp 1000w" sizes="(max-width: 968px) calc(100vw - 48px), 564px" width="640" height="800" alt="Faux plafond avec éclairage LED indirect et spots intégrés" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- BÉNÉFICES -->
-    <section class="section">
+    <!-- PHOTOS DE CHANTIERS -->
+    <section class="section" id="photos">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Les bénéfices</span>
-                <h2>Pourquoi installer un faux plafond</h2>
-                <p class="lead">Ce qu'un faux plafond change dans une pièce.</p>
+                <span class="surtitre">En images</span>
+                <h2>Nos faux plafonds en photos</h2>
+                <p class="lead">Des photos de nos propres chantiers, pendant la pose ou en fin de chantier.</p>
             </div>
+            <div class="photos-chantier">
+                <figure><img src="assets/album/faux-plafonds-faux-plafond-led-bleue-spots-g098-800.webp" srcset="assets/album/faux-plafonds-faux-plafond-led-bleue-spots-g098-400.webp 400w, assets/album/faux-plafonds-faux-plafond-led-bleue-spots-g098-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="1400" height="1050" alt="Faux plafond à caisson périphérique éclairé en bleu, fenêtre au fond" loading="lazy" decoding="async"><figcaption>Caisson périphérique, éclairage LED bleu</figcaption></figure>
+                <figure><img src="assets/album/faux-plafonds-plafond-avec-spots-encastres-g093-recadre-650.webp" width="656" height="491" alt="Faux plafond à décroché avec spots encastrés allumés, vue vers la porte" loading="lazy" decoding="async"><figcaption>Plafond à décroché et spots encastrés</figcaption></figure>
+                <figure><img src="assets/album/faux-plafonds-sejour-fenetres-soffite-spots-g094-800.webp" srcset="assets/album/faux-plafonds-sejour-fenetres-soffite-spots-g094-400.webp 400w, assets/album/faux-plafonds-sejour-fenetres-soffite-spots-g094-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="1400" height="1050" alt="Séjour au plafond lisse avec spots encastrés et corniche, en fin de chantier" loading="lazy" decoding="async"><figcaption>Séjour : plafond lisse et spots encastrés</figcaption></figure>
+                <figure><img src="assets/album/faux-plafonds-retombee-courbe-vue-large-r004-800.webp" srcset="assets/album/faux-plafonds-retombee-courbe-vue-large-r004-400.webp 400w, assets/album/faux-plafonds-retombee-courbe-vue-large-r004-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 520px" width="1400" height="787" alt="Retombée cintrée en placo et coffrages d'angle, joints en cours d'enduit" loading="lazy" decoding="async"><figcaption>Retombée cintrée en cours de pose</figcaption></figure>
+                <figure><img src="assets/album/faux-plafonds-voute-platre-couloir-chantier-r030-800.webp" srcset="assets/album/faux-plafonds-voute-platre-couloir-chantier-r030-400.webp 400w, assets/album/faux-plafonds-voute-platre-couloir-chantier-r030-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="787" height="1400" alt="Voûte en placo au-dessus d'un passage, joints en cours d'enduit" loading="lazy" decoding="async"><figcaption>Voûte en placo, chantier en cours</figcaption></figure>
+                <figure><img src="assets/album/faux-plafonds-plafond-fini-spots-poutre-apparente-r131-800.webp" srcset="assets/album/faux-plafonds-plafond-fini-spots-poutre-apparente-r131-400.webp 400w, assets/album/faux-plafonds-plafond-fini-spots-poutre-apparente-r131-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 520px" width="1400" height="787" alt="Plafond en placo avec poutres apparentes conservées et fenêtre de toit" loading="lazy" decoding="async"><figcaption>Poutres apparentes conservées</figcaption></figure>
+            </div>
+            <p class="liens-utiles"><a href="album.html#faux-plafonds">Voir toutes nos photos de chantiers</a></p>
+        </div>
+    </section>
 
-            <div class="benefices">
-                <div class="benefice fade-in">
-                    <h3>Masquer les imperfections</h3>
-                    <p>Plafond abîmé, fissuré, irrégulier : le faux plafond lui redonne un aspect plan, en quelques jours.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3>Spots et gaines intégrés</h3>
-                    <p>Spots encastrés, bouches de ventilation, câbles : tout passe dans le vide entre l'ancien et le nouveau plafond.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3>Isolation phonique</h3>
-                    <p>Avec un isolant et des suspentes adaptées, il atténue les bruits de pas et de voix venant de l'étage.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3>Un plafond net</h3>
-                    <p>Une surface lisse, sans tuyau ni câble apparent, prête à peindre.</p>
-                </div>
+    <!-- REPÈRES DE PRIX -->
+    <section class="section section-claire" id="prix">
+        <div class="container">
+            <div class="entete-section fade-in">
+                <span class="surtitre">Tarifs</span>
+                <h2>Repères de prix</h2>
+                <p class="lead">Hauteur disponible, nombre de spots, isolant, forme du plafond : nous mesurons tout sur place avant d'annoncer un prix. Vous recevez ensuite un devis détaillé, poste par poste.</p>
+            </div>
+            <div class="tarifs fade-in">
+                <div class="tarif-carte"><p class="tarif-titre">Faux plafond simple</p><p class="tarif-prix">50 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
+                <div class="tarif-carte"><p class="tarif-titre">Avec éclairage indirect</p><p class="tarif-prix">65 à 75 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, hors électricité</p></div>
+                <div class="tarif-carte"><p class="tarif-titre">Deux niveaux, formes complexes</p><p class="tarif-prix">90 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
+            </div>
+            <p class="suite">Prix indicatifs pour un cas standard : pièce d'habitation, accès facile, finition prête à peindre. L'électricité (spots, ruban LED) est confiée à un électricien partenaire et chiffrée à part. Votre prix exact après visite, dans un devis gratuit et détaillé. Tous nos repères sont dans notre guide du <a href="article-prix-platrier-m2.html" class="lien">prix d'un plâtrier au m²</a>.</p>
+            <div class="suite">
+                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis personnalisé</a>
             </div>
         </div>
     </section>
 
     <!-- PRESTATIONS DÉTAILLÉES -->
-    <section class="section section-claire">
+    <section class="section">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Nos prestations de faux plafonds</span>
@@ -274,46 +293,38 @@
         </div>
     </section>
 
-    <!-- MATÉRIAUX -->
-    <section class="section">
+    <!-- BÉNÉFICES -->
+    <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Matériaux</span>
-                <h2>Une ossature précise pour un plafond durable</h2>
-                <p class="lead">La tenue d'un faux plafond dépend surtout de son ossature et de ses fixations : c'est là que le savoir-faire du plaquiste compte le plus.</p>
+                <span class="surtitre">Les bénéfices</span>
+                <h2>Pourquoi installer un faux plafond</h2>
+                <p class="lead">Ce qu'un faux plafond change dans une pièce.</p>
             </div>
 
-            <div class="materiaux">
-                <div class="materiau-carte fade-in">
-                    <h3>Placo BA13 plafond</h3>
-                    <p>Plaque de plâtre adaptée à la pose en plafond, en version standard ou allégée.</p>
+            <div class="benefices">
+                <div class="benefice fade-in">
+                    <h3>Masquer les imperfections</h3>
+                    <p>Plafond abîmé, fissuré, irrégulier : le faux plafond lui redonne un aspect plan, en quelques jours.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Suspentes anti-vibration</h3>
-                    <p>Elles désolidarisent le nouveau plafond du plancher haut et atténuent les bruits de pas.</p>
+                <div class="benefice fade-in">
+                    <h3>Spots et gaines intégrés</h3>
+                    <p>Spots encastrés, bouches de ventilation, câbles : tout passe dans le vide entre l'ancien et le nouveau plafond.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Fourrures F530</h3>
-                    <p>Profilés métalliques accrochés aux suspentes, sur lesquels les plaques sont vissées.</p>
+                <div class="benefice fade-in">
+                    <h3>Isolation phonique</h3>
+                    <p>Avec un isolant et des suspentes adaptées, il atténue les bruits de pas et de voix venant de l'étage.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Spots LED encastrables</h3>
-                    <p>Un éclairage basse consommation, encastré dans le plafond. Teinte de lumière au choix.</p>
-                </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Laine minérale</h3>
-                    <p>Isolant phonique et thermique posé entre l'ancien plafond et le nouveau.</p>
-                </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Trappes d'accès</h3>
-                    <p>Des trappes discrètes, qui gardent l'accès aux gaines et aux passages techniques.</p>
+                <div class="benefice fade-in">
+                    <h3>Un plafond net</h3>
+                    <p>Une surface lisse, sans tuyau ni câble apparent, prête à peindre.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- MÉTHODOLOGIE -->
-    <section class="section section-claire">
+    <section class="section" id="etapes">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Notre méthode</span>
@@ -350,48 +361,46 @@
         </div>
     </section>
 
-    <!-- PHOTOS DE CHANTIERS -->
-    <section class="section">
-        <div class="container">
-            <div class="entete-section fade-in">
-                <span class="surtitre">En images</span>
-                <h2>Nos faux plafonds en photos</h2>
-                <p class="lead">Des photos de nos propres chantiers, pendant la pose ou en fin de chantier.</p>
-            </div>
-            <div class="photos-chantier">
-                <figure><img src="assets/album/faux-plafonds-faux-plafond-led-bleue-spots-g098-800.webp" srcset="assets/album/faux-plafonds-faux-plafond-led-bleue-spots-g098-400.webp 400w, assets/album/faux-plafonds-faux-plafond-led-bleue-spots-g098-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Faux plafond à caisson périphérique éclairé en bleu, fenêtre au fond" loading="lazy" decoding="async"><figcaption>Caisson périphérique, éclairage LED bleu</figcaption></figure>
-                <figure><img src="assets/album/faux-plafonds-plafond-avec-spots-encastres-g093-recadre-650.webp" width="656" height="491" alt="Faux plafond à décroché avec spots encastrés allumés, vue vers la porte" loading="lazy" decoding="async"><figcaption>Plafond à décroché et spots encastrés</figcaption></figure>
-                <figure><img src="assets/album/faux-plafonds-sejour-fenetres-soffite-spots-g094-800.webp" srcset="assets/album/faux-plafonds-sejour-fenetres-soffite-spots-g094-400.webp 400w, assets/album/faux-plafonds-sejour-fenetres-soffite-spots-g094-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Séjour au plafond lisse avec spots encastrés et corniche, en fin de chantier" loading="lazy" decoding="async"><figcaption>Séjour : plafond lisse et spots encastrés</figcaption></figure>
-                <figure><img src="assets/album/faux-plafonds-retombee-courbe-vue-large-r004-800.webp" srcset="assets/album/faux-plafonds-retombee-courbe-vue-large-r004-400.webp 400w, assets/album/faux-plafonds-retombee-courbe-vue-large-r004-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Retombée cintrée en placo et coffrages d'angle, joints en cours d'enduit" loading="lazy" decoding="async"><figcaption>Retombée cintrée en cours de pose</figcaption></figure>
-                <figure><img src="assets/album/faux-plafonds-voute-platre-couloir-chantier-r030-800.webp" srcset="assets/album/faux-plafonds-voute-platre-couloir-chantier-r030-400.webp 400w, assets/album/faux-plafonds-voute-platre-couloir-chantier-r030-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="787" height="1400" alt="Voûte en placo au-dessus d'un passage, joints en cours d'enduit" loading="lazy" decoding="async"><figcaption>Voûte en placo, chantier en cours</figcaption></figure>
-                <figure><img src="assets/album/faux-plafonds-plafond-fini-spots-poutre-apparente-r131-800.webp" srcset="assets/album/faux-plafonds-plafond-fini-spots-poutre-apparente-r131-400.webp 400w, assets/album/faux-plafonds-plafond-fini-spots-poutre-apparente-r131-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Plafond en placo avec poutres apparentes conservées et fenêtre de toit" loading="lazy" decoding="async"><figcaption>Poutres apparentes conservées</figcaption></figure>
-            </div>
-            <p class="liens-utiles"><a href="album.html">Voir toutes nos photos de chantiers</a></p>
-        </div>
-    </section>
-
-    <!-- REPÈRES DE PRIX -->
+    <!-- MATÉRIAUX -->
     <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Tarifs</span>
-                <h2>Repères de prix</h2>
-                <p class="lead">Hauteur disponible, nombre de spots, isolant, forme du plafond : nous mesurons tout sur place avant d'annoncer un prix. Vous recevez ensuite un devis détaillé, poste par poste.</p>
+                <span class="surtitre">Matériaux</span>
+                <h2>Une ossature précise pour un plafond durable</h2>
+                <p class="lead">La tenue d'un faux plafond dépend surtout de son ossature et de ses fixations : c'est là que le savoir-faire du plaquiste compte le plus.</p>
             </div>
-            <div class="tarifs fade-in">
-                <div class="tarif-carte"><p class="tarif-titre">Faux plafond simple</p><p class="tarif-prix">50 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
-                <div class="tarif-carte"><p class="tarif-titre">Avec éclairage indirect</p><p class="tarif-prix">65 à 75 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, hors électricité</p></div>
-                <div class="tarif-carte"><p class="tarif-titre">Deux niveaux, formes complexes</p><p class="tarif-prix">90 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
-            </div>
-            <p class="suite">Prix indicatifs pour un cas standard : pièce d'habitation, accès facile, finition prête à peindre. L'électricité (spots, ruban LED) est confiée à un électricien partenaire et chiffrée à part. Votre prix exact après visite, dans un devis gratuit et détaillé. Tous nos repères sont dans notre guide du <a href="article-prix-platrier-m2.html" class="lien">prix d'un plâtrier au m²</a>.</p>
-            <div class="suite">
-                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis personnalisé</a>
+
+            <div class="materiaux">
+                <div class="materiau-carte fade-in">
+                    <h3>Placo BA13 plafond</h3>
+                    <p>Plaque de plâtre adaptée à la pose en plafond, en version standard ou allégée.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Suspentes anti-vibration</h3>
+                    <p>Elles désolidarisent le nouveau plafond du plancher haut et atténuent les bruits de pas.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Fourrures F530</h3>
+                    <p>Profilés métalliques accrochés aux suspentes, sur lesquels les plaques sont vissées.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Spots LED encastrables</h3>
+                    <p>Un éclairage basse consommation, encastré dans le plafond. Teinte de lumière au choix.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Laine minérale</h3>
+                    <p>Isolant phonique et thermique posé entre l'ancien plafond et le nouveau.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Trappes d'accès</h3>
+                    <p>Des trappes discrètes, qui gardent l'accès aux gaines et aux passages techniques.</p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- QUESTIONS FRÉQUENTES -->
-    <section class="section">
+    <section class="section" id="questions">
         <div class="container container-faq">
             <div class="entete-section fade-in">
                 <span class="surtitre">Questions fréquentes</span>
@@ -545,6 +554,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222a"></script>
+    <script src="assets/js/script.js?v=20261222b"></script>
 </body>
 </html>

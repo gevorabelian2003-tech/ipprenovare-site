@@ -47,7 +47,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
 
     <!-- Schema.org Service -->
     <script type="application/ld+json">
@@ -183,6 +183,15 @@
         <div class="banniere-photo"><img src="assets/images/bandeaux/studio-cloison-mezzanine-blanc-900.webp" srcset="assets/images/bandeaux/studio-cloison-mezzanine-blanc-640.webp 640w, assets/images/bandeaux/studio-cloison-mezzanine-blanc-900.webp 900w, assets/images/bandeaux/studio-cloison-mezzanine-blanc-1200.webp 1200w" sizes="(max-width: 968px) 100vw, 50vw" width="1200" height="900" alt="Studio avec mezzanine : murs doublés et lissés, peints en blanc" fetchpriority="high"></div>
     </section>
 
+    <nav class="raccourcis" aria-label="Dans cette page">
+        <div class="container">
+            <a href="#photos">Photos</a>
+            <a href="#prix">Prix</a>
+            <a href="#etapes">Étapes</a>
+            <a href="#questions">Questions</a>
+        </div>
+    </nav>
+
     <!-- INTRO + IMAGE -->
     <section class="section section-claire">
         <div class="container">
@@ -203,44 +212,55 @@
                     </p>
                 </div>
                 <div class="apropos-image">
-                    <img src="assets/images/services/cloisons-piece-cintree-640.webp" srcset="assets/images/services/cloisons-piece-cintree-640.webp 640w, assets/images/services/cloisons-piece-cintree-1000.webp 1000w" sizes="(max-width: 968px) calc(100vw - 48px), 564px" width="640" height="800" alt="Cloison cintrée en placo réalisée par IPP Renovare" decoding="async">
+                    <img src="assets/images/services/cloisons-piece-cintree-640.webp" srcset="assets/images/services/cloisons-piece-cintree-640.webp 640w, assets/images/services/cloisons-piece-cintree-1000.webp 1000w" sizes="(max-width: 968px) calc(100vw - 48px), 564px" width="640" height="800" alt="Cloison cintrée en placo réalisée par IPP Renovare" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- BÉNÉFICES -->
-    <section class="section">
+    <!-- PHOTOS DE CHANTIERS -->
+    <section class="section" id="photos">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Les bénéfices</span>
-                <h2>Pourquoi choisir des cloisons en placo</h2>
-                <p class="lead">Un matériau rapide à poser, adapté à chaque pièce.</p>
+                <span class="surtitre">En images</span>
+                <h2>Nos cloisons et doublages en photos</h2>
+                <p class="lead">Des photos de nos propres chantiers, de l'ossature aux joints enduits.</p>
             </div>
+            <div class="photos-chantier">
+                <figure><img src="assets/album/cloisons-belle-ossature-cloison-cintree-r033-800.webp" srcset="assets/album/cloisons-belle-ossature-cloison-cintree-r033-400.webp 400w, assets/album/cloisons-belle-ossature-cloison-cintree-r033-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="787" height="1400" alt="Ossature métallique d'une cloison courbe, plaques vissées sur l'autre face" loading="lazy" decoding="async"><figcaption>Ossature d'une cloison courbe</figcaption></figure>
+                <figure><img src="assets/album/cloisons-cloison-courbe-placo-arrondi-fini-r071-800.webp" srcset="assets/album/cloisons-cloison-courbe-placo-arrondi-fini-r071-400.webp 400w, assets/album/cloisons-cloison-courbe-placo-arrondi-fini-r071-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="787" height="1400" alt="Cloison à pans coupés en cours de montage, montants métalliques et premières plaques" loading="lazy" decoding="async"><figcaption>Cloison à pans coupés en cours de montage</figcaption></figure>
+                <figure><img src="assets/album/cloisons-placo-ba13-monte-angle-fini-r064-800.webp" srcset="assets/album/cloisons-placo-ba13-monte-angle-fini-r064-400.webp 400w, assets/album/cloisons-placo-ba13-monte-angle-fini-r064-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="787" height="1400" alt="Renfoncement en placo BA13, angles et joints enduits" loading="lazy" decoding="async"><figcaption>Renfoncement en placo, angles enduits</figcaption></figure>
+                <figure><img src="assets/album/cloisons-cloisons-placo-jointoyees-avec-fenetre-g058-800.webp" srcset="assets/album/cloisons-cloisons-placo-jointoyees-avec-fenetre-g058-400.webp 400w, assets/album/cloisons-cloisons-placo-jointoyees-avec-fenetre-g058-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="1400" height="1050" alt="Pièce doublée en placo autour d'une fenêtre, gaines électriques en attente" loading="lazy" decoding="async"><figcaption>Doublage en placo autour d'une fenêtre</figcaption></figure>
+                <figure><img src="assets/album/cloisons-piece-placo-ba13-monte-fini-g010-800.webp" srcset="assets/album/cloisons-piece-placo-ba13-monte-fini-g010-400.webp 400w, assets/album/cloisons-piece-placo-ba13-monte-fini-g010-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="1400" height="1050" alt="Pièce doublée en placo, têtes de vis et premiers joints enduits, sol protégé" loading="lazy" decoding="async"><figcaption>Doublage en placo, premiers joints enduits</figcaption></figure>
+                <figure><img src="assets/album/cloisons-mur-placo-bandes-joints-spots-r165-800.webp" srcset="assets/album/cloisons-mur-placo-bandes-joints-spots-r165-400.webp 400w, assets/album/cloisons-mur-placo-bandes-joints-spots-r165-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 520px" width="1400" height="787" alt="Grand mur en placo, bandes et têtes de vis enduites" loading="lazy" decoding="async"><figcaption>Bandes et têtes de vis enduites</figcaption></figure>
+            </div>
+            <p class="liens-utiles"><a href="album.html#cloisons">Voir toutes nos photos de chantiers</a></p>
+        </div>
+    </section>
 
-            <div class="benefices">
-                <div class="benefice fade-in">
-                    <h3>Pièces sur mesure</h3>
-                    <p>Bureau, dressing, suite parentale : nous créons ou redistribuons les pièces selon vos besoins.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3>Pose rapide</h3>
-                    <p>L'ossature et les plaques d'une cloison standard se montent en général en un à deux jours. Les bandes et l'enduit suivent, en plusieurs passes avec séchage.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3>Une plaque pour chaque usage</h3>
-                    <p>Hydrofuge en salle de bain, coupe-feu, acoustique : la plaque est choisie selon la pièce.</p>
-                </div>
-                <div class="benefice fade-in">
-                    <h3>Finitions soignées</h3>
-                    <p>Bandes bien reprises, angles nets, supports prêts à peindre.</p>
-                </div>
+    <!-- REPÈRES DE PRIX -->
+    <section class="section section-claire" id="prix">
+        <div class="container">
+            <div class="entete-section fade-in">
+                <span class="surtitre">Tarifs</span>
+                <h2>Repères de prix</h2>
+                <p class="lead">Type de plaque, hauteur sous plafond, isolant, passage de gaines : deux cloisons de même longueur peuvent avoir des coûts très différents. Nous chiffrons après une visite, sans engagement. Installés à Laxou, nous intervenons comme <a href="platrier-nancy.html" class="lien">plaquiste à Nancy</a> et dans tout le Grand Nancy.</p>
+            </div>
+            <div class="tarifs fade-in">
+                <div class="tarif-carte"><p class="tarif-titre">Cloison standard</p><p class="tarif-prix">45 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
+                <div class="tarif-carte"><p class="tarif-titre">Cloison hydrofuge</p><p class="tarif-prix">55 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
+                <div class="tarif-carte"><p class="tarif-titre">Cloison coupe-feu</p><p class="tarif-prix">65 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
+                <div class="tarif-carte"><p class="tarif-titre">Cloison acoustique renforcée</p><p class="tarif-prix">75 à 95 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
+            </div>
+            <p class="suite">La cloison standard comprend une ossature de 48 mm, une plaque BA13 de chaque côté et une laine minérale. Prix indicatifs pour un cas standard : pièce d'habitation, accès facile, finition prête à peindre. Votre prix exact après visite, dans un devis gratuit et détaillé. Tous nos repères sont dans notre guide du <a href="article-prix-platrier-m2.html" class="lien">prix d'un plâtrier au m²</a>. Pour un doublage avec isolant, consultez notre page <a href="service-isolation.html" class="lien">isolation intérieure</a>.</p>
+            <div class="suite">
+                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis personnalisé</a>
             </div>
         </div>
     </section>
 
     <!-- PRESTATIONS DÉTAILLÉES -->
-    <section class="section section-claire">
+    <section class="section">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Nos prestations de cloisons</span>
@@ -274,46 +294,38 @@
         </div>
     </section>
 
-    <!-- MATÉRIAUX -->
-    <section class="section">
+    <!-- BÉNÉFICES -->
+    <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Matériaux</span>
-                <h2>La bonne plaque pour le bon usage</h2>
-                <p class="lead">Chaque type de placo a sa fonction. Nous choisissons la plaque selon la pièce et la contrainte.</p>
+                <span class="surtitre">Les bénéfices</span>
+                <h2>Pourquoi choisir des cloisons en placo</h2>
+                <p class="lead">Un matériau rapide à poser, adapté à chaque pièce.</p>
             </div>
 
-            <div class="materiaux">
-                <div class="materiau-carte fade-in">
-                    <h3>Placo BA13</h3>
-                    <p>Plaque standard de 13 mm. La référence pour les cloisons et les doublages des pièces sèches.</p>
+            <div class="benefices">
+                <div class="benefice fade-in">
+                    <h3>Pièces sur mesure</h3>
+                    <p>Bureau, dressing, suite parentale : nous créons ou redistribuons les pièces selon vos besoins.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Placo BA13 hydro</h3>
-                    <p>Plaque hydrofuge à carton vert, pour les salles de bain, les cuisines et les buanderies.</p>
+                <div class="benefice fade-in">
+                    <h3>Pose rapide</h3>
+                    <p>L'ossature et les plaques d'une cloison standard se montent en général en un à deux jours. Les bandes et l'enduit suivent, en plusieurs passes avec séchage.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Placo coupe-feu BA13F</h3>
-                    <p>Plaque à carton rose, renforcée pour résister au feu. Exigée dans certaines configurations (gaines, séparations).</p>
+                <div class="benefice fade-in">
+                    <h3>Une plaque pour chaque usage</h3>
+                    <p>Hydrofuge en salle de bain, coupe-feu, acoustique : la plaque est choisie selon la pièce.</p>
                 </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Rails et montants</h3>
-                    <p>Profilés métalliques galvanisés qui forment l'ossature de la cloison.</p>
-                </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Bandes à joint en papier</h3>
-                    <p>Noyées dans l'enduit, elles renforcent les jonctions entre les plaques.</p>
-                </div>
-                <div class="materiau-carte fade-in">
-                    <h3>Vis spéciales placo</h3>
-                    <p>Vis à filetage spécifique et tête fraisée. Elles fixent la plaque sans l'abîmer.</p>
+                <div class="benefice fade-in">
+                    <h3>Finitions soignées</h3>
+                    <p>Bandes bien reprises, angles nets, supports prêts à peindre.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- MÉTHODOLOGIE -->
-    <section class="section section-claire">
+    <section class="section" id="etapes">
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Notre méthode</span>
@@ -350,49 +362,46 @@
         </div>
     </section>
 
-    <!-- PHOTOS DE CHANTIERS -->
-    <section class="section">
-        <div class="container">
-            <div class="entete-section fade-in">
-                <span class="surtitre">En images</span>
-                <h2>Nos cloisons et doublages en photos</h2>
-                <p class="lead">Des photos de nos propres chantiers, de l'ossature aux joints enduits.</p>
-            </div>
-            <div class="photos-chantier">
-                <figure><img src="assets/album/cloisons-belle-ossature-cloison-cintree-r033-800.webp" srcset="assets/album/cloisons-belle-ossature-cloison-cintree-r033-400.webp 400w, assets/album/cloisons-belle-ossature-cloison-cintree-r033-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="787" height="1400" alt="Ossature métallique d'une cloison courbe, plaques vissées sur l'autre face" loading="lazy" decoding="async"><figcaption>Ossature d'une cloison courbe</figcaption></figure>
-                <figure><img src="assets/album/cloisons-cloison-courbe-placo-arrondi-fini-r071-800.webp" srcset="assets/album/cloisons-cloison-courbe-placo-arrondi-fini-r071-400.webp 400w, assets/album/cloisons-cloison-courbe-placo-arrondi-fini-r071-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="787" height="1400" alt="Cloison à pans coupés en cours de montage, montants métalliques et premières plaques" loading="lazy" decoding="async"><figcaption>Cloison à pans coupés en cours de montage</figcaption></figure>
-                <figure><img src="assets/album/cloisons-placo-ba13-monte-angle-fini-r064-800.webp" srcset="assets/album/cloisons-placo-ba13-monte-angle-fini-r064-400.webp 400w, assets/album/cloisons-placo-ba13-monte-angle-fini-r064-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="787" height="1400" alt="Renfoncement en placo BA13, angles et joints enduits" loading="lazy" decoding="async"><figcaption>Renfoncement en placo, angles enduits</figcaption></figure>
-                <figure><img src="assets/album/cloisons-cloisons-placo-jointoyees-avec-fenetre-g058-800.webp" srcset="assets/album/cloisons-cloisons-placo-jointoyees-avec-fenetre-g058-400.webp 400w, assets/album/cloisons-cloisons-placo-jointoyees-avec-fenetre-g058-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Pièce doublée en placo autour d'une fenêtre, gaines électriques en attente" loading="lazy" decoding="async"><figcaption>Doublage en placo autour d'une fenêtre</figcaption></figure>
-                <figure><img src="assets/album/cloisons-piece-placo-ba13-monte-fini-g010-800.webp" srcset="assets/album/cloisons-piece-placo-ba13-monte-fini-g010-400.webp 400w, assets/album/cloisons-piece-placo-ba13-monte-fini-g010-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="1050" alt="Pièce doublée en placo, têtes de vis et premiers joints enduits, sol protégé" loading="lazy" decoding="async"><figcaption>Doublage en placo, premiers joints enduits</figcaption></figure>
-                <figure><img src="assets/album/cloisons-mur-placo-bandes-joints-spots-r165-800.webp" srcset="assets/album/cloisons-mur-placo-bandes-joints-spots-r165-400.webp 400w, assets/album/cloisons-mur-placo-bandes-joints-spots-r165-800.webp 800w" sizes="(max-width: 600px) 100vw, 300px" width="1400" height="787" alt="Grand mur en placo, bandes et têtes de vis enduites" loading="lazy" decoding="async"><figcaption>Bandes et têtes de vis enduites</figcaption></figure>
-            </div>
-            <p class="liens-utiles"><a href="album.html">Voir toutes nos photos de chantiers</a></p>
-        </div>
-    </section>
-
-    <!-- REPÈRES DE PRIX -->
+    <!-- MATÉRIAUX -->
     <section class="section section-claire">
         <div class="container">
             <div class="entete-section fade-in">
-                <span class="surtitre">Tarifs</span>
-                <h2>Repères de prix</h2>
-                <p class="lead">Type de plaque, hauteur sous plafond, isolant, passage de gaines : deux cloisons de même longueur peuvent avoir des coûts très différents. Nous chiffrons après une visite, sans engagement. Installés à Laxou, nous intervenons comme <a href="platrier-nancy.html" class="lien">plaquiste à Nancy</a> et dans tout le Grand Nancy.</p>
+                <span class="surtitre">Matériaux</span>
+                <h2>La bonne plaque pour le bon usage</h2>
+                <p class="lead">Chaque type de placo a sa fonction. Nous choisissons la plaque selon la pièce et la contrainte.</p>
             </div>
-            <div class="tarifs fade-in">
-                <div class="tarif-carte"><p class="tarif-titre">Cloison standard</p><p class="tarif-prix">45 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
-                <div class="tarif-carte"><p class="tarif-titre">Cloison hydrofuge</p><p class="tarif-prix">55 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
-                <div class="tarif-carte"><p class="tarif-titre">Cloison coupe-feu</p><p class="tarif-prix">65 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
-                <div class="tarif-carte"><p class="tarif-titre">Cloison acoustique renforcée</p><p class="tarif-prix">75 à 95 <small>€/m²</small></p><p class="tarif-mention">Prix indicatif, fourni posé</p></div>
-            </div>
-            <p class="suite">La cloison standard comprend une ossature de 48 mm, une plaque BA13 de chaque côté et une laine minérale. Prix indicatifs pour un cas standard : pièce d'habitation, accès facile, finition prête à peindre. Votre prix exact après visite, dans un devis gratuit et détaillé. Tous nos repères sont dans notre guide du <a href="article-prix-platrier-m2.html" class="lien">prix d'un plâtrier au m²</a>. Pour un doublage avec isolant, consultez notre page <a href="service-isolation.html" class="lien">isolation intérieure</a>.</p>
-            <div class="suite">
-                <a href="contact.html" class="btn btn-primaire btn-fleche">Demander mon devis personnalisé</a>
+
+            <div class="materiaux">
+                <div class="materiau-carte fade-in">
+                    <h3>Placo BA13</h3>
+                    <p>Plaque standard de 13 mm. La référence pour les cloisons et les doublages des pièces sèches.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Placo BA13 hydro</h3>
+                    <p>Plaque hydrofuge à carton vert, pour les salles de bain, les cuisines et les buanderies.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Placo coupe-feu BA13F</h3>
+                    <p>Plaque à carton rose, renforcée pour résister au feu. Exigée dans certaines configurations (gaines, séparations).</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Rails et montants</h3>
+                    <p>Profilés métalliques galvanisés qui forment l'ossature de la cloison.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Bandes à joint en papier</h3>
+                    <p>Noyées dans l'enduit, elles renforcent les jonctions entre les plaques.</p>
+                </div>
+                <div class="materiau-carte fade-in">
+                    <h3>Vis spéciales placo</h3>
+                    <p>Vis à filetage spécifique et tête fraisée. Elles fixent la plaque sans l'abîmer.</p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- QUESTIONS FRÉQUENTES -->
-    <section class="section">
+    <section class="section" id="questions">
         <div class="container container-faq">
             <div class="entete-section fade-in">
                 <span class="surtitre">Questions fréquentes</span>
@@ -547,6 +556,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222a"></script>
+    <script src="assets/js/script.js?v=20261222b"></script>
 </body>
 </html>
