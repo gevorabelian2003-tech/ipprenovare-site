@@ -142,6 +142,15 @@
       "extrait": "Comment se font les bandes et l'enduit sur du placo, combien de temps prévoir avant de peindre, ce qui change d'une pièce à l'autre, et trois avant/après de nos chantiers."
     },
     {
+      "slug": "article-chantier-logement-sous-les-toits-nancy",
+      "date": "2026-12-29",
+      "categorie": "projet",
+      "categorie_libelle": "Chantier",
+      "meta": "5 min · Isolation",
+      "titre": "Isoler un logement sous les toits à Nancy, avec les meubles sous un drap",
+      "extrait": "Octobre 2020 : dans un logement de Nancy encore meublé, on voit les tuiles depuis la pièce. Puis viennent l'isolant et les plaques. Ce que l'on protège, ce que l'on déplace, en photos."
+    },
+    {
       "slug": "article-chantier-combles-fibre-de-bois-placo",
       "date": "2027-01-01",
       "categorie": "projet",
@@ -149,6 +158,15 @@
       "meta": "3 min · Chantier",
       "titre": "Aménagement de combles en fibre de bois et placo : le chantier en photos",
       "extrait": "Des murs bas isolés en fibre de bois, fermés en placo le jour même, puis les bandes : des combles de la région nancéienne en photos, et ce qu'il faut prévoir pour les vôtres."
+    },
+    {
+      "slug": "article-chantier-cage-escalier-nancy-murs-abimes",
+      "date": "2027-01-05",
+      "categorie": "projet",
+      "categorie_libelle": "Chantier",
+      "meta": "5 min · Murs",
+      "titre": "Refaire une cage d'escalier aux murs abîmés : un chantier à Nancy, étape par étape",
+      "extrait": "La peinture brillante cloque et se détache le long des marches. Dans cette cage d'escalier de Nancy, une toile est posée au plafond, puis sur les murs. Les étapes en photos, et comment choisir chez vous."
     },
     {
       "slug": "article-chantier-studio-doublage-isole",
@@ -160,13 +178,31 @@
       "extrait": "Un studio avec mezzanine isolé par l'intérieur, en photos du 6 février au 16 mars 2026 : l'isolant, le placo, les bandes, puis des murs blancs et lisses."
     },
     {
-      "slug": "article-chantier-doublage-isolant-murs-maison",
+      "slug": "article-chantier-rez-de-chaussee-malzeville",
+      "date": "2027-01-12",
+      "categorie": "projet",
+      "categorie_libelle": "Chantier",
+      "meta": "5 min · Isolation",
+      "titre": "Isoler un rez-de-chaussée : un local de Malzéville, du béton brut aux plinthes",
+      "extrait": "Au départ, des murs en parpaing, une dalle nue et des tuyaux apparents. À la fin, des murs blancs, un sol gris et des plinthes en bois. Les étapes d'un local de plain-pied à Malzéville, en photos."
+    },
+    {
+      "slug": "article-chantier-combles-malzeville",
       "date": "2027-01-15",
       "categorie": "projet",
       "categorie_libelle": "Chantier",
-      "meta": "3 min · Chantier",
-      "titre": "Isoler les murs d'une maison par l'intérieur : le même mur, étape par étape",
-      "extrait": "Que cache un mur isolé ? Le même mur d'une maison photographié à trois étapes : l'isolant, le film de protection, puis les plaques et les bandes."
+      "meta": "6 min · Combles",
+      "titre": "Aménager des combles à Malzéville : la même vue, à trois moments du chantier",
+      "extrait": "Des poutres, de la laine de verre et un sol en béton. Puis des pentes fermées en placo autour de la même fenêtre. Des combles à Malzéville, photographiés du même endroit à plusieurs moments du chantier."
+    },
+    {
+      "slug": "article-cloison-courbe-placo-etapes",
+      "date": "2027-01-19",
+      "categorie": "guide",
+      "categorie_libelle": "Guide",
+      "meta": "5 min · Cloisons",
+      "titre": "Cloison courbe et arches en placo : les étapes, de l'ossature à l'enduit",
+      "extrait": "Un mur n'est pas obligé d'être droit. Une cloison en S percée de trois arches, suivie en photos de l'ossature métallique à l'enduit, puis d'autres formes en placo : arche, poteau évasé, avancée arrondie."
     },
     {
       "slug": "article-chantier-pieces-sous-rampant-placo",
@@ -176,6 +212,15 @@
       "meta": "3 min · Chantier",
       "titre": "Placo sous un toit en pente : des bandes aux murs blancs, en photos",
       "extrait": "Sous un toit, les angles sont partout et la lumière montre tout. Un chantier en photos, pendant les bandes, puis avec des murs blancs et réguliers."
+    },
+    {
+      "slug": "article-chantiers-peinture-mur-accent-escalier",
+      "date": "2027-01-26",
+      "categorie": "projet",
+      "categorie_libelle": "Chantier",
+      "meta": "3 min · Chantier",
+      "titre": "Peinture intérieure : un mur d'accent bordeaux et une cage d'escalier repeinte",
+      "extrait": "Un mur bordeaux sur fond clair, deux bandes de couleur autour d'un panneau en bois, puis une cage d'escalier repeinte en grège : deux chantiers de peinture en photos."
     },
     {
       "slug": "article-doublage-thermique-murs",
@@ -229,7 +274,7 @@
       "categorie_libelle": "Chantier",
       "meta": "3 min · Chantier",
       "titre": "Combles à poutre apparente : murs, pente du toit et cloison en placo",
-      "extrait": "Une poutre ancienne laissée visible, et tout autour la pente du toit, les murs et une cloison habillés de placo : des combles suivis en cinq photos."
+      "extrait": "Une poutre ancienne laissée visible, et tout autour la pente du toit, les murs et une cloison habillés de placo : des combles suivis en cinq photos, et un autre chantier en avant/après."
     },
     {
       "slug": "article-niche-murale-placo",
@@ -251,12 +296,14 @@
     },
     {
       "slug": "article-isolation-plafond-garage",
-      "date": "2027-03-26",
+      "date": "2026-12-24",
       "categorie": "guide",
       "categorie_libelle": "Guide",
-      "meta": "5 min · Guide",
-      "titre": "Isoler le plafond d'un garage ou d'un sous-sol : panneaux, placo ou flocage",
-      "extrait": "Panneaux, faux plafond en placo ou flocage : ce qui dépend de la hauteur, des tuyaux et de l'usage du local, ce qu'il faut vérifier, et ce que vaut un isolant mince."
+      "meta": "6 min · Guide",
+      "titre": "Isoler le plafond d'un garage ou d'une cave : panneaux, placo ou flocage",
+      "extrait": "Panneaux, faux plafond en placo ou flocage : ce qui dépend de la hauteur, des tuyaux et de l'usage du local, avec une cave isolée à Saint-Max en photos.",
+      "statut": "publie",
+      "publie_le": "2026-12-24"
     },
     {
       "slug": "article-chantier-grenier-pierre-rampant-placo",
@@ -277,13 +324,37 @@
       "extrait": "L'ordre des étapes, ce qui fait varier la durée, un repère indicatif et quatre de nos chantiers en photos datées, avec ce que ces dates ne disent pas."
     },
     {
-      "slug": "article-chantiers-peinture-mur-accent-escalier",
-      "date": "2027-04-16",
+      "slug": "article-doublage-mur-interieur-etapes",
+      "date": "2026-12-24",
+      "categorie": "guide",
+      "categorie_libelle": "Guide",
+      "meta": "6 min · Isolation",
+      "titre": "Doubler un mur intérieur en placo : toutes les étapes, une par une",
+      "extrait": "Ossature, laine de verre, plaques, bandes, enduit : chaque étape d'un doublage, photographiée dans une maison de Seichamps. Et ce qu'il faut prévoir pour la place, les fenêtres et les radiateurs.",
+      "statut": "publie",
+      "publie_le": "2026-12-24"
+    },
+    {
+      "slug": "article-isolation-combles-etapes",
+      "date": "2026-12-24",
+      "categorie": "guide",
+      "categorie_libelle": "Guide",
+      "meta": "6 min · Isolation",
+      "titre": "Isolation des combles : les étapes en photos, sur un chantier à Ludres",
+      "extrait": "Un toit nu et une charpente en acier rouge, puis des pentes isolées et fermées en placo. Les étapes de l'isolation de grands combles à Ludres, une par une, avec ce que chacune change pour vous.",
+      "statut": "publie",
+      "publie_le": "2026-12-24"
+    },
+    {
+      "slug": "article-chantier-renovation-appartement-avant-apres",
+      "date": "2026-12-24",
       "categorie": "projet",
       "categorie_libelle": "Chantier",
-      "meta": "3 min · Chantier",
-      "titre": "Peinture intérieure : un mur d'accent bordeaux et une cage d'escalier repeinte",
-      "extrait": "Un mur bordeaux sur fond clair, deux bandes de couleur autour d'un panneau en bois, puis une cage d'escalier repeinte en grège : deux chantiers de peinture en photos."
+      "meta": "3 min · Rénovation",
+      "titre": "Rénovation d'un appartement à Laxou : l'avant et l'après, pièce par pièce",
+      "extrait": "Décembre 2022 : papier peint, moquette usée, tuyaux apparents. Mai 2023 : murs lisses, spots, nouveaux sols. Les mêmes pièces d'un appartement de Laxou, à comparer d'un geste.",
+      "statut": "publie",
+      "publie_le": "2026-12-24"
     }
   ]
 }

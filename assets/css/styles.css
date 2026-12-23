@@ -132,6 +132,8 @@ h1 + .lead { margin-top: 1.1rem; }
 .grille-3 { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
 .liens-utiles { display: flex; flex-wrap: wrap; gap: 0 1.75rem; margin-top: 1rem; }
 .liens-utiles a { display: inline-flex; align-items: center; min-height: 44px; color: var(--rouge); font-weight: 600; text-decoration: underline; text-decoration-color: rgba(165, 14, 23, 0.35); text-underline-offset: 4px; }
+/* lien vers une page pas encore en ligne, mis en attente par le robot : caché jusqu'à la sortie de la page (« attente » : la phrase entière) */
+.liens-utiles [data-lien-attente], .attente:has([data-lien-attente]) { display: none; }
 
 /* --- 6. Services, étapes, prix, listes --- */
 .grille-services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.75rem 2rem; }
@@ -194,6 +196,11 @@ h1 + .lead { margin-top: 1.1rem; }
 .suivi strong { display: block; color: var(--noir); font-size: 1.0625rem; }
 .suivi-bloc { margin-bottom: 4.5rem; }
 .suivi-bloc .btn { margin-top: 1.75rem; }
+.suivi-bloc h3, .titre-photos { font-size: 1.5rem; margin-bottom: 1.25rem; }
+.suite + .suivi-bloc { margin-top: 4.5rem; }
+.suivi-bloc + .chantier-detaille { margin-top: 0; }
+.titre-photos { margin-top: 3.5rem; }
+.titre-photos + .photos-chantier { margin-top: 0; }
 .chantier-detaille { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 3rem; align-items: center; margin-top: 4rem; }
 .chantier-detaille img { width: 100%; border-radius: var(--rayon); }
 .chantier-detaille h3 { font-size: 1.5rem; margin-bottom: 0.75rem; }
@@ -204,6 +211,23 @@ h1 + .lead { margin-top: 1.1rem; }
 .galerie-item img[src*="cloison-courbe"], .photos-chantier img[src*="cloison-cintree-r033"] { object-position: 50% 0; }
 @media (min-width: 969px) { .photos-chantier:has(> :nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .photos-chantier figcaption { padding-top: 0.6rem; font-size: 0.95rem; line-height: 1.45; color: var(--gris); }
+.photos-chantier .comparateur img { object-position: 50% 0; }
+/* Comparateur avant/après : deux photos superposées, la séparation suit le doigt, la souris ou les flèches du clavier */
+.avant-apres { margin: 0; }
+.comparateur { --coupe: 50%; position: relative; overflow: hidden; border-radius: var(--rayon); background: var(--sable); cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.comparateur img { width: 100%; height: auto; pointer-events: none; }
+.comparateur .comparateur-avant { position: absolute; inset: 0; height: 100%; object-fit: cover; clip-path: inset(0 calc(100% - var(--coupe)) 0 0); }
+.comparateur::before { content: ''; position: absolute; z-index: 1; top: 0; bottom: 0; left: var(--coupe); width: 3px; margin-left: -1.5px; background: var(--blanc); }
+.comparateur::after { content: ''; position: absolute; z-index: 1; top: 50%; left: var(--coupe); width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: var(--blanc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231c1b1a' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center / 24px no-repeat; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35); }
+.comparateur-mot { position: absolute; z-index: 1; top: 0.75rem; left: 0.75rem; padding: 0.2rem 0.65rem; border-radius: 4px; background: rgba(28, 27, 26, 0.82); color: var(--blanc); font-size: 0.9rem; font-weight: 600; line-height: 1.5; pointer-events: none; }
+.comparateur-mot + .comparateur-mot { left: auto; right: 0.75rem; }
+.comparateur input { position: absolute; z-index: 2; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
+.comparateur:has(input:focus-visible) { outline: 3px solid var(--rouge); outline-offset: 3px; }
+.avant-apres figcaption { padding-top: 0.6rem; font-size: 0.95rem; line-height: 1.45; color: var(--gris); }
+.avant-apres figcaption strong { color: var(--noir); }
+.avant-apres-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1rem; margin-top: 2rem; }
+/* Dans une grille, même cadrage pour toutes les paires (les deux photos d'une paire sont coupées pareil) */
+.avant-apres-grille .comparateur img { aspect-ratio: 5 / 7; object-fit: cover; }
 .filtres, .blog-filtres { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
 .filtre-btn { min-height: 44px; padding: 0.6rem 1.1rem; font-size: 0.95rem; font-weight: 500; color: var(--noir); background: var(--blanc); border: 1px solid #8a8279; border-radius: var(--rayon-petit); }
 .filtre-btn:hover { border-color: var(--noir); }
@@ -305,6 +329,11 @@ h1 + .lead { margin-top: 1.1rem; }
 .article-contenu .article-figure figcaption { margin-top: 0.6rem; font-size: 0.95rem; line-height: 1.5; color: var(--gris); }
 .article-contenu .article-galerie { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0; }
 .article-contenu .article-galerie .article-figure { margin: 0; }
+.article-contenu .avant-apres { margin: 2rem 0; }
+.article-contenu .avant-apres-haut { max-width: 26rem; margin-left: calc((min(100%, 760px) - min(100%, 26rem)) / 2); }
+.avant-apres-haut .comparateur img { aspect-ratio: 5 / 7; object-fit: cover; object-position: 50% 30%; }
+.article-contenu .avant-apres-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1rem; margin: 2rem 0; }
+.article-contenu .avant-apres-grille .avant-apres { margin: 0; }
 .article-cta { margin: 3rem 0; padding: 2rem; border-radius: var(--rayon); background: var(--rouge); }
 .article-contenu .article-cta h3 { color: var(--blanc); font-size: 1.5rem; margin: 0 0 0.75rem; }
 .article-contenu .article-cta p { color: rgba(255, 255, 255, 0.92); }
@@ -485,6 +514,7 @@ a.contact-info-bloc:hover p:first-of-type { color: var(--rouge); }
     .article-banniere-meta span:nth-child(n+4):last-child { display: none; }
     .article-contenu { padding-top: 1.5rem; }
     .article-contenu .article-galerie { grid-template-columns: 1fr; }
+    .avant-apres-grille, .article-contenu .avant-apres-grille { grid-template-columns: 1fr; }
     .article-cta, .article-encadre, .article-sommaire { padding: 1.25rem; }
     .article-cta .btn { width: 100%; }
     .grille-services, .blog-grille { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
@@ -508,6 +538,9 @@ a.contact-info-bloc:hover p:first-of-type { color: var(--rouge); }
     .galerie-titre { font-size: 0.9375rem; }
     .photos-chantier { gap: 1.25rem 0.75rem; }
     .photos-chantier img { aspect-ratio: 1; }
+    /* curseurs et dernière photo seule sur sa ligne : toute la largeur */
+    .photos-chantier .avant-apres, .photos-chantier:has(> .avant-apres:first-child):not(:has(> .avant-apres ~ .avant-apres)) > :last-child:nth-child(even), .photos-chantier:not(:has(> .avant-apres)) > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+    .photos-chantier .comparateur img, .photos-chantier:has(> .avant-apres:first-child):not(:has(> .avant-apres ~ .avant-apres)) > :last-child:nth-child(even) img, .photos-chantier:not(:has(> .avant-apres)) > :last-child:nth-child(odd) img { aspect-ratio: 4 / 3; }
     .timeline { gap: 1.5rem; }
     .timeline-etape { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); }
     .timeline-etape::before { grid-row: 1 / span 6; font-size: 2rem; margin: 0; }
@@ -516,6 +549,7 @@ a.contact-info-bloc:hover p:first-of-type { color: var(--rouge); }
     .suivi { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -1.25rem; padding: 0 1.25rem 0.75rem; }
     .suivi figure { flex: 0 0 82%; scroll-snap-align: center; }
     .suivi-bloc { margin-bottom: 3rem; }
+    .suite + .suivi-bloc { margin-top: 3rem; }
     .formulaire .ligne-2 { grid-template-columns: 1fr; }
     .formulaire .btn { width: 100%; }
     .faq-reponse { padding-right: 0; }

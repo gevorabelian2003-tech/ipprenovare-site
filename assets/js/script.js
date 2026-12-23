@@ -92,27 +92,41 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    /* --- 6. Comparateur avant/après (slider sur photo de chantier) --- */
-    document.querySelectorAll('.comparateur').forEach(comparateur => {
-        const apres = comparateur.querySelector('.comparateur-apres');
-        const poignee = comparateur.querySelector('.comparateur-poignee');
-        let estActif = false;
-
-        const deplacer = (clientX) => {
-            const rect = comparateur.getBoundingClientRect();
-            let pos = ((clientX - rect.left) / rect.width) * 100;
-            pos = Math.max(0, Math.min(100, pos));
-            apres.style.clipPath = `inset(0 0 0 ${pos}%)`;
-            poignee.style.left = pos + '%';
+    /* --- 6. Comparateur avant/après : on glisse le doigt ou la souris sur la photo, ou les flèches du clavier --- */
+    document.querySelectorAll('.comparateur').forEach(zone => {
+        const curseur = zone.querySelector('input[type="range"]');
+        if (!curseur) return;
+        let depart = null, actif = false;
+        const poser = (valeur) => {
+            const v = Math.max(0, Math.min(100, valeur));
+            curseur.value = v;
+            zone.style.setProperty('--coupe', v + '%');
         };
-
-        comparateur.addEventListener('mousedown', (e) => { estActif = true; deplacer(e.clientX); });
-        window.addEventListener('mousemove', (e) => { if (estActif) deplacer(e.clientX); });
-        window.addEventListener('mouseup', () => { estActif = false; });
-
-        comparateur.addEventListener('touchstart', (e) => { estActif = true; deplacer(e.touches[0].clientX); }, { passive: true });
-        window.addEventListener('touchmove', (e) => { if (estActif) deplacer(e.touches[0].clientX); }, { passive: true });
-        window.addEventListener('touchend', () => { estActif = false; });
+        const suivre = (e) => {
+            const cadre = zone.getBoundingClientRect();
+            poser((e.clientX - cadre.left) / cadre.width * 100);
+        };
+        curseur.addEventListener('input', () => poser(Number(curseur.value)));
+        zone.addEventListener('pointerdown', (e) => {
+            if (e.pointerType === 'mouse' && e.button !== 0) return;
+            depart = { x: e.clientX, y: e.clientY };
+            actif = e.pointerType === 'mouse';
+            if (actif) { zone.setPointerCapture(e.pointerId); suivre(e); e.preventDefault(); curseur.focus({ preventScroll: true }); }
+        });
+        zone.addEventListener('pointermove', (e) => {
+            if (!depart) return;
+            // Au doigt : la photo ne bouge que si le geste part sur le côté, sinon c'est la page qui défile
+            const dx = Math.abs(e.clientX - depart.x), dy = Math.abs(e.clientY - depart.y);
+            if (!actif && dx > 6 && dx > dy) actif = true;
+            if (actif) suivre(e);
+        });
+        zone.addEventListener('pointerup', (e) => {
+            if (!depart) return;
+            const appui = Math.abs(e.clientX - depart.x) < 10 && Math.abs(e.clientY - depart.y) < 10;
+            if (actif || appui) suivre(e);
+            depart = null; actif = false;
+        });
+        zone.addEventListener('pointercancel', () => { depart = null; actif = false; });
     });
 
     /* --- 7. Formulaire de contact (validation côté navigateur) --- */

@@ -201,7 +201,7 @@ def page_article(meta, corps_html, slug):
     <meta property="og:image" content="{html.escape(image)}">
     <meta name="theme-color" content="#a50e17">
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261223a">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261224a">
     <script type="application/ld+json">
     {json_ld(article_ld)}
     </script>
@@ -247,7 +247,7 @@ def page_article(meta, corps_html, slug):
     </article>
     </main>
 {pied}
-    <script src="assets/js/script.js?v=20261222b"></script>
+    <script src="assets/js/script.js?v=20261224a"></script>
 </body>
 </html>
 """

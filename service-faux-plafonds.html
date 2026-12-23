@@ -47,7 +47,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261223a">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261224a">
 
     <!-- Schema.org Service -->
     <script type="application/ld+json">
@@ -224,17 +224,40 @@
             <div class="entete-section fade-in">
                 <span class="surtitre">En images</span>
                 <h2>Nos faux plafonds en photos</h2>
-                <p class="lead">Des photos de nos propres chantiers, pendant la pose ou en fin de chantier.</p>
+                <p class="lead">Pendant la pose ou en fin de chantier. Sur la première image, déplacez le rond blanc pour voir le plafond avant et après.</p>
             </div>
             <div class="photos-chantier">
-                <figure><img src="assets/album/faux-plafonds-faux-plafond-led-bleue-spots-g098-800.webp" srcset="assets/album/faux-plafonds-faux-plafond-led-bleue-spots-g098-400.webp 400w, assets/album/faux-plafonds-faux-plafond-led-bleue-spots-g098-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="1400" height="1050" alt="Faux plafond à caisson périphérique éclairé en bleu, fenêtre au fond" loading="lazy" decoding="async"><figcaption>Caisson périphérique, éclairage LED bleu</figcaption></figure>
-                <figure><img src="assets/album/faux-plafonds-plafond-avec-spots-encastres-g093-recadre-650.webp" width="656" height="491" alt="Faux plafond à décroché avec spots encastrés allumés, vue vers la porte" loading="lazy" decoding="async"><figcaption>Plafond à décroché et spots encastrés</figcaption></figure>
-                <figure><img src="assets/album/faux-plafonds-sejour-fenetres-soffite-spots-g094-800.webp" srcset="assets/album/faux-plafonds-sejour-fenetres-soffite-spots-g094-400.webp 400w, assets/album/faux-plafonds-sejour-fenetres-soffite-spots-g094-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="1400" height="1050" alt="Séjour au plafond lisse avec spots encastrés et corniche, en fin de chantier" loading="lazy" decoding="async"><figcaption>Séjour&nbsp;: plafond lisse et spots encastrés</figcaption></figure>
-                <figure><img src="assets/album/faux-plafonds-retombee-courbe-vue-large-r004-800.webp" srcset="assets/album/faux-plafonds-retombee-courbe-vue-large-r004-400.webp 400w, assets/album/faux-plafonds-retombee-courbe-vue-large-r004-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 520px" width="1400" height="787" alt="Retombée cintrée en placo et coffrages d'angle, joints en cours d'enduit" loading="lazy" decoding="async"><figcaption>Retombée cintrée en cours de pose</figcaption></figure>
-                <figure><img src="assets/album/faux-plafonds-voute-platre-couloir-chantier-r030-800.webp" srcset="assets/album/faux-plafonds-voute-platre-couloir-chantier-r030-400.webp 400w, assets/album/faux-plafonds-voute-platre-couloir-chantier-r030-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="787" height="1400" alt="Voûte en placo au-dessus d'un passage, joints en cours d'enduit" loading="lazy" decoding="async"><figcaption>Voûte en placo, chantier en cours</figcaption></figure>
-                <figure><img src="assets/album/faux-plafonds-plafond-fini-spots-poutre-apparente-r131-800.webp" srcset="assets/album/faux-plafonds-plafond-fini-spots-poutre-apparente-r131-400.webp 400w, assets/album/faux-plafonds-plafond-fini-spots-poutre-apparente-r131-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 520px" width="1400" height="787" alt="Plafond en placo avec poutres apparentes conservées et fenêtre de toit" loading="lazy" decoding="async"><figcaption>Poutres apparentes conservées</figcaption></figure>
+                <figure class="avant-apres">
+                    <div class="comparateur">
+                        <img src="assets/images/chantiers/appartement-laxou-avant-apres/couloir-apres-plafond-lumineux-parquet.webp" srcset="assets/images/chantiers/appartement-laxou-avant-apres/couloir-apres-plafond-lumineux-parquet-560.webp 560w, assets/images/chantiers/appartement-laxou-avant-apres/couloir-apres-plafond-lumineux-parquet.webp 1000w" sizes="(max-width: 600px) 100vw, 390px" width="1000" height="1798" alt="Le même couloir après travaux&nbsp;: murs blancs, plafond à deux niveaux couleur bronze, lumière bleue cachée et lames imitation bois" loading="lazy" decoding="async">
+                        <img class="comparateur-avant" src="assets/images/chantiers/appartement-laxou-avant-apres/couloir-avant-papier-peint-carrelage.webp" srcset="assets/images/chantiers/appartement-laxou-avant-apres/couloir-avant-papier-peint-carrelage-560.webp 560w, assets/images/chantiers/appartement-laxou-avant-apres/couloir-avant-papier-peint-carrelage.webp 1000w" sizes="(max-width: 600px) 100vw, 390px" width="1000" height="1798" alt="Couloir avant travaux&nbsp;: papier peint à rayures, vieille suspension et sol imitation carrelage" loading="lazy" decoding="async">
+                        <span class="comparateur-mot">Avant</span><span class="comparateur-mot">Après</span>
+                        <input type="range" min="0" max="100" value="50" aria-label="Comparer le couloir avant et après les travaux">
+                    </div>
+                    <figcaption>Un couloir à Laxou, avant et après</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/album/faux-plafonds-led-bleue-spots-encastres-800.webp" srcset="assets/album/faux-plafonds-led-bleue-spots-encastres-400.webp 400w, assets/album/faux-plafonds-led-bleue-spots-encastres-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="1400" height="1050" alt="Faux plafond à caisson périphérique éclairé en bleu, fenêtre au fond" loading="lazy" decoding="async">
+                    <figcaption>Caisson périphérique, éclairage LED bleu</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/album/faux-plafonds-plafond-avec-spots-encastres-g093-recadre-650.webp" width="656" height="491" alt="Faux plafond à décroché avec spots encastrés allumés, vue vers la porte" loading="lazy" decoding="async">
+                    <figcaption>Plafond à décroché et spots encastrés</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/album/faux-plafonds-sejour-soffite-spots-encastres-800.webp" srcset="assets/album/faux-plafonds-sejour-soffite-spots-encastres-400.webp 400w, assets/album/faux-plafonds-sejour-soffite-spots-encastres-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="1400" height="1050" alt="Séjour au plafond lisse avec spots encastrés et corniche, en fin de chantier" loading="lazy" decoding="async">
+                    <figcaption>Séjour&nbsp;: plafond lisse et spots encastrés</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/album/renovation-entree-couloir-appartement-laxou-800.webp" srcset="assets/album/renovation-entree-couloir-appartement-laxou-400.webp 400w, assets/album/renovation-entree-couloir-appartement-laxou-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="1400" height="1176" alt="Entrée d'appartement au plafond à deux niveaux couleur bronze, lumière bleue cachée et spots" loading="lazy" decoding="async">
+                    <figcaption>Entrée à Laxou, plafond à deux niveaux</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/album/platrerie-grande-poutre-apparente-joints-enduits-800.webp" srcset="assets/album/platrerie-grande-poutre-apparente-joints-enduits-400.webp 400w, assets/album/platrerie-grande-poutre-apparente-joints-enduits-800.webp 800w" sizes="(max-width: 600px) 50vw, (max-width: 1000px) 300px, 390px" width="1400" height="747" alt="Plafond et murs en plaques de plâtre sous une grande poutre en bois, joints enduits" loading="lazy" decoding="async">
+                    <figcaption>Plafond en placo, grande poutre gardée visible</figcaption>
+                </figure>
             </div>
-            <p class="liens-utiles"><a href="album.html#faux-plafonds">Voir toutes nos photos de chantiers</a></p>
+            <p class="liens-utiles"><a href="article-chantier-renovation-appartement-avant-apres.html">Voir l'appartement de Laxou, avant et après</a> <a href="article-chantier-faux-plafond-led-appartement.html">Un caisson LED, étape par étape</a> <a href="album.html#faux-plafonds">Voir toutes nos photos</a></p>
         </div>
     </section>
 
@@ -492,6 +515,7 @@
                 <a href="service-enduits.html" class="autre-service">Enduits décoratifs</a>
                 <a href="service-renovation.html" class="autre-service">Rénovation intérieure</a>
                 <a href="service-peinture.html" class="autre-service">Peinture intérieure</a>
+                <a href="service-sols.html" class="autre-service">Parquet et sols</a>
             </div>
         </div>
     </section>
@@ -531,6 +555,7 @@
                         <li><a href="service-isolation.html">Isolation</a></li>
                         <li><a href="service-enduits.html">Enduits décoratifs</a></li>
                         <li><a href="service-peinture.html">Peinture intérieure</a></li>
+                        <li><a href="service-sols.html">Parquet et sols</a></li>
                         <li><a href="service-renovation.html">Rénovation</a></li>
                     </ul>
                 </div>
@@ -559,6 +584,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261222b"></script>
+    <script src="assets/js/script.js?v=20261224a"></script>
 </body>
 </html>
