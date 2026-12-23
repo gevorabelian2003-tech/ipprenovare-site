@@ -34,6 +34,105 @@
       "publie_le": "2026-12-18"
     },
     {
+      "slug": "article-poids-maximum-placo",
+      "date": "2026-12-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "5 min · Placo",
+      "titre": "Quel poids maximum accrocher sur un mur en placo ?",
+      "extrait": "Un cadre, une étagère, une télé ou un meuble haut ne tirent pas sur le mur de la même façon. Des repères simples pour savoir quand une cheville suffit et quand prévoir un renfort.",
+      "statut": "publie",
+      "publie_le": "2026-12-23"
+    },
+    {
+      "slug": "article-abattre-cloison-mur-porteur",
+      "date": "2026-12-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "6 min · Cloisons",
+      "titre": "Abattre une cloison : comment savoir si le mur est porteur ?",
+      "extrait": "Avant d'ouvrir une cuisine sur le salon, il faut savoir si la cloison porte quelque chose. Les indices à regarder chez vous, le cas des vieilles maisons, les accords à demander et ce qu'il faudra reprendre ensuite.",
+      "statut": "publie",
+      "publie_le": "2026-12-23"
+    },
+    {
+      "slug": "article-bande-placo-qui-se-decolle",
+      "date": "2026-12-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "6 min · Placo",
+      "titre": "Bande de placo qui se décolle, cloque ou fissure : que faire ?",
+      "extrait": "Une bulle, un trait fin, une trace sous la peinture : ce sont trois choses différentes, et la reprise n'est pas la même. Comment les reconnaître, et quand il y a une cause à chercher.",
+      "statut": "publie",
+      "publie_le": "2026-12-23"
+    },
+    {
+      "slug": "article-lisser-mur-crepi-gouttelette",
+      "date": "2026-12-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "5 min · Finitions",
+      "titre": "Crépi intérieur, gouttelette, toile de verre : comment retrouver un mur lisse",
+      "extrait": "Gratter le relief, le recouvrir d'enduit ou poser des plaques devant : les trois sont possibles, et le bon choix dépend de votre mur. De quoi vous faire une idée avant de vous lancer.",
+      "statut": "publie",
+      "publie_le": "2026-12-23"
+    },
+    {
+      "slug": "article-platre-qui-s-effrite",
+      "date": "2026-12-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "6 min · Plâtre",
+      "titre": "Plâtre qui s'effrite, se décolle ou sonne creux : que faire ?",
+      "extrait": "Poudre sous les doigts, son creux, peinture qui cloque : selon l'étendue et la cause, une petite reprise suffit ou le plâtre est à refaire. Les cas de figure les plus courants, et par où commencer.",
+      "statut": "publie",
+      "publie_le": "2026-12-23"
+    },
+    {
+      "slug": "article-degat-des-eaux-plafond",
+      "date": "2026-12-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "6 min · Plafonds",
+      "titre": "Dégât des eaux au plafond : que faire, qui paie, comment réparer",
+      "extrait": "Fuite, auréole, placo gonflé : que faire dans l'ordre, qui prévenir, ce que l'assurance demande et combien de temps laisser sécher. Et comment savoir si le plafond peut se garder.",
+      "statut": "publie",
+      "publie_le": "2026-12-23"
+    },
+    {
+      "slug": "article-fissure-plafond",
+      "date": "2026-12-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Plafonds",
+      "titre": "Fissure au plafond : quand s'inquiéter et que faire ?",
+      "extrait": "Un trait fin sur un plafond plat et sec laisse le temps de réfléchir. Un plafond qui se bombe, non. Comment faire la différence, pourquoi une fissure revient et quelles solutions existent.",
+      "statut": "publie",
+      "publie_le": "2026-12-23"
+    },
+    {
+      "slug": "article-moisissure-mur",
+      "date": "2026-12-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "6 min · Humidité",
+      "titre": "Moisissure noire sur un mur ou un plafond : est-ce grave, que faire ?",
+      "extrait": "Quelques points noirs dans l'angle d'une chambre ou au plafond de la salle de bain se nettoient. S'ils reviennent, il reste une cause à régler. Comment la trouver, et quand le mur est à revoir.",
+      "statut": "publie",
+      "publie_le": "2026-12-23"
+    },
+    {
+      "slug": "article-fissure-mur-interieur",
+      "date": "2026-12-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Murs",
+      "titre": "Fissure dans un mur intérieur : est-ce grave, que faire ?",
+      "extrait": "La plupart des fissures intérieures sont sans gravité, mais un fil très fin ne se traite pas comme une fissure en escalier. Comment situer la vôtre, voir si elle bouge encore et savoir à qui la montrer.",
+      "statut": "publie",
+      "publie_le": "2026-12-23"
+    },
+    {
       "slug": "article-bandes-joints-placo-etapes",
       "date": "2026-12-25",
       "categorie": "guide",
