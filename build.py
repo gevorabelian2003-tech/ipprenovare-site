@@ -435,7 +435,7 @@ def referencer(articles):
             m = re.search(r"\*\*" + rubrique + r" :\*\*(?:" + re.escape(nl) + r"- [^\r\n]*)*", llms)
             if m:
                 titre = " ".join(meta.get("title", "Article").split())
-                llms = llms[:m.end()] + f"{nl}- {titre} : {loc}" + llms[m.end():]
+                llms = llms[:m.end()] + f"{nl}- [{titre}]({loc})" + llms[m.end():]
     open(sm_p, "w", encoding="utf-8", newline="").write(sm)
     if llms is not None:
         open(llms_p, "w", encoding="utf-8", newline="").write(llms)

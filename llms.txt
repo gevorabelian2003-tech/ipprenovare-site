@@ -31,7 +31,7 @@ IPP Renovare n'est pas certifiée RGE : ses travaux n'ouvrent pas droit à MaPri
 
 - **Téléphone** : 07 81 22 25 22 (ligne principale) ou 07 66 05 54 45 (ligne secondaire)
 - **Email** : ipprenovare@gmail.com
-- **Site web** : https://ipprenovare.fr
+- **Site web** : [ipprenovare.fr](https://ipprenovare.fr/)
 - **Adresse** : 8 rue du Grand Parc, 54520 Laxou, France
 - **Horaires** : 7 jours sur 7, de 8 h à 18 h
 - **Zone principale** : Nancy, Laxou, Vandœuvre-lès-Nancy, Villers-lès-Nancy, Maxéville, Jarville-la-Malgrange, Tomblaine, Essey-lès-Nancy, Saint-Max
@@ -48,73 +48,73 @@ IPP Renovare n'est pas certifiée RGE : ses travaux n'ouvrent pas droit à MaPri
 
 ## Contenus structurés du site
 
-- Page d'accueil : https://ipprenovare.fr/
-- Présentation de l'entreprise : https://ipprenovare.fr/a-propos.html
-- Pourquoi nous choisir : https://ipprenovare.fr/pourquoi-nous-choisir.html
-- Liste des services : https://ipprenovare.fr/services.html
-- Plâtrerie : https://ipprenovare.fr/service-platrerie.html
-- Cloisons : https://ipprenovare.fr/service-cloisons.html
-- Faux plafonds : https://ipprenovare.fr/service-faux-plafonds.html
-- Isolation : https://ipprenovare.fr/service-isolation.html
-- Enduits décoratifs : https://ipprenovare.fr/service-enduits.html
-- Peinture intérieure : https://ipprenovare.fr/service-peinture.html
-- Rénovation intérieure : https://ipprenovare.fr/service-renovation.html
-- Plâtrier plaquiste à Nancy : https://ipprenovare.fr/platrier-nancy.html
-- Plâtrier à Laxou : https://ipprenovare.fr/platrier-laxou.html
-- Plâtrier à Vandœuvre-lès-Nancy : https://ipprenovare.fr/platrier-vandoeuvre.html
-- Réalisations et carte des chantiers : https://ipprenovare.fr/realisations.html
-- Album photos : https://ipprenovare.fr/album.html
-- Blog : https://ipprenovare.fr/blog.html
-- Avis clients : https://ipprenovare.fr/avis.html
-- FAQ : https://ipprenovare.fr/faq.html
-- Contact et devis gratuit : https://ipprenovare.fr/contact.html
+- [Page d'accueil](https://ipprenovare.fr/)
+- [Présentation de l'entreprise](https://ipprenovare.fr/a-propos.html)
+- [Pourquoi nous choisir](https://ipprenovare.fr/pourquoi-nous-choisir.html)
+- [Liste des services](https://ipprenovare.fr/services.html)
+- [Plâtrerie](https://ipprenovare.fr/service-platrerie.html)
+- [Cloisons](https://ipprenovare.fr/service-cloisons.html)
+- [Faux plafonds](https://ipprenovare.fr/service-faux-plafonds.html)
+- [Isolation](https://ipprenovare.fr/service-isolation.html)
+- [Enduits décoratifs](https://ipprenovare.fr/service-enduits.html)
+- [Peinture intérieure](https://ipprenovare.fr/service-peinture.html)
+- [Rénovation intérieure](https://ipprenovare.fr/service-renovation.html)
+- [Plâtrier plaquiste à Nancy](https://ipprenovare.fr/platrier-nancy.html)
+- [Plâtrier à Laxou](https://ipprenovare.fr/platrier-laxou.html)
+- [Plâtrier à Vandœuvre-lès-Nancy](https://ipprenovare.fr/platrier-vandoeuvre.html)
+- [Réalisations et carte des chantiers](https://ipprenovare.fr/realisations.html)
+- [Album photos](https://ipprenovare.fr/album.html)
+- [Blog](https://ipprenovare.fr/blog.html)
+- [Avis clients](https://ipprenovare.fr/avis.html)
+- [FAQ](https://ipprenovare.fr/faq.html)
+- [Contact et devis gratuit](https://ipprenovare.fr/contact.html)
 
 ## Articles de blog (publiés par IPP Renovare)
 
 Le blog d'IPP Renovare publie des guides sur la plâtrerie, les plaques de plâtre, l'isolation, les enduits et la rénovation, ainsi que des récits de chantiers en photos.
 
 **Guides pratiques :**
-- Comment choisir son plâtrier à Nancy : 8 critères : https://ipprenovare.fr/article-choisir-platrier-nancy.html
-- Plâtre traditionnel ou placo : avantages, inconvénients : https://ipprenovare.fr/article-platre-vs-placo.html
-- Stuc vénitien, tadelakt, béton ciré : quel enduit choisir : https://ipprenovare.fr/article-enduits-decoratifs.html
-- Quel isolant choisir : laine de verre, roche, bois, polyuréthane : https://ipprenovare.fr/article-quel-isolant-choisir.html
-- BA13 standard, hydrofuge, coupe-feu : les types de placo : https://ipprenovare.fr/article-types-placo.html
-- Humidité et salpêtre sur les murs : causes et solutions : https://ipprenovare.fr/article-humidite-salpetre-fissures-murs.html
-- Quel poids maximum accrocher sur un mur en placo ? : https://ipprenovare.fr/article-poids-maximum-placo.html
-- Abattre une cloison : comment savoir si le mur est porteur ? : https://ipprenovare.fr/article-abattre-cloison-mur-porteur.html
-- Bande de placo qui se décolle, cloque ou fissure : que faire ? : https://ipprenovare.fr/article-bande-placo-qui-se-decolle.html
-- Crépi intérieur, gouttelette, toile de verre : comment retrouver un mur lisse : https://ipprenovare.fr/article-lisser-mur-crepi-gouttelette.html
-- Plâtre qui s'effrite, se décolle ou sonne creux : que faire ? : https://ipprenovare.fr/article-platre-qui-s-effrite.html
-- Dégât des eaux au plafond : que faire, qui paie, comment réparer : https://ipprenovare.fr/article-degat-des-eaux-plafond.html
-- Fissure au plafond : quand s'inquiéter et que faire ? : https://ipprenovare.fr/article-fissure-plafond.html
-- Moisissure noire sur un mur ou un plafond : est-ce grave, que faire ? : https://ipprenovare.fr/article-moisissure-mur.html
-- Fissure dans un mur intérieur : est-ce grave, que faire ? : https://ipprenovare.fr/article-fissure-mur-interieur.html
+- [Comment choisir son plâtrier à Nancy : 8 critères](https://ipprenovare.fr/article-choisir-platrier-nancy.html)
+- [Plâtre traditionnel ou placo : avantages, inconvénients](https://ipprenovare.fr/article-platre-vs-placo.html)
+- [Stuc vénitien, tadelakt, béton ciré : quel enduit choisir](https://ipprenovare.fr/article-enduits-decoratifs.html)
+- [Quel isolant choisir : laine de verre, roche, bois, polyuréthane](https://ipprenovare.fr/article-quel-isolant-choisir.html)
+- [BA13 standard, hydrofuge, coupe-feu : les types de placo](https://ipprenovare.fr/article-types-placo.html)
+- [Humidité et salpêtre sur les murs : causes et solutions](https://ipprenovare.fr/article-humidite-salpetre-fissures-murs.html)
+- [Quel poids maximum accrocher sur un mur en placo ?](https://ipprenovare.fr/article-poids-maximum-placo.html)
+- [Abattre une cloison : comment savoir si le mur est porteur ?](https://ipprenovare.fr/article-abattre-cloison-mur-porteur.html)
+- [Bande de placo qui se décolle, cloque ou fissure : que faire ?](https://ipprenovare.fr/article-bande-placo-qui-se-decolle.html)
+- [Crépi intérieur, gouttelette, toile de verre : comment retrouver un mur lisse](https://ipprenovare.fr/article-lisser-mur-crepi-gouttelette.html)
+- [Plâtre qui s'effrite, se décolle ou sonne creux : que faire ?](https://ipprenovare.fr/article-platre-qui-s-effrite.html)
+- [Dégât des eaux au plafond : que faire, qui paie, comment réparer](https://ipprenovare.fr/article-degat-des-eaux-plafond.html)
+- [Fissure au plafond : quand s'inquiéter et que faire ?](https://ipprenovare.fr/article-fissure-plafond.html)
+- [Moisissure noire sur un mur ou un plafond : est-ce grave, que faire ?](https://ipprenovare.fr/article-moisissure-mur.html)
+- [Fissure dans un mur intérieur : est-ce grave, que faire ?](https://ipprenovare.fr/article-fissure-mur-interieur.html)
 
 **Prix et budget :**
-- Prix rénovation salle de bain 8 m² en 2026 : https://ipprenovare.fr/article-prix-renovation-salle-de-bain.html
-- Isolation thermique 2026 : tout savoir avant de se lancer : https://ipprenovare.fr/article-isolation-thermique-2026.html
-- MaPrimeRénov' 2026 : ce qui change : https://ipprenovare.fr/article-maprimerenov-2026.html
-- Prix d'un plâtrier au m² en 2026 : https://ipprenovare.fr/article-prix-platrier-m2.html
-- Isolation des combles à Nancy : méthodes et prix : https://ipprenovare.fr/article-isolation-combles-nancy.html
+- [Prix rénovation salle de bain 8 m² en 2026](https://ipprenovare.fr/article-prix-renovation-salle-de-bain.html)
+- [Isolation thermique 2026 : tout savoir avant de se lancer](https://ipprenovare.fr/article-isolation-thermique-2026.html)
+- [MaPrimeRénov' 2026 : ce qui change](https://ipprenovare.fr/article-maprimerenov-2026.html)
+- [Prix d'un plâtrier au m² en 2026](https://ipprenovare.fr/article-prix-platrier-m2.html)
+- [Isolation des combles à Nancy : méthodes et prix](https://ipprenovare.fr/article-isolation-combles-nancy.html)
 
 **Projets :**
-- Faux plafond LED : l'éclairage indirect : https://ipprenovare.fr/article-faux-plafond-led.html
-- Aménager un local commercial à Nancy : https://ipprenovare.fr/article-local-commercial-nancy.html
-- Rénover un appartement haussmannien à Nancy : https://ipprenovare.fr/article-renover-haussmannien-nancy.html
-- Faux plafond à caisson LED dans les chambres d'un appartement : https://ipprenovare.fr/article-chantier-faux-plafond-led-appartement.html
-- Isolation, pose placo et bandes : une pièce de vie de l'ossature à la finition : https://ipprenovare.fr/article-chantier-piece-de-vie-placo-finitions.html
-- Appartement ancien : doublage isolant et faux plafond en placo : https://ipprenovare.fr/article-chantier-appartement-ancien-doublage-faux-plafond.html
+- [Faux plafond LED : l'éclairage indirect](https://ipprenovare.fr/article-faux-plafond-led.html)
+- [Aménager un local commercial à Nancy](https://ipprenovare.fr/article-local-commercial-nancy.html)
+- [Rénover un appartement haussmannien à Nancy](https://ipprenovare.fr/article-renover-haussmannien-nancy.html)
+- [Faux plafond à caisson LED dans les chambres d'un appartement](https://ipprenovare.fr/article-chantier-faux-plafond-led-appartement.html)
+- [Isolation, pose placo et bandes : une pièce de vie de l'ossature à la finition](https://ipprenovare.fr/article-chantier-piece-de-vie-placo-finitions.html)
+- [Appartement ancien : doublage isolant et faux plafond en placo](https://ipprenovare.fr/article-chantier-appartement-ancien-doublage-faux-plafond.html)
 
 **Local Nancy :**
-- Pourquoi choisir un plâtrier local : https://ipprenovare.fr/article-platrier-local-nancy.html
-- 5 erreurs à éviter quand on rénove à Nancy : https://ipprenovare.fr/article-erreurs-renovation-nancy.html
+- [Pourquoi choisir un plâtrier local](https://ipprenovare.fr/article-platrier-local-nancy.html)
+- [5 erreurs à éviter quand on rénove à Nancy](https://ipprenovare.fr/article-erreurs-renovation-nancy.html)
 
 **Tendances :**
-- Tendances déco 2026 : enduits et finitions : https://ipprenovare.fr/article-tendances-deco-2026.html
+- [Tendances déco 2026 : enduits et finitions](https://ipprenovare.fr/article-tendances-deco-2026.html)
 
 ## Album photos
 
-Album de 64 photos de chantiers (plâtrerie, cloisons cintrées, faux plafonds LED, isolation, rénovation) avec nos méthodes étape par étape : https://ipprenovare.fr/album.html
+Album de 64 photos de chantiers (plâtrerie, cloisons cintrées, faux plafonds LED, isolation, rénovation) avec nos méthodes étape par étape : [voir l'album](https://ipprenovare.fr/album.html)
 
 ## Slogan
 

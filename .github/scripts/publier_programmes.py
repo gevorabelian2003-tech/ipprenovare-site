@@ -155,7 +155,7 @@ def ajout_llms(llms, a):
     m = re.search(r'\*\*' + titre + r' :\*\*' + r'(?:' + re.escape(nl) + r'- [^\r\n]*)*', llms)
     if not m:
         return llms
-    return llms[:m.end()] + f'{nl}- {a["titre"]} : {loc}' + llms[m.end():]
+    return llms[:m.end()] + f'{nl}- [{a["titre"]}]({loc})' + llms[m.end():]
 
 
 def date_fr_de(d):
