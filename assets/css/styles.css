@@ -126,6 +126,7 @@ h1 + .lead { margin-top: 1.1rem; }
 .suite { max-width: 46rem; margin-top: 2.5rem; }
 .suite + .suite { margin-top: 1rem; }
 .bloc-900 { max-width: 900px; }
+.bloc-900 + .grille { margin-top: 2rem; }
 .grille { display: grid; gap: 2rem; }
 .grille-2 { grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 2rem 4rem; }
 .grille-3 { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
@@ -152,6 +153,8 @@ h1 + .lead { margin-top: 1.1rem; }
 .benefices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 2.25rem 2rem; }
 .benefice { border-top: 2px solid var(--noir); padding-top: 1.1rem; }
 .benefice p { font-size: 1rem; }
+.benefice { display: flex; flex-direction: column; }
+.benefice .liens-utiles { margin-top: auto; padding-top: 1rem; }
 .timeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 2.25rem 2rem; counter-reset: etape; }
 .timeline-etape { counter-increment: etape; border-top: 1px solid var(--gris-clair); padding-top: 1.1rem; }
 .timeline-etape::before { content: counter(etape); display: block; font-size: 2.5rem; font-weight: 700; letter-spacing: -0.04em; line-height: 1; color: var(--rouge); margin-bottom: 0.9rem; }
@@ -197,6 +200,9 @@ h1 + .lead { margin-top: 1.1rem; }
 .chantier-detaille .btn, .galerie-suite { margin-top: 1.5rem; }
 .photos-chantier { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 1rem; margin-top: 2rem; }
 .photos-chantier img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--rayon); background: var(--sable); }
+.galerie-item img[src*="fenetres-cintrees"], .photos-chantier img[src*="fenetres-cintrees"] { object-position: 50% 18%; }
+.galerie-item img[src*="cloison-courbe"], .photos-chantier img[src*="cloison-cintree-r033"] { object-position: 50% 0; }
+@media (min-width: 969px) { .photos-chantier:has(> :nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .photos-chantier figcaption { padding-top: 0.6rem; font-size: 0.95rem; line-height: 1.45; color: var(--gris); }
 .filtres, .blog-filtres { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
 .filtre-btn { min-height: 44px; padding: 0.6rem 1.1rem; font-size: 0.95rem; font-weight: 500; color: var(--noir); background: var(--blanc); border: 1px solid #8a8279; border-radius: var(--rayon-petit); }
@@ -284,7 +290,7 @@ h1 + .lead { margin-top: 1.1rem; }
 .article-contenu blockquote p { margin: 0; }
 .article-encadre, .article-sommaire { margin: 2rem 0; padding: 1.5rem; background: var(--gris-tres-clair); border-radius: var(--rayon); }
 .article-encadre > :last-child, .article-sommaire > :last-child { margin-bottom: 0; }
-.article-contenu .encadre-titre, .article-encadre h4, .article-sommaire h4 { font-size: 1.0625rem; font-weight: 700; line-height: 1.35; color: var(--noir); margin: 0 0 0.75rem; }
+.article-contenu .encadre-titre, .article-encadre .encadre-titre, .article-encadre h4, .article-sommaire h4 { font-size: 1.0625rem; font-weight: 700; line-height: 1.35; color: var(--noir); margin: 0 0 0.75rem; }
 .article-sommaire li { margin-bottom: 0.25rem; }
 .article-contenu .article-sommaire a { display: block; padding: 0.2rem 0; color: var(--noir); text-decoration-color: #b9b2a8; }
 .article-contenu .article-sommaire a:hover { color: var(--rouge); }
@@ -345,6 +351,7 @@ a.contact-info-bloc:hover p:first-of-type { color: var(--rouge); }
 /* --- 11. Album et visionneuse --- */
 .album-tuto { background: var(--gris-tres-clair); border-radius: var(--rayon); padding: 1.75rem; margin-bottom: 2.5rem; }
 .album-etapes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: 1.5rem; margin-top: 1.25rem; }
+@media (min-width: 969px) { .album-etapes:has(> :nth-child(5):last-child) { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 .album-etape { display: flex; gap: 0.75rem; align-items: flex-start; }
 .album-etape-num { flex: none; min-width: 1.4rem; font-size: 1.5rem; font-weight: 700; line-height: 1.1; color: var(--rouge); }
 .album-etape h3 { font-size: 1.0625rem; margin-bottom: 0.25rem; }
@@ -393,6 +400,7 @@ a.contact-info-bloc:hover p:first-of-type { color: var(--rouge); }
 .footer-contact svg { flex: none; width: 18px; height: 18px; margin-top: 0.25rem; }
 .footer-contact a[href^="tel"] { color: var(--blanc); font-weight: 700; font-size: 1.125rem; }
 .footer-bas { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(255, 255, 255, 0.18); font-size: 0.9rem; }
+.footer-bas { align-items: baseline; }
 .footer-bas a { display: inline-block; padding: 0.3rem 0; }
 
 /* --- 13. Barre d'action du bas (téléphone et tablette, ajoutée par script.js) --- */
@@ -472,7 +480,10 @@ a.contact-info-bloc:hover p:first-of-type { color: var(--rouge); }
     .article-banniere-contenu, .article-contenu { padding-left: 1.25rem; padding-right: 1.25rem; }
     .article-photo { margin-top: 0; padding: 0; }
     .article-photo img { border-radius: 0; aspect-ratio: 16 / 10; }
-    .article-contenu { padding-top: 2rem; }
+    .article-banniere { padding-bottom: 1.5rem; }
+    /* la catégorie est déjà écrite au-dessus du titre : la réponse remonte d'autant */
+    .article-banniere-meta span:nth-child(n+4):last-child { display: none; }
+    .article-contenu { padding-top: 1.5rem; }
     .article-contenu .article-galerie { grid-template-columns: 1fr; }
     .article-cta, .article-encadre, .article-sommaire { padding: 1.25rem; }
     .article-cta .btn { width: 100%; }
@@ -623,6 +634,14 @@ a.contact-info-bloc:hover p:first-of-type { color: var(--rouge); }
     .page-contact .banniere + .section, .page-contact .section:first-of-type { padding-top: 2rem; }
     .formulaire .ligne-2.ligne-noms { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
     .masque-tel { display: none; }
+    .container:has(> .album-tuto) { display: flex; flex-direction: column; }
+    .album-tuto { order: 2; margin: 1rem 0 0; padding: 1.25rem; }
+    .galerie-item, .galerie-grille > :last-child:nth-child(3) { aspect-ratio: auto; overflow: visible; border-radius: 0; background: none; }
+    .galerie-item img { height: auto; aspect-ratio: 1; border-radius: var(--rayon); }
+    .galerie-grille > :last-child:nth-child(3) img { aspect-ratio: 16 / 10; }
+    .galerie-overlay { position: static; padding: 0.5rem 0 0.25rem; background: none; }
+    .galerie-categorie { display: none; }
+    .galerie-titre { color: var(--noir); }
 }
 
 /* --- 15. Accessibilité --- */

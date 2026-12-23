@@ -295,10 +295,10 @@
         legendePhoto.textContent = (photos[i].alt || '') + (photos.length > 1 ? ' (' + (i + 1) + '/' + photos.length + ')' : '');
         btnPrec.hidden = btnSuiv.hidden = photos.length < 2;
     }
-    function ouvrir(l) {
+    function ouvrir(l, k) {
         photos = l;
         dernierFocus = document.activeElement;
-        montrer(0);
+        montrer(k || 0);
         boite.classList.add('ouvert');
         boite.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
@@ -320,6 +320,20 @@
             e.preventDefault();
             ouvrir(l);
         });
+    });
+    var vignettes = tableau(document.querySelectorAll('.galerie-grille .galerie-item'));
+    vignettes.forEach(function (v) {
+        function agrandir() {
+            var vues = vignettes.filter(function (x) { return x.style.display !== 'none'; });
+            ouvrir(vues.map(function (x) {
+                return { src: x.querySelector('img').srcset.split(',').pop().trim().split(' ')[0], alt: x.querySelector('.galerie-titre').textContent };
+            }), vues.indexOf(v));
+        }
+        v.tabIndex = 0;
+        v.setAttribute('role', 'button');
+        v.style.cursor = 'zoom-in';
+        v.addEventListener('click', agrandir);
+        v.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); agrandir(); } });
     });
     btnFermer.addEventListener('click', fermer);
     btnPrec.addEventListener('click', function () { montrer(i - 1); });

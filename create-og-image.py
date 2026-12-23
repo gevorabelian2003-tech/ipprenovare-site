@@ -15,7 +15,7 @@ GRIS_CLAIR = (220, 220, 220)
 
 base_dir = os.path.dirname(os.path.abspath(__file__))
 chemin_logo = os.path.join(base_dir, 'assets', 'images', 'logo.png')
-chemin_sortie = os.path.join(base_dir, 'assets', 'images', 'og-image.jpg')
+chemin_sortie = os.path.join(base_dir, 'assets', 'images', 'og-image-2.jpg')
 
 # Création du dégradé de fond rouge → noir (oblique)
 img = Image.new('RGB', (LARGEUR, HAUTEUR), NOIR)
@@ -43,12 +43,6 @@ for y in range(HAUTEUR):
             g = int(NOIR[1] * (1 - ratio) + NOIR_PROFOND[1] * ratio)
             b = int(NOIR[2] * (1 - ratio) + NOIR_PROFOND[2] * ratio)
         img.putpixel((x, y), (r, g, b))
-
-# Trame subtile par-dessus (effet quadrillage discret)
-for x in range(0, LARGEUR, 60):
-    draw.line([(x, 0), (x, HAUTEUR)], fill=(255, 255, 255, 20), width=1)
-for y in range(0, HAUTEUR, 60):
-    draw.line([(0, y), (LARGEUR, y)], fill=(255, 255, 255, 20), width=1)
 
 # Insertion du logo (à gauche)
 try:
@@ -92,7 +86,7 @@ draw.text((pos_x, pos_y + 45), "IPP Renovare", font=font_titre, fill=BLANC)
 draw.text((pos_x, pos_y + 145), "Nancy · Laxou · Grand Est", font=font_sous, fill=GRIS_CLAIR)
 
 # Slogan en italique
-draw.text((pos_x, pos_y + 195), "« Ensemble, bâtissons un avenir solide »", font=font_slogan, fill=ROUGE)
+draw.text((pos_x, pos_y + 195), "« Ensemble, bâtissons un avenir solide »", font=font_slogan, fill=BLANC)
 
 # Telephone en bas (le domaine ipprenovare.com a ete repris par IONOS le 03/12/2026)
 draw.text((pos_x, pos_y + 280), "07 81 22 25 22", font=font_url, fill=BLANC)

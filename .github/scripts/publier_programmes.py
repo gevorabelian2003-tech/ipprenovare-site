@@ -239,6 +239,10 @@ def main():
                 erreurs.append('balise </urlset> introuvable dans sitemap.xml')
                 break
             sm = sm.replace('</urlset>', f'    <url><loc>{loc}</loc><lastmod>{d.isoformat()}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>\n</urlset>', 1)
+        # blog.html (et realisations.html si une fiche a changé) sont modifiés aujourd'hui : date à jour
+        for page in ['blog.html'] + (['realisations.html'] if n_cartes else []):
+            sm = re.sub(r'(<loc>' + re.escape(f'{BASE}/{page}') + r'</loc>\s*<lastmod>)[^<]*',
+                        r'\g<1>' + d.isoformat(), sm, count=1)
         llms_p = os.path.join(SITE, 'llms.txt')
         llms = ajout_llms(lire(llms_p), a) if os.path.exists(llms_p) else None
         if not essai:

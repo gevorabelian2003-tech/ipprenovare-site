@@ -1,5 +1,8 @@
 # 🚀 Guide d'installation finale — IPP Renovare
 
+> **Guide périmé (mise en place de mai 2026), à ne plus suivre.** L'adresse ipprenovare.com n'est plus la nôtre.
+> Site : https://ipprenovare.fr. Administration : https://ipprenovare.fr/admin/, avec le compte GitHub.
+
 **Durée totale : ~2 heures**
 **Niveau : pédagogique, conçu pour quelqu'un qui ne touche jamais au code**
 

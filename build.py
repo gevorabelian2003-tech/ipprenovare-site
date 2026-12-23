@@ -22,7 +22,7 @@ def url_image(meta):
         return img
     if img:
         return SITE_URL + "/" + img.lstrip("/")
-    return SITE_URL + "/assets/images/og-image.jpg"
+    return SITE_URL + "/assets/images/og-image-2.jpg"
 
 
 def json_ld(obj):
@@ -31,7 +31,7 @@ def json_ld(obj):
 
 # ---------- Mini-convertisseur Markdown -> HTML (sous-ensemble suffisant) ----------
 def md_inline(t):
-    t = html.escape(t, quote=False)
+    t = insecables(html.escape(t, quote=False))
     t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
     t = re.sub(r'(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)', r'<em>\1</em>', t)
     t = re.sub(r'!\[([^\]]*)\]\(([^)\s]+)[^)]*\)', lambda m: '<img src="' + m.group(2) + '" alt="' + m.group(1).replace('"', '&quot;') + '" loading="lazy" decoding="async">', t)
@@ -128,7 +128,13 @@ def parse_article(chemin):
         corps = m.group(2)
     return meta, corps
 
-CATS = {"guide":"Guide","prix":"Prix et budget","projet":"Projet","local":"Local","tendance":"Tendance"}
+CATS = {"question":"Vos questions","guide":"Guide","prix":"Prix et budget","projet":"Projet","local":"Local","tendance":"Tendance"}
+
+MOIS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"]
+
+def insecables(t):
+    """Espaces insécables devant : ; ? ! et dans les guillemets, comme dans le reste du site."""
+    return re.sub(r' (?=[:;!?»])', '&nbsp;', t.replace('« ', '«&nbsp;'))
 
 def slug_de(nom):
     return re.sub(r'\.md$', '', os.path.basename(nom))
@@ -145,7 +151,7 @@ def page_article(meta, corps_html, slug):
     auteur = html.escape(auteur_brut)
     readtime = meta.get("readtime","6")
     try:
-        d = datetime.date.fromisoformat(date); date_fr = d.strftime("%d/%m/%Y")
+        d = datetime.date.fromisoformat(date); date_fr = f'{"1er" if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}'
     except Exception:
         date_fr = date
     fichier = f"article-cms-{slug}.html"
@@ -168,6 +174,8 @@ def page_article(meta, corps_html, slug):
         ],
     }
     entete, pied = gabarit_commun()
+    img = meta.get("image", "").strip()
+    photo = f'    <figure class="article-photo"><img src="{html.escape(img)}" alt="{titre}" fetchpriority="high"></figure>\n' if img else ''
     return fichier, f"""<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -193,7 +201,7 @@ def page_article(meta, corps_html, slug):
     <meta property="og:image" content="{html.escape(image)}">
     <meta name="theme-color" content="#a50e17">
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261222c">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261223a">
     <script type="application/ld+json">
     {json_ld(article_ld)}
     </script>
@@ -209,7 +217,7 @@ def page_article(meta, corps_html, slug):
         <div class="article-banniere-contenu">
             <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a><span class="sep">›</span><a href="blog.html">Blog</a><span class="sep">›</span>{titre}</nav>
             <span class="surtitre">{badge}</span>
-            <h1>{titre}</h1>
+            <h1>{insecables(titre)}</h1>
             <div class="article-banniere-meta">
                 <span>Publié le <strong>{date_fr}</strong></span>
                 <span>Par <strong>{auteur}</strong></span>
@@ -217,7 +225,7 @@ def page_article(meta, corps_html, slug):
             </div>
         </div>
     </section>
-    <article class="article-contenu">
+{photo}    <article class="article-contenu">
         <aside class="article-aide" aria-label="Demander un devis">
             <div class="article-aide-carte">
                 <p class="article-aide-titre">Des travaux à prévoir&nbsp;?</p>
@@ -261,8 +269,7 @@ def carte_blog(meta, slug):
     date = meta.get("date","")[:10]
     try:
         d = datetime.date.fromisoformat(date)
-        mois = ["janv.","févr.","mars","avril","mai","juin","juil.","août","sept.","oct.","nov.","déc."][d.month-1]
-        date_fr = f"{mois} {d.year}"
+        date_fr = f"{MOIS[d.month - 1].capitalize()} {d.year}"
     except Exception:
         date_fr = date
     rt = meta.get("readtime","6")
@@ -275,8 +282,8 @@ def carte_blog(meta, slug):
                         <div class="article-corps">
                             <span class="article-categorie">{badge}</span>
                             <div class="article-meta">{date_fr} · {rt} min · {sub}</div>
-                            <h2 class="article-titre">{titre}</h2>
-                            <p class="article-extrait">{extrait}</p>
+                            <h2 class="article-titre">{insecables(titre)}</h2>
+                            <p class="article-extrait">{insecables(extrait)}</p>
                             <span class="article-lien">Lire l'article →</span>
                         </div>
                     </a>

@@ -2,7 +2,7 @@
 
 Site web professionnel de **IPP Renovare**, artisan plâtrier à Laxou (54520) intervenant dans le Grand Nancy et le Grand Est.
 
-🌐 **Site en ligne** : [ipprenovare.com](https://ipprenovare.com)
+🌐 **Site en ligne** : [ipprenovare.fr](https://ipprenovare.fr)
 
 ## Stack technique
 
@@ -10,7 +10,7 @@ Site web professionnel de **IPP Renovare**, artisan plâtrier à Laxou (54520) i
 - Hébergement : **Netlify**
 - Domaine : **IONOS**
 - Admin CMS : **Decap CMS** (à l'adresse `/admin/`)
-- Authentification : **Netlify Identity**
+- Authentification : **compte GitHub**
 
 ## Structure du projet
 
@@ -50,8 +50,8 @@ site-web/
 
 ## Pour publier un nouvel article (depuis l'admin)
 
-1. Aller sur [ipprenovare.com/admin/](https://ipprenovare.com/admin/)
-2. Se connecter avec ses identifiants
+1. Aller sur [ipprenovare.fr/admin/](https://ipprenovare.fr/admin/)
+2. Se connecter avec le compte GitHub
 3. Cliquer sur "📝 Articles de blog" → "New article"
 4. Remplir titre, catégorie, contenu, etc.
 5. Cliquer sur "Publish"
