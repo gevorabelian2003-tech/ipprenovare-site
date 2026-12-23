@@ -101,7 +101,7 @@
       "date": "2027-02-12",
       "categorie": "guide",
       "categorie_libelle": "Guide",
-      "meta": "4 min · Guide",
+      "meta": "5 min · Guide",
       "titre": "Placo hydrofuge en salle de bain : rôle, pose et limites de la plaque verte",
       "extrait": "La plaque verte supporte l'humidité, mais elle n'est pas étanche. Où la poser, ce qu'il faut prévoir dans la douche et ce que doit dire le devis, avec les photos d'une salle d'eau."
     },
@@ -112,7 +112,7 @@
       "categorie_libelle": "Guide",
       "meta": "5 min · Guide",
       "titre": "Isolation phonique d'un appartement : insonoriser un mur mitoyen et un plafond",
-      "extrait": "Voix à travers le mur, pas au-dessus : de quel bruit s'agit-il, ce qui aide vraiment et ce que l'on peut en attendre, selon l'appartement et l'immeuble."
+      "extrait": "Des voix à travers le mur, des pas au-dessus : de quel bruit s'agit-il, ce qui aide vraiment et ce que l'on peut en attendre, selon l'appartement et l'immeuble."
     },
     {
       "slug": "article-pose-faux-plafond-placo",
@@ -130,7 +130,7 @@
       "categorie_libelle": "Chantier",
       "meta": "3 min · Chantier",
       "titre": "Combles à poutre apparente : murs, pente du toit et cloison en placo",
-      "extrait": "Une poutre ancienne laissée visible, une cloison avec sa porte et le tour des fenêtres de toit habillé : des combles en placo suivis en cinq photos."
+      "extrait": "Une poutre ancienne laissée visible, et tout autour la pente du toit, les murs et une cloison habillés de placo : des combles suivis en cinq photos."
     },
     {
       "slug": "article-niche-murale-placo",
@@ -155,7 +155,7 @@
       "date": "2027-03-26",
       "categorie": "guide",
       "categorie_libelle": "Guide",
-      "meta": "4 min · Guide",
+      "meta": "5 min · Guide",
       "titre": "Isoler le plafond d'un garage ou d'un sous-sol : panneaux, placo ou flocage",
       "extrait": "Panneaux, faux plafond en placo ou flocage : ce qui dépend de la hauteur, des tuyaux et de l'usage du local, ce qu'il faut vérifier, et ce que vaut un isolant mince."
     },
@@ -165,8 +165,8 @@
       "categorie": "projet",
       "categorie_libelle": "Chantier",
       "meta": "3 min · Chantier",
-      "titre": "Grenier aux murs de pierre : un plafond en placo sous le toit, en photos",
-      "extrait": "Des murs de pierre brute et, au-dessus, un plafond en placo qui suit les pentes du toit. Cinq photos de chantier, et ce qu'il faut vérifier avant de fermer."
+      "titre": "Grenier ancien : un plafond en placo sous le toit, en photos",
+      "extrait": "Des murs anciens restés bruts et, au-dessus, un plafond en placo qui suit la pente du toit. Cinq photos de chantier, et ce qu'il faut vérifier avant de fermer."
     },
     {
       "slug": "article-duree-travaux-placo",

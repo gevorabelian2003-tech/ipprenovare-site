@@ -147,7 +147,7 @@
                         <div class="ligne-2">
                             <div class="champ">
                                 <label for="telephone">Téléphone <span class="obligatoire">*</span></label>
-                                <input type="tel" id="telephone" name="telephone" autocomplete="tel" required placeholder="06 12 34 56 78">
+                                <input type="tel" id="telephone" name="telephone" autocomplete="tel" required pattern="(\D*\d){10,}\D*" title="10 chiffres, par exemple 06 12 34 56 78 (avec l'indicatif pour un numéro étranger)" placeholder="06 12 34 56 78">
                             </div>
                             <div class="champ">
                                 <label for="email">E-mail (facultatif)</label>
