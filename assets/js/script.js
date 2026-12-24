@@ -134,6 +134,11 @@ document.addEventListener('DOMContentLoaded', function () {
     if (formulaire) {
         const message = formulaire.querySelector('.formulaire-message');
 
+        // On vient d'une page de service : ce service est déjà choisi dans la liste (modifiable, rien n'est enregistré)
+        const prestation = formulaire.querySelector('#prestation');
+        const venu = document.referrer.startsWith(window.location.origin + '/') && document.referrer.match(/\/service-([a-z-]+)(?:\.html)?(?:[?#].*)?$/);
+        if (prestation && venu && !prestation.value && [...prestation.options].some(o => o.value === venu[1])) prestation.value = venu[1];
+
         formulaire.addEventListener('submit', (e) => {
             // Vérification basique avant envoi
             const champsObligatoires = formulaire.querySelectorAll('[required]');

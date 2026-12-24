@@ -56,7 +56,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261224a">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261224b">
 
     <!-- ============= SCHEMA.ORG : aide Google à comprendre votre entreprise ============= -->
     <script type="application/ld+json">
@@ -205,70 +205,19 @@
         "name": "Services de plâtrerie",
         "url": "https://ipprenovare.fr/services.html",
         "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Plâtrerie traditionnelle",
-              "url": "https://ipprenovare.fr/service-platrerie.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Cloisons et doublages",
-              "url": "https://ipprenovare.fr/service-cloisons.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Faux plafonds",
-              "url": "https://ipprenovare.fr/service-faux-plafonds.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Isolation thermique et acoustique",
-              "url": "https://ipprenovare.fr/service-isolation.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Enduits décoratifs",
-              "url": "https://ipprenovare.fr/service-enduits.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Rénovation complète",
-              "url": "https://ipprenovare.fr/service-renovation.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Peinture intérieure",
-              "url": "https://ipprenovare.fr/service-peinture.html"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Pose de parquet et de plinthes",
-              "url": "https://ipprenovare.fr/service-sols.html"
-            }
-          }
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Plâtrerie traditionnelle", "url": "https://ipprenovare.fr/service-platrerie.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Plâtrerie décorative", "url": "https://ipprenovare.fr/service-platrerie-decorative.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Enduits décoratifs", "url": "https://ipprenovare.fr/service-enduits.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cloisons en placo", "url": "https://ipprenovare.fr/service-cloisons.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Faux plafonds", "url": "https://ipprenovare.fr/service-faux-plafonds.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aménagement de combles", "url": "https://ipprenovare.fr/service-combles.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Isolation des murs par l'intérieur", "url": "https://ipprenovare.fr/service-doublage.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Garage, cave et rez-de-chaussée", "url": "https://ipprenovare.fr/service-garage-cave.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Isolation thermique et phonique", "url": "https://ipprenovare.fr/service-isolation.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Bandes, joints et lissage", "url": "https://ipprenovare.fr/service-finitions.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Peinture intérieure", "url": "https://ipprenovare.fr/service-peinture.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Parquet, sols et plinthes", "url": "https://ipprenovare.fr/service-sols.html"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Rénovation intérieure", "url": "https://ipprenovare.fr/service-renovation.html"}}
         ]
       },
       "aggregateRating": {
@@ -452,42 +401,50 @@
         <div class="container">
             <div class="entete-section fade-in">
                 <span class="surtitre">Nos prestations</span>
-                <h2>Huit métiers, une seule entreprise</h2>
-                <p class="lead">Plâtrerie, cloisons, faux plafonds, isolation, enduits et peinture&nbsp;: tout est réalisé par nos soins. Pour l'électricité et la plomberie d'une rénovation, nous travaillons avec des artisans partenaires, assurés pour leur métier.</p>
+                <h2>Du sol aux combles, une seule entreprise</h2>
+                <p class="lead">Plâtrerie, cloisons, faux plafonds, combles, isolation, peinture et sols&nbsp;: tout est réalisé par nos soins. Pour l'électricité et la plomberie d'une rénovation, nous travaillons avec des artisans partenaires, assurés pour leur métier.</p>
             </div>
 
             <div class="grille-services">
 
                 <!-- Service 1 : Plâtrerie traditionnelle -->
                 <article class="service-carte fade-in">
-                    <div class="service-photo"><img src="assets/images/bandeaux/grande-piece-murs-plafond-lisses-640.webp" alt="Grande pièce sous pente, murs et plafond blancs et lisses" width="640" height="480" loading="lazy" decoding="async"></div>
+                    <div class="service-photo"><img src="assets/images/bandeaux/cage-escalier-nancy-mur-repris-640.webp" alt="Bas d'une cage d'escalier ancienne à Nancy&nbsp;: grand mur repris et couvert d'une toile à peindre, carreaux anciens au sol" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Plâtrerie traditionnelle</h3>
-                    <p>Enduits au plâtre, ragréages, lissage et finitions à l'ancienne&nbsp;: des murs droits, prêts à peindre.</p>
+                    <p>Fissures, trous, enduit qui sonne creux&nbsp;: les murs et les plafonds anciens sont repris au plâtre, puis lissés, prêts à peindre.</p>
                     <a href="service-platrerie.html">Notre plâtrerie traditionnelle&nbsp;→</a>
                 </article>
 
                 <!-- Service 2 : Cloisons sèches -->
                 <article class="service-carte fade-in">
-                    <div class="service-photo"><img src="assets/images/bandeaux/studio-cloison-mezzanine-blanc-640.webp" alt="Studio avec mezzanine : murs doublés et lissés, peints en blanc" width="640" height="480" loading="lazy" decoding="async"></div>
-                    <h3>Cloisons et doublages</h3>
-                    <p>Pose de placo BA13, cloisons coupe-feu, doublage thermique sur ossature métallique.</p>
-                    <a href="service-cloisons.html">Nos cloisons et doublages&nbsp;→</a>
+                    <div class="service-photo"><img src="assets/images/bandeaux/cloison-porte-combles-ludres-640.webp" alt="Cloison en placo et sa porte au fond de combles, à Ludres, joints enduits" width="640" height="480" loading="lazy" decoding="async"></div>
+                    <h3>Cloisons en placo</h3>
+                    <p>Séparer une grande pièce, créer une chambre ou une salle d'eau&nbsp;: des cloisons en placo, contre le bruit ou l'humidité si besoin.</p>
+                    <a href="service-cloisons.html">Nos cloisons en placo&nbsp;→</a>
                 </article>
 
                 <!-- Service 3 : Faux plafonds -->
                 <article class="service-carte fade-in">
                     <div class="service-photo"><img src="assets/images/bandeaux/plafond-deux-niveaux-lumiere-cachee-640.webp" alt="Entrée avec un plafond à deux niveaux, lumière bleue cachée et spots" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Faux plafonds</h3>
-                    <p>Plafonds suspendus, intégration de spots LED, isolation phonique et thermique.</p>
+                    <p>Un plafond abîmé à cacher, des spots à ajouter, le bruit de l'étage à atténuer.</p>
                     <a href="service-faux-plafonds.html">Nos faux plafonds&nbsp;→</a>
+                </article>
+
+                <!-- Service : Aménagement de combles -->
+                <article class="service-carte fade-in">
+                    <div class="service-photo"><img src="assets/images/bandeaux/combles-ludres-placo-joints-640.webp" alt="Combles entièrement fermés en placo à Ludres, joints enduits, poteaux rouges et fenêtre de toit" width="640" height="480" loading="lazy" decoding="async"></div>
+                    <h3>Aménagement de combles</h3>
+                    <p>Isolation sous la pente, placo, petits murs bas et tour des fenêtres de toit&nbsp;: une pièce prête à peindre.</p>
+                    <a href="service-combles.html">Aménager ses combles à Nancy&nbsp;→</a>
                 </article>
 
                 <!-- Service 4 : Isolation -->
                 <article class="service-carte fade-in">
-                    <div class="service-photo"><img src="assets/images/services/service-isolation.webp" alt="Pièce isolée par l'intérieur, panneaux posés" width="640" height="480" loading="lazy" decoding="async"></div>
-                    <h3>Isolation thermique</h3>
-                    <p>Isolation des murs, combles et cloisons avec laine minérale ou biosourcée. Confort été comme hiver.</p>
-                    <a href="service-isolation.html">Notre isolation thermique&nbsp;→</a>
+                    <div class="service-photo"><img src="assets/images/services/service-isolation.webp" alt="Pièce en cours d'isolation&nbsp;: laine de verre entre les montants métalliques, autour d'une fenêtre, avant les plaques" width="640" height="480" loading="lazy" decoding="async"></div>
+                    <h3>Isolation thermique et phonique</h3>
+                    <p>Murs froids, bruit des voisins, plafond de garage ou de cave&nbsp;: un isolant, puis des plaques de plâtre.</p>
+                    <a href="service-isolation.html">Isolation thermique et phonique&nbsp;→</a>
                 </article>
 
                 <!-- Service 5 : Enduits décoratifs -->
@@ -500,9 +457,9 @@
 
                 <!-- Service 6 : Rénovation complète -->
                 <article class="service-carte fade-in">
-                    <div class="service-photo"><img src="assets/images/bandeaux/local-renove-plafond-orange-spots-640.webp" alt="Local commercial : plafond abaissé orange et rails de spots" width="640" height="480" loading="lazy" decoding="async"></div>
+                    <div class="service-photo"><img src="assets/images/bandeaux/sejour-renove-parquet-spots-640.webp" alt="Séjour rénové à Laxou&nbsp;: murs beiges lisses, spots au plafond, grandes fenêtres et sol imitation bois" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Rénovation complète</h3>
-                    <p>Pilotage de votre projet de A à Z&nbsp;: démolition, plâtrerie, peinture, finitions clé en main.</p>
+                    <p>Un appartement ou une maison à reprendre&nbsp;: démolition, isolation, placo, peinture et sols, avec un seul interlocuteur.</p>
                     <a href="service-renovation.html">Notre rénovation complète&nbsp;→</a>
                 </article>
 
@@ -510,7 +467,7 @@
                 <article class="service-carte fade-in">
                     <div class="service-photo"><img src="assets/images/bandeaux/escalier-marches-bois-murs-repeints-640.webp" alt="Cage d'escalier repeinte, marches en bois foncé" width="640" height="480" loading="lazy" decoding="async"></div>
                     <h3>Peinture intérieure</h3>
-                    <p>Murs et plafonds préparés puis peints, cages d'escalier, murs d'accent et papier peint.</p>
+                    <p>Murs et plafonds préparés puis peints, cages d'escalier, murs de couleur et papier peint.</p>
                     <a href="service-peinture.html">Peintre à Laxou et Nancy&nbsp;→</a>
                 </article>
 
@@ -524,9 +481,19 @@
 
             </div>
 
-            <p class="suite">Vous ne savez pas quel service choisir&nbsp;? Notre page services vous guide selon votre besoin&nbsp;: créer une pièce, cacher un plafond abîmé, isoler un mur froid ou rénover plusieurs pièces.</p>
-            <div class="suite">
-                <a href="services.html#quel-service" class="btn btn-secondaire btn-fleche">Quel service pour quel besoin&nbsp;?</a>
+            <div class="suite-services">
+                <h3>Et aussi</h3>
+                <div class="problemes-liste">
+                    <a href="service-doublage.html">Isolation des murs par l'intérieur</a>
+                    <a href="service-garage-cave.html">Isolation de garage et de cave</a>
+                    <a href="service-finitions.html">Bandes et lissage de murs</a>
+                    <a href="service-platrerie-decorative.html">Niche, arche, mur de télévision</a>
+                    <a href="article-local-commercial-nancy.html">Local commercial, bureau</a>
+                    <a href="services.html#quel-service">Quel service pour quel besoin&nbsp;?</a>
+                </div>
+            </div>
+            <div class="suite banniere-actions">
+                <a href="services.html" class="btn btn-primaire btn-fleche">Nos services, prix et photos</a>
             </div>
 
             <div class="problemes">
@@ -575,7 +542,7 @@
                 </figure>
                 <figure class="avant-apres">
                     <div class="comparateur">
-                        <img src="assets/images/chantiers/appartement-laxou-avant-apres/chambre-apres-murs-blancs-parquet.webp" srcset="assets/images/chantiers/appartement-laxou-avant-apres/chambre-apres-murs-blancs-parquet-560.webp 560w, assets/images/chantiers/appartement-laxou-avant-apres/chambre-apres-murs-blancs-parquet.webp 1000w" sizes="(max-width: 600px) 100vw, 390px" width="1000" height="1407" alt="La même chambre après travaux&nbsp;: murs blancs, spots au plafond et sol en lames imitation bois" loading="lazy" decoding="async">
+                        <img src="assets/images/chantiers/appartement-laxou-avant-apres/chambre-apres-murs-blancs-parquet.webp" srcset="assets/images/chantiers/appartement-laxou-avant-apres/chambre-apres-murs-blancs-parquet-560.webp 560w, assets/images/chantiers/appartement-laxou-avant-apres/chambre-apres-murs-blancs-parquet.webp 1000w" sizes="(max-width: 600px) 100vw, 390px" width="1000" height="1407" alt="Première chambre après travaux&nbsp;: murs blancs, spots au plafond, sol en lames imitation bois et fenêtre au fond" loading="lazy" decoding="async">
                         <img class="comparateur-avant" src="assets/images/chantiers/appartement-laxou-avant-apres/chambre-avant-moquette-usee.webp" srcset="assets/images/chantiers/appartement-laxou-avant-apres/chambre-avant-moquette-usee-560.webp 560w, assets/images/chantiers/appartement-laxou-avant-apres/chambre-avant-moquette-usee.webp 1000w" sizes="(max-width: 600px) 100vw, 390px" width="1000" height="1407" alt="Chambre avant travaux&nbsp;: moquette rouge en partie arrachée, papier peint et anciens appareils de chauffage" loading="lazy" decoding="async">
                         <span class="comparateur-mot">Avant</span><span class="comparateur-mot">Après</span>
                         <input type="range" min="0" max="100" value="50" aria-label="Comparer la première chambre avant et après les travaux">
@@ -826,12 +793,17 @@
                 </div>
                 <div>
                     <h3>Services</h3>
-                    <ul class="footer-liens">
+                    <ul class="footer-liens footer-services">
                         <li><a href="service-platrerie.html">Plâtrerie</a></li>
-                        <li><a href="service-cloisons.html">Cloisons</a></li>
-                        <li><a href="service-faux-plafonds.html">Faux-plafonds</a></li>
-                        <li><a href="service-isolation.html">Isolation</a></li>
+                        <li><a href="service-platrerie-decorative.html">Plâtrerie décorative</a></li>
                         <li><a href="service-enduits.html">Enduits décoratifs</a></li>
+                        <li><a href="service-cloisons.html">Cloisons en placo</a></li>
+                        <li><a href="service-faux-plafonds.html">Faux plafonds</a></li>
+                        <li><a href="service-combles.html">Aménagement de combles</a></li>
+                        <li><a href="service-doublage.html">Isolation des murs</a></li>
+                        <li><a href="service-garage-cave.html">Isolation de garage</a></li>
+                        <li><a href="service-isolation.html">Isolation&nbsp;: froid et bruit</a></li>
+                        <li><a href="service-finitions.html">Bandes et lissage</a></li>
                         <li><a href="service-peinture.html">Peinture intérieure</a></li>
                         <li><a href="service-sols.html">Parquet et sols</a></li>
                         <li><a href="service-renovation.html">Rénovation</a></li>
@@ -862,6 +834,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261224a"></script>
+    <script src="assets/js/script.js?v=20261224b"></script>
 </body>
 </html>

@@ -2,6 +2,8 @@
    Fond de carte OpenStreetMap affiché sans bibliothèque (projection Web Mercator), chargé seulement quand
    la carte approche de l'écran. Deux vues : toute la zone (50 km autour de Nancy) et zoom sur le Grand Nancy.
    Un clic sur une commune filtre les fiches de chantiers ; « Voir les photos » ouvre la visionneuse.
+   Tri par type de travaux (attribut data-travaux des fiches). Adresses directes, utilisées par les pages de service :
+   #travaux-combles trie la liste, #chantier-xxx montre une fiche, #photos-chantier-xxx ouvre ses photos.
    Sans JavaScript, toutes les fiches restent affichées et les liens « photos » ouvrent la première photo. */
 (function () {
     'use strict';
@@ -11,7 +13,8 @@
 
     function tableau(liste) { return Array.prototype.slice.call(liste); }
     var cartes = tableau(section.querySelectorAll('.chantier-carte'));
-    var filtres = tableau(section.querySelectorAll('.carte-filtre'));
+    var filtres = tableau(section.querySelectorAll('.carte-filtre[data-secteur]'));
+    var boutonsTravaux = tableau(section.querySelectorAll('.carte-travail'));
     var boutonsVue = tableau(section.querySelectorAll('.carte-vue'));
     var titre = section.querySelector('.carte-panneau-titre');
     var liste = section.querySelector('.carte-cartes');
@@ -22,13 +25,13 @@
     try { villes = JSON.parse(fond.getAttribute('data-villes') || '[]'); } catch (err) { villes = []; }
     var agglo = villes.filter(function (v) { return v.agglo; });
     var idsAgglo = agglo.map(function (v) { return v.id; });
-    var totalAgglo = agglo.reduce(function (t, v) { return t + v.n; }, 0);
     var NANCY = [48.6921, 6.1844];
 
     var noms = {};
     filtres.forEach(function (f) { noms[f.getAttribute('data-secteur')] = f.getAttribute('data-nom'); });
 
     var secteurActif = 'tous';
+    var travauxActif = 'tous';
     var vue = 'zone';
     var demarree = false;
     var largeurDessinee = 0;
@@ -38,12 +41,18 @@
         var s = carte.getAttribute('data-secteur');
         return secteur === 'tous' || s === secteur || (secteur === 'grand-nancy' && idsAgglo.indexOf(s) >= 0);
     }
+    function aTravaux(carte, travaux) {
+        return travaux === 'tous' || (' ' + (carte.getAttribute('data-travaux') || '') + ' ').indexOf(' ' + travaux + ' ') >= 0;
+    }
+    function compter(secteur) {
+        return cartes.filter(function (c) { return correspond(c, secteur) && aTravaux(c, travauxActif); }).length;
+    }
 
     function choisir(secteur, defiler) {
         secteurActif = secteur;
         var n = 0;
         cartes.forEach(function (c) {
-            var visible = correspond(c, secteur);
+            var visible = correspond(c, secteur) && aTravaux(c, travauxActif);
             c.hidden = !visible;
             if (visible) n++;
         });
@@ -53,7 +62,7 @@
             f.setAttribute('aria-pressed', actif ? 'true' : 'false');
         });
         if (titre) {
-            if (secteur === 'tous') {
+            if (secteur === 'tous' && travauxActif === 'tous') {
                 titre.innerHTML = titreInitial;
             } else {
                 var nom = noms[secteur] || '';
@@ -61,16 +70,39 @@
                 var fort = document.createElement('strong');
                 fort.textContent = n + ' chantier' + (n > 1 ? 's' : '');
                 titre.appendChild(fort);
-                var suite = secteur === 'grand-nancy' ? ' dans le Grand Nancy'
+                var choix = boutonsTravaux.filter(function (b) { return b.getAttribute('data-travaux') === travauxActif; })[0];
+                var phrase = choix && choix.getAttribute('data-phrase');
+                if (phrase) titre.appendChild(document.createTextNode(' ' + phrase));
+                var suite = secteur === 'tous' ? '' : secteur === 'grand-nancy' ? ' dans le Grand Nancy'
                     : ' dans le secteur ' + (/^[AEIOUÉÈÊ]/.test(nom) ? "d'" : 'de ') + nom;
                 titre.appendChild(document.createTextNode(suite));
             }
         }
         if (liste) { liste.scrollTop = 0; liste.scrollLeft = 0; }
+        boutonsTravaux.concat(filtres).forEach(function (b) {   // au téléphone, les boutons glissent sur une ligne : on amène ceux qui sont choisis à l'écran
+            var r = b.parentNode;
+            if (b.classList.contains('actif') && r.scrollWidth > r.clientWidth) r.scrollLeft += b.getBoundingClientRect().left - r.getBoundingClientRect().left;
+        });
         marquer();
         if (defiler && panneau && window.matchMedia('(max-width: 900px)').matches) {
             panneau.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
+    }
+
+    function choisirTravaux(travaux, defiler) {
+        travauxActif = travaux;
+        boutonsTravaux.forEach(function (b) {
+            var actif = b.getAttribute('data-travaux') === travaux;
+            b.classList.toggle('actif', actif);
+            b.setAttribute('aria-pressed', actif ? 'true' : 'false');
+        });
+        filtres.forEach(function (f) {   // seules restent les communes où il y a ce type de travaux
+            var s = f.getAttribute('data-secteur'), n = compter(s);
+            f.hidden = !n;
+            f.textContent = (s === 'tous' ? 'Toutes' : f.getAttribute('data-nom')) + ' (' + n + ')';
+        });
+        changerVue('zone');
+        choisir('tous', defiler);
     }
 
     function vuePour(secteur) {
@@ -85,9 +117,13 @@
             choisir(secteur, false);
         });
     });
+    boutonsTravaux.forEach(function (b) {
+        b.addEventListener('click', function () { choisirTravaux(b.getAttribute('data-travaux'), false); });
+    });
     boutonsVue.forEach(function (b) {
         b.addEventListener('click', function () {
             var v = b.getAttribute('data-vue');
+            if (v === 'nancy' && !compter('grand-nancy')) choisirTravaux('tous', false);
             changerVue(v);
             choisir(v === 'nancy' ? 'grand-nancy' : 'tous', false);
         });
@@ -104,7 +140,7 @@
         if (vue === 'nancy') {
             var la = agglo.map(function (v) { return v.lat; }), lo = agglo.map(function (v) { return v.lon; });
             return { sud: Math.min.apply(null, la) - 0.004, nord: Math.max.apply(null, la) + 0.004,
-                     ouest: Math.min.apply(null, lo) - 0.016, est: Math.max.apply(null, lo) + 0.014, marge: 34 };
+                     ouest: Math.min.apply(null, lo) - 0.023, est: Math.max.apply(null, lo) + 0.007, marge: 34 };  // un peu plus de place à gauche, pour les noms
         }
         if (largeur >= 480) {  // le cercle des 50 km en entier
             var dLat = 50 / 110.57, dLon = 50 / (111.32 * Math.cos(NANCY[0] * Math.PI / 180));
@@ -123,10 +159,8 @@
         bouton.setAttribute('data-secteur', p.id);
         bouton.style.left = x.toFixed(1) + 'px';
         bouton.style.top = y.toFixed(1) + 'px';
-        if (p.n >= 3) bouton.style.setProperty('--d', p.id === 'grand-nancy' ? '46px' : '40px');
         var nombre = document.createElement('span');
         nombre.className = 'carte-pin-n';
-        nombre.textContent = p.n;
         var nom = document.createElement('span');
         nom.className = 'carte-pin-nom';
         var long = document.createElement('span');
@@ -139,14 +173,13 @@
         nom.appendChild(court);
         var precision = document.createElement('span');
         precision.className = 'sr-only';
-        precision.textContent = ' (' + p.n + ' chantier' + (p.n > 1 ? 's' : '') + ')';
         nom.appendChild(precision);
         bouton.appendChild(nombre);
         bouton.appendChild(nom);
         bouton.addEventListener('click', function () {
             if (p.id === 'grand-nancy') {
                 changerVue('nancy');
-                choisir('grand-nancy', true);
+                choisir('grand-nancy', false);
             } else if (secteurActif === p.id) {
                 choisir(vue === 'nancy' ? 'grand-nancy' : 'tous', false);
             } else {
@@ -207,15 +240,14 @@
             if (legende) { legende.textContent = "Zone d'intervention : 50 km autour de Nancy"; legende.classList.remove('sans-cercle'); }
             villes.filter(function (v) { return !v.agglo; }).forEach(function (v) {
                 var xy = position(v.lat, v.lon);
-                reperes.appendChild(creerRepere({ id: v.id, nom: v.nom, court: v.court, n: v.n, cote: v.coteZone }, xy[0], xy[1]));
+                reperes.appendChild(creerRepere({ id: v.id, nom: v.nom, court: v.court, cote: v.coteZone }, xy[0], xy[1]));
             });
             var xyN = position(NANCY[0], NANCY[1]);
-            reperes.appendChild(creerRepere({ id: 'grand-nancy', nom: 'Grand Nancy', court: 'Grand Nancy', n: totalAgglo, cote: 'haut' }, xyN[0], xyN[1]));
+            reperes.appendChild(creerRepere({ id: 'grand-nancy', nom: 'Grand Nancy', court: 'Grand Nancy', cote: 'haut' }, xyN[0], xyN[1]));
         } else {
-            if (legende) { legende.textContent = 'Zoom sur le Grand Nancy : ' + agglo.length + ' communes, ' + totalAgglo + ' chantiers'; legende.classList.add('sans-cercle'); }
             agglo.forEach(function (v) {
                 var xy = position(v.lat, v.lon);
-                reperes.appendChild(creerRepere({ id: v.id, nom: v.nom, court: v.court, n: v.n, cote: v.coteNancy }, xy[0], xy[1]));
+                reperes.appendChild(creerRepere({ id: v.id, nom: v.nom, court: v.court, cote: v.coteNancy }, xy[0], xy[1]));
             });
         }
 
@@ -232,7 +264,19 @@
             var actif = id === secteurActif ||
                 (id === 'grand-nancy' && (secteurActif === 'grand-nancy' || idsAgglo.indexOf(secteurActif) >= 0));
             pin.classList.toggle('actif', actif);
+            var n = compter(id);
+            pin.hidden = !n;
+            pin.style.setProperty('--d', '');
+            if (n >= 3) pin.style.setProperty('--d', id === 'grand-nancy' ? '46px' : '40px');
+            pin.querySelector('.carte-pin-n').textContent = n;
+            pin.querySelector('.sr-only').textContent = ' (' + n + ' chantier' + (n > 1 ? 's' : '') + ')';
         });
+        var legende = section.querySelector('.carte-legende');
+        if (legende && demarree && vue === 'nancy') {
+            var communes = agglo.filter(function (v) { return compter(v.id); }).length, total = compter('grand-nancy');
+            legende.textContent = 'Zoom sur le Grand Nancy : ' + communes + ' commune' + (communes > 1 ? 's' : '') + ', ' + total + ' chantier' + (total > 1 ? 's' : '');
+            legende.classList.add('sans-cercle');
+        }
     }
 
     function changerVue(v) {
@@ -287,6 +331,7 @@
     var photos = [];
     var i = 0;
     var dernierFocus = null;
+    var fiche = null, hauteur = null;   // où revenir quand on referme
 
     function montrer(k) {
         i = (k + photos.length) % photos.length;
@@ -295,7 +340,7 @@
         legendePhoto.textContent = (photos[i].alt || '') + (photos.length > 1 ? ' (' + (i + 1) + '/' + photos.length + ')' : '');
         btnPrec.hidden = btnSuiv.hidden = photos.length < 2;
     }
-    function ouvrir(l, k) {
+    function ouvrir(l, k, touche) {
         photos = l;
         dernierFocus = document.activeElement;
         montrer(k || 0);
@@ -303,14 +348,29 @@
         boite.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
         btnFermer.focus();
+        hauteur = window.pageYOffset;
+        if (touche) history.pushState({ photo: 1 }, '');   // le bouton Retour du téléphone referme la photo
     }
     function fermer() {
+        if (!boite.classList.contains('ouvert')) return;
         boite.classList.remove('ouvert');
         boite.setAttribute('aria-hidden', 'true');
         document.body.style.overflow = '';
         image.removeAttribute('src');
-        if (dernierFocus && dernierFocus.focus) dernierFocus.focus();
+        if (dernierFocus && dernierFocus.focus) dernierFocus.focus({ preventScroll: true });
+        if (history.state && history.state.photo) history.back(); else replacer();
     }
+    // Photo refermée : on retrouve la fiche du chantier, ou l'endroit de la page que l'on regardait
+    function replacer() {
+        if (hauteur === null) return;
+        var h = hauteur, f = fiche;
+        hauteur = null; fiche = null;
+        window.requestAnimationFrame(function () {
+            if (f) f.scrollIntoView({ block: 'center', inline: 'start', behavior: 'instant' });
+            else window.scrollTo({ top: h, behavior: 'instant' });
+        });
+    }
+    window.addEventListener('popstate', function () { if (hauteur !== null) { fermer(); replacer(); } });
 
     tableau(section.querySelectorAll('.chantier-photos')).forEach(function (a) {
         a.addEventListener('click', function (e) {
@@ -318,16 +378,33 @@
             try { l = JSON.parse(a.getAttribute('data-photos') || '[]'); } catch (err) { l = []; }
             if (!l.length) return;
             e.preventDefault();
-            ouvrir(l);
+            fiche = a.closest('.chantier-carte');
+            ouvrir(l, 0, e.isTrusted);
         });
     });
+
+    /* ---------- Adresses directes ---------- */
+    function suivreAdresse() {
+        var ancre = '';
+        try { ancre = decodeURIComponent(window.location.hash.slice(1)); } catch (err) { return; }
+        var cible = /^(travaux|chantier|photos)-/.test(ancre) && document.getElementById(ancre);
+        if (!cible || !section.contains(cible)) return;
+        // #travaux-xxx : le repère est en haut de la liste, le navigateur y va tout seul ; ici, on trie
+        if (/^travaux-/.test(ancre)) { choisirTravaux(ancre.slice(8), false); return; }
+        if (travauxActif !== 'tous' || secteurActif !== 'tous') choisirTravaux('tous', false);
+        cible.scrollIntoView({ block: 'center' });
+        if (cible.classList.contains('chantier-photos')) cible.click();
+    }
+    window.addEventListener('hashchange', suivreAdresse);
+    suivreAdresse();
+
     var vignettes = tableau(document.querySelectorAll('.galerie-grille .galerie-item'));
     vignettes.forEach(function (v) {
         function agrandir() {
             var vues = vignettes.filter(function (x) { return x.style.display !== 'none'; });
             ouvrir(vues.map(function (x) {
                 return { src: x.querySelector('img').srcset.split(',').pop().trim().split(' ')[0], alt: x.querySelector('.galerie-titre').textContent };
-            }), vues.indexOf(v));
+            }), vues.indexOf(v), true);
         }
         v.tabIndex = 0;
         v.setAttribute('role', 'button');
@@ -335,6 +412,13 @@
         v.addEventListener('click', agrandir);
         v.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); agrandir(); } });
     });
+    var x0 = null;   // au doigt : glisser pour changer de photo, comme dans l'album
+    boite.addEventListener('touchstart', function (e) { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+    boite.addEventListener('touchend', function (e) {
+        if (x0 === null || photos.length < 2) return;
+        var d = e.changedTouches[0].clientX - x0; x0 = null;
+        if (Math.abs(d) > 45) montrer(i + (d < 0 ? 1 : -1));
+    }, { passive: true });
     btnFermer.addEventListener('click', fermer);
     btnPrec.addEventListener('click', function () { montrer(i - 1); });
     btnSuiv.addEventListener('click', function () { montrer(i + 1); });

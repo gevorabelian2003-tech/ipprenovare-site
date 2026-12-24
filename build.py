@@ -201,7 +201,7 @@ def page_article(meta, corps_html, slug):
     <meta property="og:image" content="{html.escape(image)}">
     <meta name="theme-color" content="#a50e17">
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261224a">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261224b">
     <script type="application/ld+json">
     {json_ld(article_ld)}
     </script>
@@ -247,7 +247,7 @@ def page_article(meta, corps_html, slug):
     </article>
     </main>
 {pied}
-    <script src="assets/js/script.js?v=20261224a"></script>
+    <script src="assets/js/script.js?v=20261224b"></script>
 </body>
 </html>
 """
@@ -293,12 +293,19 @@ def carte_blog(meta, slug):
 # Rayons de l'album : slug -> (mot-clé alt court)
 GALERIE_CATS = {
     "platrerie":     "Plâtrerie",
+    "decoration":    "Plâtrerie décorative",
     "cloisons":      "Cloisons",
-    "faux-plafonds": "Faux-plafond",
-    "isolation":     "Isolation",
-    "renovation":    "Rénovation",
+    "faux-plafonds": "Faux plafond",
+    "combles":       "Combles",
+    "doublage":      "Murs isolés",
+    "garage-cave":   "Garage et cave",
+    "finitions":     "Bandes et lissage",
     "peinture":      "Peinture",
+    "sols":          "Sols",
+    "renovation":    "Rénovation",
 }
+# Anciens rayons : une photo déjà rangée sous ce nom va dans le rayon indiqué
+GALERIE_ANCIENS = {"isolation": "doublage"}
 
 def slugify(txt):
     """Transforme 'Enduits décoratifs' -> 'enduits-decoratifs' (pour l'id du rayon)."""
@@ -312,6 +319,7 @@ def infos_categorie(meta):
     if nouvelle:
         return slugify(nouvelle), nouvelle
     slug = meta.get("categorie", "platrerie")
+    slug = GALERIE_ANCIENS.get(slug, slug)
     if slug not in GALERIE_CATS:
         slug = "platrerie"
     return slug, GALERIE_CATS[slug]
@@ -354,7 +362,7 @@ def galerie():
         figs = "\n".join(par_slug.get(cat, []))
         contenu = f"<!-- GALERIE:{cat}:START -->"
         if figs:
-            contenu += "\n" + figs + "\n                    "
+            contenu += "\n" + figs + "\n                "
         contenu += f"<!-- GALERIE:{cat}:END -->"
         motif = re.compile(rf'<!-- GALERIE:{cat}:START -->.*?<!-- GALERIE:{cat}:END -->', re.DOTALL)
         album = motif.sub(lambda m: contenu, album)

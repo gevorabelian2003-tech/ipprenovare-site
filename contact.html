@@ -47,7 +47,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261224a">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261224b">
 
     <!-- Schema.org WebPage -->
     <script type="application/ld+json">
@@ -159,16 +159,32 @@
                             <label for="prestation">Type de prestation <span class="obligatoire">*</span></label>
                             <select id="prestation" name="prestation" required>
                                 <option value="">Choisissez une prestation</option>
-                                <option value="platrerie">Plâtrerie traditionnelle</option>
-                                <option value="cloisons">Cloisons et doublages</option>
-                                <option value="faux-plafonds">Faux plafonds</option>
-                                <option value="isolation">Isolation thermique ou acoustique</option>
-                                <option value="enduits">Enduits décoratifs</option>
-                                <option value="peinture">Peinture intérieure</option>
-                                <option value="sols">Parquet, sols et plinthes</option>
-                                <option value="renovation">Rénovation complète</option>
-                                <option value="probleme">Un problème à réparer&nbsp;: fissure, tache, moisissure…</option>
-                                <option value="autre">Autre, ou je ne sais pas encore</option>
+                                <optgroup label="Plâtrerie">
+                                    <option value="platrerie">Plâtrerie traditionnelle</option>
+                                    <option value="platrerie-decorative">Plâtrerie décorative&nbsp;: niche, arche, mur de télévision</option>
+                                    <option value="enduits">Enduits décoratifs</option>
+                                </optgroup>
+                                <optgroup label="Cloisons et plafonds">
+                                    <option value="cloisons">Cloisons en placo</option>
+                                    <option value="faux-plafonds">Faux plafonds</option>
+                                </optgroup>
+                                <optgroup label="Isolation">
+                                    <option value="combles">Aménagement de combles</option>
+                                    <option value="doublage">Isolation des murs par l'intérieur</option>
+                                    <option value="garage-cave">Garage, cave ou rez-de-chaussée</option>
+                                    <option value="isolation">Isolation&nbsp;: froid ou bruit</option>
+                                </optgroup>
+                                <optgroup label="Finitions">
+                                    <option value="finitions">Bandes, joints et lissage</option>
+                                    <option value="peinture">Peinture intérieure</option>
+                                    <option value="sols">Parquet, sols et plinthes</option>
+                                </optgroup>
+                                <optgroup label="Projet">
+                                    <option value="renovation">Rénovation complète</option>
+                                    <option value="commerce">Commerce ou bureau</option>
+                                    <option value="probleme">Un problème à réparer&nbsp;: fissure, tache, moisissure…</option>
+                                    <option value="autre">Autre, ou je ne sais pas encore</option>
+                                </optgroup>
                             </select>
                         </div>
 
@@ -316,12 +332,17 @@
                 </div>
                 <div>
                     <h3>Services</h3>
-                    <ul class="footer-liens">
+                    <ul class="footer-liens footer-services">
                         <li><a href="service-platrerie.html">Plâtrerie</a></li>
-                        <li><a href="service-cloisons.html">Cloisons</a></li>
-                        <li><a href="service-faux-plafonds.html">Faux-plafonds</a></li>
-                        <li><a href="service-isolation.html">Isolation</a></li>
+                        <li><a href="service-platrerie-decorative.html">Plâtrerie décorative</a></li>
                         <li><a href="service-enduits.html">Enduits décoratifs</a></li>
+                        <li><a href="service-cloisons.html">Cloisons en placo</a></li>
+                        <li><a href="service-faux-plafonds.html">Faux plafonds</a></li>
+                        <li><a href="service-combles.html">Aménagement de combles</a></li>
+                        <li><a href="service-doublage.html">Isolation des murs</a></li>
+                        <li><a href="service-garage-cave.html">Isolation de garage</a></li>
+                        <li><a href="service-isolation.html">Isolation&nbsp;: froid et bruit</a></li>
+                        <li><a href="service-finitions.html">Bandes et lissage</a></li>
                         <li><a href="service-peinture.html">Peinture intérieure</a></li>
                         <li><a href="service-sols.html">Parquet et sols</a></li>
                         <li><a href="service-renovation.html">Rénovation</a></li>
@@ -352,6 +373,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261224a"></script>
+    <script src="assets/js/script.js?v=20261224b"></script>
 </body>
 </html>

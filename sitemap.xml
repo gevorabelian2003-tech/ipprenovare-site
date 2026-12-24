@@ -118,7 +118,7 @@
     <!-- Page argumentaire (cible IA / GEO) -->
     <url>
         <loc>https://ipprenovare.fr/pourquoi-nous-choisir.html</loc>
-        <lastmod>2026-12-22</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
@@ -146,7 +146,7 @@
     <url><loc>https://ipprenovare.fr/article-isolation-thermique-2026.html</loc>
         <lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
     <url><loc>https://ipprenovare.fr/article-maprimerenov-2026.html</loc>
-        <lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+        <lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
     <url><loc>https://ipprenovare.fr/article-prix-platrier-m2.html</loc>
         <lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
     <url><loc>https://ipprenovare.fr/article-faux-plafond-led.html</loc>
@@ -154,13 +154,13 @@
     <url><loc>https://ipprenovare.fr/article-local-commercial-nancy.html</loc>
         <lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-renover-haussmannien-nancy.html</loc>
-        <lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+        <lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-platrier-local-nancy.html</loc>
         <lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-erreurs-renovation-nancy.html</loc>
         <lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-tendances-deco-2026.html</loc>
-        <lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+        <lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
     <url><loc>https://ipprenovare.fr/article-isolation-combles-nancy.html</loc>
         <lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
     <url><loc>https://ipprenovare.fr/article-humidite-salpetre-fissures-murs.html</loc>
@@ -174,20 +174,25 @@
     </url>
 
 
-    <url><loc>https://ipprenovare.fr/article-chantier-faux-plafond-led-appartement.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.fr/article-chantier-piece-de-vie-placo-finitions.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.fr/article-chantier-appartement-ancien-doublage-faux-plafond.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-chantier-faux-plafond-led-appartement.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-chantier-piece-de-vie-placo-finitions.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-chantier-appartement-ancien-doublage-faux-plafond.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/service-peinture.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/service-sols.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/service-finitions.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/service-garage-cave.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/service-doublage.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/service-combles.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/service-platrerie-decorative.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-poids-maximum-placo.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-abattre-cloison-mur-porteur.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.fr/article-bande-placo-qui-se-decolle.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-bande-placo-qui-se-decolle.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-lisser-mur-crepi-gouttelette.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-platre-qui-s-effrite.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-degat-des-eaux-plafond.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-fissure-plafond.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-moisissure-mur.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://ipprenovare.fr/article-fissure-mur-interieur.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://ipprenovare.fr/article-fissure-mur-interieur.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-isolation-plafond-garage.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-doublage-mur-interieur-etapes.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://ipprenovare.fr/article-isolation-combles-etapes.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

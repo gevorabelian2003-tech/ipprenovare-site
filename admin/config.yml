@@ -87,11 +87,16 @@ collections:
         default: "platrerie"
         options:
           - { label: "Plâtrerie traditionnelle", value: "platrerie" }
-          - { label: "Cloisons & doublages", value: "cloisons" }
-          - { label: "Faux-plafonds & éclairage intégré", value: "faux-plafonds" }
-          - { label: "Isolation thermique & acoustique", value: "isolation" }
+          - { label: "Plâtrerie décorative et enduits", value: "decoration" }
+          - { label: "Cloisons en placo", value: "cloisons" }
+          - { label: "Faux plafonds et lumière cachée", value: "faux-plafonds" }
+          - { label: "Combles isolés et aménagés", value: "combles" }
+          - { label: "Murs isolés par l'intérieur", value: "doublage" }
+          - { label: "Garage, cave ou rez-de-chaussée", value: "garage-cave" }
+          - { label: "Bandes, joints et lissage", value: "finitions" }
+          - { label: "Peinture intérieure", value: "peinture" }
+          - { label: "Parquet, sols et plinthes", value: "sols" }
           - { label: "Rénovation complète", value: "renovation" }
-          - { label: "Peinture & finitions", value: "peinture" }
       - { label: "➕ OU créer un nouveau rayon (optionnel)", name: "nouvelle_categorie", widget: "string", required: false, hint: "Laissez VIDE pour utiliser un rayon ci-dessus. Écrivez ici un nom SEULEMENT si la photo ne rentre dans aucun rayon existant (ex : Enduits décoratifs, Façades extérieures) — un nouveau rayon sera créé automatiquement dans l'album." }
       - { label: "Légende (petite phrase affichée sous la photo)", name: "legende", widget: "string", hint: "Ex : Plafond rampant lissé à Laxou. Aussi utile pour Google (référencement)." }
       - { label: "Date de la photo", name: "date", widget: "datetime", default: "", required: false, hint: "Les plus récentes s'affichent en premier dans leur rayon." }
