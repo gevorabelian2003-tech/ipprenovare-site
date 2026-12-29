@@ -278,6 +278,15 @@
       "extrait": "Isolant collé ou monté sur une structure métallique : ce qui convient selon l'état du mur, la place que l'on perd et les points à soigner, avec les photos d'un de nos chantiers."
     },
     {
+      "slug": "article-separer-piece-en-deux-chambre",
+      "date": "2027-02-02",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "6 min · Cloisons",
+      "titre": "Séparer une pièce en deux pour faire une chambre : que prévoir ?",
+      "extrait": "Avant de choisir les plaques, regardez les fenêtres : ce sont elles qui décident si la nouvelle pièce sera une chambre, un bureau ou un dressing. Les cas possibles, la surface et les accords à demander."
+    },
+    {
       "slug": "article-chantier-local-commercial-plafond-corniche",
       "date": "2027-02-05",
       "categorie": "projet",
@@ -285,6 +294,15 @@
       "meta": "3 min · Chantier",
       "titre": "Local commercial : un faux plafond abaissé qui préserve la corniche moulurée",
       "extrait": "Un local commercial tout en longueur, un beau plafond mouluré gardé côté vitrine et, derrière, un plafond plus bas avec ses rails de spots. Le chantier en photos."
+    },
+    {
+      "slug": "article-mur-pas-droit-maison-ancienne",
+      "date": "2027-02-09",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Murs",
+      "titre": "Mur pas droit dans une maison ancienne : comment le rattraper ?",
+      "extrait": "Un vieux mur peut avoir des bosses, pencher ou se bomber, et la réponse n'est pas la même. Quand le laisser ainsi, quand choisir un enduit ou des plaques, et dans quel cas demander d'abord un autre avis."
     },
     {
       "slug": "article-placo-hydrofuge-salle-de-bain",
@@ -296,6 +314,15 @@
       "extrait": "La plaque verte supporte l'humidité, mais elle n'est pas étanche. Où la poser, ce qu'il faut prévoir dans la douche et ce que doit dire le devis, avec les photos d'une salle d'eau."
     },
     {
+      "slug": "article-abaisser-plafond-trop-haut",
+      "date": "2027-02-16",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Plafonds",
+      "titre": "Faut-il abaisser un plafond trop haut dans un logement ancien ?",
+      "extrait": "Baisser le plafond d'une pièce ancienne peut la rendre plus confortable, ou lui retirer son charme. Tout dépend de ce qu'il y a au-dessus, des fenêtres et des moulures. De quoi décider, y compris de ne rien changer."
+    },
+    {
       "slug": "article-chantier-studio-doublage-isole",
       "date": "2027-02-19",
       "categorie": "projet",
@@ -303,6 +330,15 @@
       "meta": "3 min · Chantier",
       "titre": "Isoler un studio par l'intérieur : murs, placo et finition en photos",
       "extrait": "Un studio avec mezzanine isolé par l'intérieur, en photos du 6 février au 16 mars 2026 : l'isolant, le placo, les bandes, puis des murs blancs et lisses."
+    },
+    {
+      "slug": "article-placo-mouille-mur-cloison",
+      "date": "2027-02-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Placo",
+      "titre": "Placo humide en bas d'un mur ou d'une cloison : faut-il le changer ?",
+      "extrait": "Dur et taché, mou, gonflé ou noirci : l'état du placo donne une première réponse. L'autre partie se joue derrière, dans l'isolant. Quand le garder, quand changer le bas, quand ouvrir pour regarder."
     },
     {
       "slug": "article-chantier-pieces-sous-rampant-placo",
@@ -314,6 +350,15 @@
       "extrait": "Sous un toit, les angles sont partout et la lumière montre tout. Un chantier en photos, pendant les bandes, puis avec des murs blancs et réguliers."
     },
     {
+      "slug": "article-lambris-recouvrir-placo",
+      "date": "2027-03-02",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Murs",
+      "titre": "Lambris au mur ou au plafond : l'enlever ou le recouvrir de placo ?",
+      "extrait": "Un lambris peut se peindre, se couvrir de plaques ou s'enlever. Ce qui fait pencher la balance : son état, la place dans la pièce et ce qui se cache derrière, surtout sous un toit."
+    },
+    {
       "slug": "article-chantier-combles-poutre-apparente-placo",
       "date": "2027-03-05",
       "categorie": "projet",
@@ -321,6 +366,15 @@
       "meta": "3 min · Chantier",
       "titre": "Combles à poutre apparente : murs et pente du toit en placo",
       "extrait": "Une poutre ancienne laissée visible, et tout autour la pente du toit et les murs habillés de placo : des combles suivis en cinq photos, et un autre chantier en avant/après."
+    },
+    {
+      "slug": "article-reboucher-saignees-electricien",
+      "date": "2027-03-09",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Murs",
+      "titre": "Qui rebouche les saignées et les trous après l'électricien ?",
+      "extrait": "En principe, c'est l'électricien qui rebouche ce qu'il a ouvert. Mais un mur rebouché n'est pas encore prêt à peindre : ce qu'il faut vérifier dans les devis, et que faire si vos murs sont déjà ouverts."
     },
     {
       "slug": "article-niche-murale-placo",
@@ -332,6 +386,15 @@
       "extrait": "Où c'est simple, où c'est plus délicat, et à quoi penser avant de fermer le mur : la création d'une niche en placo, avec les photos d'une niche suivie sur l'un de nos chantiers."
     },
     {
+      "slug": "article-dalles-polystyrene-plafond",
+      "date": "2027-03-16",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Plafonds",
+      "titre": "Dalles de polystyrène au plafond : faut-il les enlever ou les recouvrir ?",
+      "extrait": "Mieux vaut souvent les enlever avant de refaire le plafond, mais pas avant d'avoir fait contrôler la colle. Et si le plâtre vient avec les dalles, la suite dépend de ce qui tient encore dessous."
+    },
+    {
       "slug": "article-chantier-embrasures-fenetres-placo",
       "date": "2027-03-19",
       "categorie": "projet",
@@ -339,6 +402,24 @@
       "meta": "3 min · Chantier",
       "titre": "Habiller le tour des fenêtres dans un appartement ancien, en photos",
       "extrait": "Une fenêtre neuve au fond d'un mur épais : les reprises d'enduit, le tour terminé et trois solutions selon l'état du mur, avec cinq photos de chantier."
+    },
+    {
+      "slug": "article-condamner-porte-placo",
+      "date": "2027-03-23",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Cloisons",
+      "titre": "Condamner une porte intérieure : comment fermer l'ouverture proprement ?",
+      "extrait": "Une ancienne porte peut se faire oublier, à condition de retirer son cadre et de repeindre tout le mur. Si vous louez, ou si c'est surtout le bruit qui vous gêne, la solution n'est pas la même."
+    },
+    {
+      "slug": "article-enlever-papier-peint-avant-peindre",
+      "date": "2027-03-30",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Murs",
+      "titre": "Faut-il enlever le papier peint avant de peindre ou d'enduire ?",
+      "extrait": "Peindre, enduire ou poser des plaques : la réponse change selon le projet. Et si le plâtre ou le carton du placo est parti avec le papier, une petite reprise suffit parfois, mais pas toujours."
     },
     {
       "slug": "article-chantier-grenier-pierre-rampant-placo",
@@ -350,6 +431,15 @@
       "extrait": "Des murs anciens restés bruts et, au-dessus, un plafond en placo qui suit la pente du toit. Cinq photos de chantier, et ce qu'il faut vérifier avant de fermer."
     },
     {
+      "slug": "article-platrier-plaquiste-ou-peintre",
+      "date": "2027-04-06",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Métiers",
+      "titre": "Plâtrier, plaquiste ou peintre : qui appeler pour un mur ou un plafond ?",
+      "extrait": "Un trou, des joints à faire, un mur à lisser ou une tache au plafond : à chaque cas son métier, et parfois ce n'est pas le nôtre. Un tableau pour choisir, et les questions à poser avant le devis."
+    },
+    {
       "slug": "article-duree-travaux-placo",
       "date": "2027-04-09",
       "categorie": "guide",
@@ -357,6 +447,24 @@
       "meta": "5 min · Guide",
       "titre": "Combien de temps pour isoler et plaquer une pièce ? Exemples réels",
       "extrait": "L'ordre des étapes, ce qui fait varier la durée, un repère indicatif et quatre de nos chantiers en photos datées, avec ce que ces dates ne disent pas."
+    },
+    {
+      "slug": "article-cacher-tuyaux-coffrage-placo",
+      "date": "2027-04-13",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Placo",
+      "titre": "Cacher des tuyaux apparents : comment faire, et que laisser accessible ?",
+      "extrait": "Un tuyau d'eau, de chauffage ou d'évacuation se cache souvent bien derrière du placo, si l'on peut encore atteindre ses robinets. Le gaz demande un avis à part. Trois solutions, et les vérifications à faire avant de fermer."
+    },
+    {
+      "slug": "article-traces-noires-lignes-plafond",
+      "date": "2027-04-20",
+      "categorie": "question",
+      "categorie_libelle": "Vos questions",
+      "meta": "7 min · Plafonds",
+      "titre": "Lignes ou traces noires au plafond : d'où viennent-elles ?",
+      "extrait": "Des lignes grises ou noires au plafond suivent souvent les rails ou le bois cachés derrière. Comment les distinguer de la moisissure ou de la suie, et savoir s'il faut nettoyer, repeindre ou isoler."
     }
   ]
 }
