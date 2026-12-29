@@ -47,7 +47,7 @@
 
     <!-- Polices hébergées sur le site -->
     <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261224b">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261229a">
 
     <!-- Schema.org WebPage -->
     <script type="application/ld+json">
@@ -161,9 +161,14 @@
                         </div>
 
                         <div class="champ">
-                            <label for="prestation">Type de prestation <span class="obligatoire">*</span></label>
+                            <label for="prestation">Quels travaux&nbsp;? <span class="obligatoire">*</span></label>
                             <select id="prestation" name="prestation" required>
-                                <option value="">Choisissez une prestation</option>
+                                <option value="">Choisissez dans la liste</option>
+                                <optgroup label="Vous hésitez ?">
+                                    <option value="probleme">Un problème à réparer&nbsp;: fissure, tache, moisissure…</option>
+                                    <option value="plusieurs">Plusieurs travaux à la fois</option>
+                                    <option value="autre">Autre, ou je ne sais pas encore</option>
+                                </optgroup>
                                 <optgroup label="Plâtrerie">
                                     <option value="platrerie">Plâtrerie traditionnelle</option>
                                     <option value="platrerie-decorative">Plâtrerie décorative&nbsp;: niche, arche, mur de télévision</option>
@@ -187,20 +192,34 @@
                                 <optgroup label="Projet">
                                     <option value="renovation">Rénovation complète</option>
                                     <option value="commerce">Commerce ou bureau</option>
-                                    <option value="probleme">Un problème à réparer&nbsp;: fissure, tache, moisissure…</option>
-                                    <option value="autre">Autre, ou je ne sais pas encore</option>
                                 </optgroup>
                             </select>
                         </div>
 
                         <div class="champ">
                             <label for="message">Décrivez votre projet <span class="obligatoire">*</span></label>
-                            <textarea id="message" name="message" required placeholder="Ex : fissure au plafond du salon, cloison à créer dans une chambre, T3 à rénover…"></textarea>
-                            <p style="font-size: 0.95rem;">Vous avez des photos ou un plan&nbsp;? Envoyez-les à <a href="mailto:ipprenovare@gmail.com" class="lien">ipprenovare@gmail.com</a>, avec votre nom et votre numéro de téléphone.</p>
+                            <textarea id="message" name="message" required placeholder="Ex : faux plafond avec spots dans un séjour de 20 m², fissure au plafond, cloison à créer…"></textarea>
+                        </div>
+
+                        <!-- Photos jointes : bloc montré par photos-devis.js. Les trois champs cachés déclarent les photos à l'hébergeur. -->
+                        <div class="champ">
+                            <div class="bloc-photos" id="bloc-photos" hidden>
+                                <span class="champ-titre">Photos (facultatif)</span>
+                                <input type="file" id="choix-photos" accept="image/*" multiple aria-describedby="aide-photos">
+                                <label for="choix-photos" class="btn btn-secondaire photos-bouton"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" focusable="false"><path d="M4 7h3.5L9 4.5h6L16.5 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="3.5"/></svg> Ajouter des photos</label>
+                                <p class="champ-aide" id="aide-photos">Une photo de la pièce suffit, sans personne dessus. S'il y a un défaut, montrez-le de près. 3&nbsp;photos au plus&nbsp;: elles partent avec votre demande.</p>
+                                <ul class="photos-choisies" aria-label="Photos jointes"></ul>
+                                <p class="photos-etat" role="status"></p>
+                            </div>
+                            <div hidden>
+                                <input type="file" name="photo-1" accept="image/*" aria-label="Photo 1">
+                                <input type="file" name="photo-2" accept="image/*" aria-label="Photo 2">
+                                <input type="file" name="photo-3" accept="image/*" aria-label="Photo 3">
+                            </div>
                         </div>
 
                         <details class="champs-plus">
-                            <summary>Ajouter des précisions (facultatif)</summary>
+                            <summary>Surface, dates souhaitées (facultatif)</summary>
                             <div class="champs-plus-corps">
                         <div class="champ">
                             <label for="surface">Surface approximative (m²)</label>
@@ -251,6 +270,7 @@
                             Nous vous rappelons pour fixer une visite. Votre devis est gratuit et détaillé, envoyé sous 48&nbsp;h après la visite.
                             Sans nouvelles de notre part, appelez le <a href="tel:+33781222522" class="lien">07&nbsp;81&nbsp;22&nbsp;25&nbsp;22</a>, 7&nbsp;jours sur 7, de 8&nbsp;h à 18&nbsp;h.
                         </p>
+                        <p style="font-size: 0.95rem;">Un plan ou d'autres photos&nbsp;? Envoyez-les à <a href="mailto:ipprenovare@gmail.com" class="lien">ipprenovare@gmail.com</a>, avec votre nom et votre numéro de téléphone.</p>
                     </form>
                 </div>
 
@@ -337,8 +357,8 @@
                         <li><a href="service-platrerie.html">Plâtrerie</a></li>
                         <li><a href="service-platrerie-decorative.html">Plâtrerie décorative</a></li>
                         <li><a href="service-enduits.html">Enduits décoratifs</a></li>
-                        <li><a href="service-cloisons.html">Cloisons en placo</a></li>
-                        <li><a href="service-faux-plafonds.html">Faux plafonds</a></li>
+                        <li><a href="cloison-placo-nancy.html">Cloisons en placo</a></li>
+                        <li><a href="faux-plafond-nancy.html">Faux plafonds</a></li>
                         <li><a href="service-combles.html">Aménagement de combles</a></li>
                         <li><a href="service-doublage.html">Isolation des murs</a></li>
                         <li><a href="service-garage-cave.html">Isolation de garage</a></li>
@@ -374,6 +394,7 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js?v=20261224b"></script>
+    <script src="assets/js/script.js?v=20261229a"></script>
+    <script src="assets/js/photos-devis.js?v=20261229a"></script>
 </body>
 </html>

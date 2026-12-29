@@ -5,16 +5,21 @@
 
 document.addEventListener('DOMContentLoaded', function () {
 
+    // Nom d'une page à partir de son adresse (avec ou sans .html), et service qu'elle présente s'il y en a un
+    const nomDe = (adresse) => (adresse.split(/[?#]/)[0].split('/').pop() || 'index').replace(/\.html$/, '');
+    const RENOMMEES = { 'cloison-placo-nancy': 'cloisons', 'faux-plafond-nancy': 'faux-plafonds' };
+    const serviceDe = (nom) => RENOMMEES[nom] || (/^service-/.test(nom) ? nom.slice(8) : '');
+
     /* --- 0. Barre d'action du bas : « Appeler » et « Devis gratuit » (téléphone et tablette) --- */
     const formulaireDevis = document.querySelector('#formulaire-devis');
     const barre = document.createElement('nav');
-    // Page contact : « Appeler » et « Écrire », le formulaire est déjà là. Page merci : seulement « Appeler »
+    // Page contact : « Appeler » et « E-mail », le formulaire est déjà là. Page merci : seulement « Appeler »
     const seulAppel = !formulaireDevis && /^\/merci/.test(window.location.pathname);
     barre.className = 'barre-action' + (seulAppel ? ' seule' : '');
     barre.setAttribute('aria-label', 'Nous contacter');
     barre.innerHTML = '<a href="tel:+33781222522" class="btn btn-secondaire"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> Appeler</a>'
         + (seulAppel ? '' : formulaireDevis
-            ? '<a href="mailto:ipprenovare@gmail.com?subject=Demande%20de%20devis%20(site%20internet)" class="btn btn-secondaire"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="m22 6-10 7L2 6"/></svg> Écrire</a>'
+            ? '<a href="mailto:ipprenovare@gmail.com?subject=Demande%20de%20devis%20(site%20internet)" class="btn btn-secondaire"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="m22 6-10 7L2 6"/></svg> E-mail</a>'
             : '<a href="/contact.html" class="btn btn-primaire">Devis gratuit</a>');
     document.body.appendChild(barre);
 
@@ -138,8 +143,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // On vient d'une page de service : ce service est déjà choisi dans la liste (modifiable, rien n'est enregistré)
         const prestation = formulaire.querySelector('#prestation');
-        const venu = document.referrer.startsWith(window.location.origin + '/') && document.referrer.match(/\/service-([a-z-]+)(?:\.html)?(?:[?#].*)?$/);
-        if (prestation && venu && !prestation.value && [...prestation.options].some(o => o.value === venu[1])) prestation.value = venu[1];
+        const venu = document.referrer.startsWith(window.location.origin + '/') ? serviceDe(nomDe(document.referrer)) : '';
+        if (prestation && venu && !prestation.value && [...prestation.options].some(o => o.value === venu)) prestation.value = venu;
 
         formulaire.addEventListener('submit', (e) => {
             // Vérification basique avant envoi
@@ -169,8 +174,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
     /* --- 8. Marquer le lien actif dans la navigation --- */
     // (fonctionne avec /services, /services.html et / ; les pages service, article et ville allument leur rubrique)
-    const nomPage = (window.location.pathname.split('/').pop() || 'index').replace(/\.html$/, '');
-    const rubrique = /^service-/.test(nomPage) ? 'services' : /^article-/.test(nomPage) ? 'blog' : nomPage;
+    const nomPage = nomDe(window.location.pathname);
+    const rubrique = serviceDe(nomPage) ? 'services' : /^article-/.test(nomPage) ? 'blog' : nomPage;
     document.querySelectorAll('.nav-liens a').forEach(lien => {
         const cible = ((lien.getAttribute('href') || '').split('#')[0].split('/').pop() || 'index').replace(/\.html$/, '');
         if (cible === rubrique) {
@@ -178,5 +183,61 @@ document.addEventListener('DOMContentLoaded', function () {
             lien.setAttribute('aria-current', 'page');
         }
     });
+
+    /* --- 9. Téléphone : pages de services plus courtes --- */
+    // Une partie secondaire [data-pli], ou chaque case d'une liste [data-pli-cases], se range sous son titre et s'ouvre au toucher.
+    // Une fiche du catalogue garde sa photo, son texte et son prix : le reste s'ouvre avec un bouton.
+    // Sur un écran plus large, ou sans JavaScript, tout reste affiché. Le texte est toujours dans la page.
+    const plis = [...document.querySelectorAll('[data-pli], [data-pli-cases] > *, .fiche-service')].filter(bloc => bloc.querySelector('h2, h3'));
+    if (plis.length > 0) {
+        const telephone = window.matchMedia('(max-width: 600px)');
+        const basculer = (bloc, ouvrir) => {
+            bloc.classList.toggle('plie', !ouvrir);
+            bloc.querySelector('.pli-bouton').setAttribute('aria-expanded', String(ouvrir));
+        };
+        const ouvertes = new Set();     // téléphone tourné puis remis droit : la partie que l'on lisait reste ouverte
+        const ranger = (debut) => plis.forEach(bloc => {
+            const ancien = bloc.querySelector('.pli-bouton'), fiche = bloc.classList.contains('fiche-service');
+            bloc.classList.toggle('pli', telephone.matches);
+            if (telephone.matches && !ancien) {
+                const bouton = document.createElement('button');
+                bouton.type = 'button';
+                bouton.className = 'pli-bouton';
+                if (fiche) {
+                    const album = (bloc.querySelector('.fiche-liens')?.textContent.match(/\d+ photos?/) || [''])[0];
+                    bouton.textContent = album ? 'Exemples, chantiers et ' + album : 'Exemples et chantiers';
+                    bloc.querySelector('.fiche-prix').after(bouton);
+                } else {
+                    const titre = bloc.querySelector('h2, h3');
+                    bouton.append(...titre.childNodes);
+                    titre.append(bouton);
+                }
+                bouton.addEventListener('click', () => basculer(bloc, bloc.classList.contains('plie')));
+                // Programme arrivé en retard : ce que le visiteur a déjà sous les yeux, ou au-dessus, ne se referme pas
+                const dejaVu = debut === true && window.scrollY > 0 && bloc.getBoundingClientRect().top < window.innerHeight;
+                basculer(bloc, dejaVu || ouvertes.has(bloc));
+            } else if (!telephone.matches && ancien) {
+                if (bloc.classList.contains('plie')) ouvertes.delete(bloc); else ouvertes.add(bloc);
+                if (!fiche) ancien.parentNode.append(...ancien.childNodes);
+                ancien.remove();
+                bloc.classList.remove('plie');
+            }
+        });
+        // Un lien vers une partie rangée (« Étapes », par exemple) l'ouvre
+        const ouvrir = (ancre) => {
+            let nom = ancre.slice(1);
+            try { nom = decodeURIComponent(nom); } catch (erreur) { /* adresse mal recopiée : on la prend telle quelle */ }
+            const cible = nom && document.getElementById(nom);
+            const bloc = cible && plis.find(b => b.contains(cible) && b.classList.contains('plie'));
+            if (bloc && !bloc.classList.contains('fiche-service')) basculer(bloc, true);
+            return cible;
+        };
+        ranger(true);
+        telephone.addEventListener('change', () => ranger(false));
+        document.addEventListener('click', (e) => { const lien = e.target.closest('a[href^="#"]'); if (lien) ouvrir(lien.getAttribute('href')); });
+        window.addEventListener('hashchange', () => ouvrir(window.location.hash));
+        const cible = telephone.matches && ouvrir(window.location.hash);
+        if (cible) cible.scrollIntoView({ behavior: 'instant' });
+    }
 
 });

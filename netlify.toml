@@ -139,6 +139,31 @@
     status = 301
     force = true
 
+# Pages de services qui ont changé d'adresse le 29/12/2026 : l'ancienne renvoie vers la nouvelle
+[[redirects]]
+    from = "/service-cloisons.html"
+    to = "/cloison-placo-nancy.html"
+    status = 301
+    force = true
+
+[[redirects]]
+    from = "/service-cloisons"
+    to = "/cloison-placo-nancy.html"
+    status = 301
+    force = true
+
+[[redirects]]
+    from = "/service-faux-plafonds.html"
+    to = "/faux-plafond-nancy.html"
+    status = 301
+    force = true
+
+[[redirects]]
+    from = "/service-faux-plafonds"
+    to = "/faux-plafond-nancy.html"
+    status = 301
+    force = true
+
 # Page 404 personnalisée : règle générale, toujours en dernier
 [[redirects]]
     from = "/*"
