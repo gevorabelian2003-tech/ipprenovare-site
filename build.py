@@ -242,6 +242,7 @@ def page_article(meta, corps_html, slug):
             <div class="cta-actions">
                 <a href="contact.html" class="btn btn-clair">Demander mon devis</a>
                 <a href="tel:+33781222522" class="btn btn-contour">07&nbsp;81&nbsp;22&nbsp;25&nbsp;22</a>
+                <a href="mailto:ipprenovare@gmail.com?subject=Demande%20de%20devis%20(site%20internet)" class="btn btn-contour"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" focusable="false"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="m22 6-10 7L2 6"/></svg> ipprenovare@gmail.com</a>
             </div>
         </div>
     </article>
