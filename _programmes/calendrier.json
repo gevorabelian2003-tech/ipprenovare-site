@@ -205,7 +205,9 @@
       "categorie_libelle": "Chantier",
       "meta": "3 min · Chantier",
       "titre": "Aménagement de combles en fibre de bois et placo : le chantier en photos",
-      "extrait": "Des murs bas isolés en fibre de bois, fermés en placo le jour même, puis les bandes : des combles de la région nancéienne en photos, et ce qu'il faut prévoir pour les vôtres."
+      "extrait": "Des murs bas isolés en fibre de bois, fermés en placo le jour même, puis les bandes : des combles de la région nancéienne en photos, et ce qu'il faut prévoir pour les vôtres.",
+      "statut": "publie",
+      "publie_le": "2027-01-01"
     },
     {
       "slug": "article-chantier-cage-escalier-nancy-murs-abimes",
